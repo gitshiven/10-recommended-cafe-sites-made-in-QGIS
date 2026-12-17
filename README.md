@@ -44,6 +44,19 @@ Built with QGIS's **3D map view**. Each hexagon is extruded by its suitability s
 
 ---
 
+## Ground-truthing with Google Street View
+
+A score only tells you a location looks good on paper. Before signing a lease, you'd check the actual street: is there shopfront space, a footpath, parking, a busy junction? The project has two ways to do this from inside QGIS:
+
+| | How to use it | Needs |
+|---|---|---|
+| **"Open Google Street View here" action** (saved in the project) | Right-click a site, hexagon, café or metro station with *Identify Features*, or use the *Run Feature Action* tool on the Attributes toolbar, and choose **Street View**. | Nothing, it's part of the `.qgz` |
+| **[Street View plugin](https://plugins.qgis.org/plugins/StreetView/)** (ID 488, v4.4) | Click the StreetView button, then **click and drag** on the map from where you stand towards where you want to look. Blue lines show where Google has imagery. | `.\tools\install_streetview_plugin.ps1` (or *Plugins ▸ Manage and Install Plugins ▸ "Street View"*) |
+
+Both open Street View in your browser and need no Google API key. The shortlist CSV (`street_view_url`) and the web map popups also link each recommended site to its Street View.
+
+*Why this plugin?* Of the three common options, it's the most used (≈980k downloads), maintained (v4.4, April 2026), already QGIS 4 compatible, and works without an API key. StreetView Pro is newer but QGIS 3 only, and go2streetview's embedded viewer depends on Google API and web-engine behaviour.
+
 ## Method
 
 ```mermaid
@@ -134,6 +147,7 @@ Prefer clicking through it? [`docs/QGIS_walkthrough.md`](docs/QGIS_walkthrough.m
 ├── outputs/charts/              score breakdown, sensitivity heatmap, population correction
 ├── outputs/tables/              recommended_sites.csv, hex_scores.csv, sensitivity_ranks.csv
 ├── outputs/web/                 interactive Leaflet map
+├── tools/                       install_streetview_plugin.ps1 (QGIS Street View plugin)
 └── docs/                        QGIS GUI walkthrough, CV bullets and interview notes
 ```
 

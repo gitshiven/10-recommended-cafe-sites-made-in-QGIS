@@ -300,7 +300,9 @@ def main():
                "people_per_cafe": f["people_per_cafe"], "n_offices": int(f["n_offices"]),
                "n_education": int(f["n_education"]), "n_malls": int(f["n_malls"]),
                "metro_name": f["metro_name"], "metro_dist_m": f["metro_dist_m"], "h3": f["h3"],
-               "lat": round(ll.y(), 6), "lon": round(ll.x(), 6)}
+               "lat": round(ll.y(), 6), "lon": round(ll.x(), 6),
+               "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="
+                                  f"{ll.y():.6f},{ll.x():.6f}"}
         feat = QgsFeature(sites.fields())
         feat.setGeometry(pt)
         feat.setAttributes([row[n] for n, _ in site_fields])

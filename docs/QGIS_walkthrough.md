@@ -84,6 +84,11 @@ score            round(100 * (0.30*"s_demand" + 0.25*"s_market_gap" + 0.25*"s_fo
 
 The finished versions of all of this are in `qgis/bengaluru_site_selection.qgz`. Open it and inspect any layer's properties to see the exact settings.
 
+## 4c. Check the sites in Street View
+1. Install the **Street View** plugin: *Plugins ▸ Manage and Install Plugins*, search "Street View" (by Saccon Fabio), *Install*. Or close QGIS and run `.\tools\install_streetview_plugin.ps1`.
+2. Click the StreetView button (Plugins toolbar), then press on the map where you'd stand and drag towards where you want to look. Google Street View opens in your browser facing that way.
+3. For a recommended site, you can skip the plugin: use *Identify Features* on the site and pick the **Street View** action. It's defined under *Layer Properties ▸ Actions* as an *Open URL* action, with the expression `[% round(y(transform(centroid($geometry), @layer_crs, 'EPSG:4326')), 6) %]` for the latitude (and `x(...)` for the longitude).
+
 ## 5. Stretch goals (good interview talking points)
 - Rebuild steps 2–3 in the **Graphical Modeler** (*Processing ▸ Graphical Modeler*) so the whole score is one reusable tool.
 - Replace the 1 km buffer with a **network service area** (*Processing ▸ Network analysis ▸ Service area (from layer)*) using OSM roads.

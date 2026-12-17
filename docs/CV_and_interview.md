@@ -49,6 +49,9 @@ No income or rent data. Straight-line buffers instead of walking networks. OSM i
 **Why a 3D map? Isn't it just decoration?**
 In 3D the shape of the market is easy to read: a ridge of high-scoring hexagons runs from Malleswaram to Banashankari, with a second cluster around BTM and HSR. Non-GIS stakeholders get that in seconds, whereas a choropleth needs a legend. Height and colour encode the *same* variable on purpose, so the 3D adds clarity, not a second message. For precise reading I still use the 2D maps. A technical detail worth mentioning: the 3D layout export ignored a data-defined extrusion, so I used rule-based height bands instead. I also found that QGIS's default 3D tiling dropped one site pin in the close-up view, and fixed it by forcing a single tile.
 
+**How would you validate the shortlist before recommending it?**
+Desk analysis first, then ground truth. Every site in the QGIS project has a Street View action, and the Street View plugin lets me check any spot by clicking and dragging. That way I can rule out a site that scores well but is, say, a flyover or a gated campus, before anyone visits. In a real engagement, the next step is a site visit and a footfall count at peak hours.
+
 **Why is the pipeline scripted if it's a QGIS project?**
 Reproducibility. Changing a weight or the radius in `config.json` regenerates every map in about a minute. Each script step maps one-to-one to a QGIS Processing tool, so it can also be done by hand (see [`QGIS_walkthrough.md`](QGIS_walkthrough.md)).
 

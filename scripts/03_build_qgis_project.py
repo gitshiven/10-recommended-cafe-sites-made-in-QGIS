@@ -39,7 +39,7 @@ from qgis.core import (  # noqa: E402
 )
 from qgis.PyQt.QtCore import Qt  # noqa: E402
 from osgeo import gdal  # noqa: E402
-from qgis.core import QgsFontMarkerSymbolLayer, QgsLegendRenderer, QgsSimpleMarkerSymbolLayer, QgsVector3D  # noqa: E402
+from qgis.core import QgsAction, QgsFontMarkerSymbolLayer, QgsLegendRenderer, QgsSimpleMarkerSymbolLayer, QgsVector3D  # noqa: E402
 from qgis.PyQt.QtGui import QMatrix4x4  # noqa: E402
 from qgis._3d import (  # noqa: E402
     Qgs3DMapSettings, QgsCameraPose, QgsDirectionalLightSettings, QgsFlatTerrainSettings,
@@ -208,6 +208,19 @@ rules.appendChild(QgsRuleBasedLabeling.Rule(num))
 rules.appendChild(QgsRuleBasedLabeling.Rule(name))
 sites.setLabeling(QgsRuleBasedLabeling(rules))
 sites.setLabelsEnabled(True)
+
+# Street View: a layer action ("Open Google Street View here") on the point and hexagon layers.
+# Run it from the Identify Features panel, the attribute table, or the "Run Feature Action"
+# tool. It is stored in the project, so it works without any plugin; the Street View
+# plugin (tools/install_streetview_plugin.ps1) adds free click-and-drag viewing anywhere.
+SV_URL = ("https://www.google.com/maps/@?api=1&map_action=pano&viewpoint="
+          "[% round(y(transform(centroid($geometry), @layer_crs, 'EPSG:4326')), 6) %],"
+          "[% round(x(transform(centroid($geometry), @layer_crs, 'EPSG:4326')), 6) %]")
+for lyr in (sites, suitability, below, all_cafes, chains, metro):
+    sv = QgsAction(Qgis.AttributeActionType.OpenUrl, "Open Google Street View here", SV_URL, "", False,
+                   "Street View", {"Feature", "Canvas"})
+    lyr.actions().addAction(sv)
+    lyr.actions().setDefaultAction("Canvas", sv.id())
 
 # Layer tree order = drawing order (top first)
 ordered = [sites, catchments, metro, chains, all_cafes, cafe_heat, boundary, wards,

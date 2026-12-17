@@ -1,11 +1,11 @@
-site_rank,label,area,locality,score,city_rank,catch_pop,n_cafes,people_per_cafe,n_offices,n_education,n_malls,metro_name,metro_dist_m,h3,lat,lon
-1,"Prakash Nagar, Malleswaram",Malleswaram,Prakash Nagar,75.4,1,176662,4,35332.4,48,5,2,Srirampura,406,8860145b03fffff,12.993543,77.565377
-2,"Cholourpalya, Kempapura Agrahara",Kempapura Agrahara,Cholourpalya,75.3,2,244834,5,40805.666666666664,7,1,1,Magadi Road,593,8860145a25fffff,12.971143,77.55237
-3,"Hongasandra, HSR Layout",HSR Layout,Hongasandra,71.8,10,168332,0,168332.0,36,4,0,Hongasandra,832,8861892407fffff,12.89605,77.626923
-4,"Ilyas Nagar, JP Nagar",JP Nagar,Ilyas Nagar,71.6,11,161242,1,80621.0,34,2,0,Jaya Prakash Nagar,423,88618924abfffff,12.903742,77.572297
-5,"Rukmini Nagara, Nagasandra",Nagasandra,Rukmini Nagara,71.5,12,143080,0,143080.0,45,2,0,Dasarahalli,329,88601459e9fffff,13.046055,77.511513
-6,"Banashankari 1st Stage, Banashankari",Banashankari,Banashankari 1st Stage,70.9,13,244616,2,81538.66666666667,15,2,0,Deepanjali Nagar,2010,8860145a0dfffff,12.941222,77.551871
-7,"Maruthi Layout, BTM Layout",BTM Layout,Maruthi Layout,70.9,14,160077,21,7276.227272727273,69,2,4,BTM Layout,301,88618925ddfffff,12.918581,77.606239
-8,"Attiguppe, Vijaya Nagar",Vijaya Nagar,Attiguppe,69.4,17,168883,9,16888.3,23,2,0,Attiguppe,329,8860145a35fffff,12.963731,77.531196
-9,"Kurubara Halli, Basaveshwaranagar",Basaveshwaranagar,Kurubara Halli,69.0,20,204785,2,68261.66666666667,19,1,0,Rajajinagar,1481,8860145861fffff,13.001114,77.536027
-10,"Ranasingpete, Chikkapete",Chikkapete,Ranasingpete,66.9,42,114521,3,28630.25,39,7,0,Krishna Rajendra Market,335,8860145b59fffff,12.963593,77.573299
+site_rank,label,area,locality,score,city_rank,catch_pop,n_cafes,people_per_cafe,n_offices,n_education,n_malls,metro_name,metro_dist_m,h3,lat,lon,street_view_url
+1,"Prakash Nagar, Malleswaram",Malleswaram,Prakash Nagar,75.4,1,176662,4,35332.4,48,5,2,Srirampura,406,8860145b03fffff,12.993543,77.565377,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.993543,77.565377"
+2,"Cholourpalya, Kempapura Agrahara",Kempapura Agrahara,Cholourpalya,75.3,2,244834,5,40805.666666666664,7,1,1,Magadi Road,593,8860145a25fffff,12.971143,77.55237,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.971143,77.552370"
+3,"Hongasandra, HSR Layout",HSR Layout,Hongasandra,71.8,10,168332,0,168332.0,36,4,0,Hongasandra,832,8861892407fffff,12.89605,77.626923,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.896050,77.626923"
+4,"Ilyas Nagar, JP Nagar",JP Nagar,Ilyas Nagar,71.6,11,161242,1,80621.0,34,2,0,Jaya Prakash Nagar,423,88618924abfffff,12.903742,77.572297,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.903742,77.572297"
+5,"Rukmini Nagara, Nagasandra",Nagasandra,Rukmini Nagara,71.5,12,143080,0,143080.0,45,2,0,Dasarahalli,329,88601459e9fffff,13.046055,77.511513,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.046055,77.511513"
+6,"Banashankari 1st Stage, Banashankari",Banashankari,Banashankari 1st Stage,70.9,13,244616,2,81538.66666666667,15,2,0,Deepanjali Nagar,2010,8860145a0dfffff,12.941222,77.551871,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.941222,77.551871"
+7,"Maruthi Layout, BTM Layout",BTM Layout,Maruthi Layout,70.9,14,160077,21,7276.227272727273,69,2,4,BTM Layout,301,88618925ddfffff,12.918581,77.606239,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.918581,77.606239"
+8,"Attiguppe, Vijaya Nagar",Vijaya Nagar,Attiguppe,69.4,17,168883,9,16888.3,23,2,0,Attiguppe,329,8860145a35fffff,12.963731,77.531196,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.963731,77.531196"
+9,"Kurubara Halli, Basaveshwaranagar",Basaveshwaranagar,Kurubara Halli,69.0,20,204785,2,68261.66666666667,19,1,0,Rajajinagar,1481,8860145861fffff,13.001114,77.536027,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=13.001114,77.536027"
+10,"Ranasingpete, Chikkapete",Chikkapete,Ranasingpete,66.9,42,114521,3,28630.25,39,7,0,Krishna Rajendra Market,335,8860145b59fffff,12.963593,77.573299,"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=12.963593,77.573299"

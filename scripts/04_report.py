@@ -199,7 +199,9 @@ def web_map(hexes, sites, cafes, metro, boundary):
         html = (f"<b>#{r['site_rank']} {r['label']}</b><br>Score <b>{r['score']}</b> "
                 f"(city rank {r['city_rank']})<br>{r['catch_pop']:,} residents within 1 km<br>"
                 f"{r['n_cafes']} existing cafés · {r['n_offices']} offices · {r['n_education']} colleges"
-                f"<br>{r['metro_dist_m']:,} m to {r['metro_name']} metro")
+                f"<br>{r['metro_dist_m']:,} m to {r['metro_name']} metro"
+                f'<br><a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={r["lat"]},{r["lon"]}"'
+                f' target="_blank" rel="noopener">Open Street View ↗</a>')
         folium.Marker([r["lat"], r["lon"]], popup=folium.Popup(html, max_width=280),
                       tooltip=f"#{r['site_rank']} {r['label']}",
                       icon=folium.DivIcon(html=f'<div style="background:#c62828;color:white;border:2px solid white;'
