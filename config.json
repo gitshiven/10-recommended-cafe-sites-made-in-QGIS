@@ -1,0 +1,117 @@
+{
+  "project": {
+    "title": "Where should the next café open in Bengaluru?",
+    "client_brief": "A specialty coffee chain wants to open 10 new outlets in Bengaluru and needs a data-driven shortlist of locations.",
+    "author": "Shiven Singh",
+    "osm_relation_id": 7902476,
+    "analysis_crs": "EPSG:32643",
+    "h3_resolution": 8
+  },
+  "data_sources": {
+    "population": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2025_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_POP_E2025_GLOBE_R2023A_54009_100_V1_0_R8_C26.zip",
+    "ward_boundaries": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Bangalore/BBMP_oldWards.geojson",
+    "ward_census_2011": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_wards_in_Bangalore_(2009%E2%80%932023)",
+    "overpass_url": "https://overpass-api.de/api/interpreter",
+    "user_agent": "bengaluru-site-selection-portfolio/1.0"
+  },
+  "osm_layers": {
+    "cafes": [
+      "nwr[\"amenity\"=\"cafe\"]"
+    ],
+    "offices": [
+      "nwr[\"office\"]",
+      "nwr[\"building\"~\"^(office|commercial)$\"]"
+    ],
+    "education": [
+      "nwr[\"amenity\"~\"^(college|university)$\"]"
+    ],
+    "malls": [
+      "nwr[\"shop\"=\"mall\"]"
+    ],
+    "metro_stations": [
+      "nwr[\"railway\"=\"station\"][\"station\"=\"subway\"]",
+      "nwr[\"railway\"=\"station\"][\"network\"~\"Namma Metro\",i]"
+    ],
+    "bus_stops": [
+      "node[\"highway\"=\"bus_stop\"]"
+    ],
+    "localities": [
+      "node[\"place\"~\"^(suburb|neighbourhood|quarter)$\"]"
+    ]
+  },
+  "analysis": {
+    "catchment_radius_m": 1000,
+    "metro_distance_cap_m": 3000,
+    "min_catchment_population": 20000,
+    "top_n_sites": 10,
+    "min_site_spacing_m": 2000,
+    "footfall_weights": {
+      "offices": 1.0,
+      "education": 3.0,
+      "malls": 5.0
+    }
+  },
+  "weights": {
+    "demand": 0.3,
+    "market_gap": 0.25,
+    "footfall": 0.25,
+    "transit": 0.2
+  },
+  "sensitivity_scenarios": {
+    "Balanced (base)": {
+      "demand": 0.3,
+      "market_gap": 0.25,
+      "footfall": 0.25,
+      "transit": 0.2
+    },
+    "Residential demand": {
+      "demand": 0.5,
+      "market_gap": 0.2,
+      "footfall": 0.15,
+      "transit": 0.15
+    },
+    "Avoid competition": {
+      "demand": 0.2,
+      "market_gap": 0.5,
+      "footfall": 0.15,
+      "transit": 0.15
+    },
+    "Office & campus crowd": {
+      "demand": 0.15,
+      "market_gap": 0.2,
+      "footfall": 0.5,
+      "transit": 0.15
+    },
+    "Transit-led": {
+      "demand": 0.2,
+      "market_gap": 0.15,
+      "footfall": 0.15,
+      "transit": 0.5
+    },
+    "Equal weights": {
+      "demand": 0.25,
+      "market_gap": 0.25,
+      "footfall": 0.25,
+      "transit": 0.25
+    }
+  },
+  "view_3d": {
+    "metres_per_score_point": 45,
+    "score_floor": 30,
+    "pin_height_m": 3600,
+    "cameras": {
+      "overview": {
+        "look_at": "city",
+        "distance_m": 37000,
+        "pitch_deg": 52,
+        "heading_deg": 0
+      },
+      "closeup": {
+        "look_at": "top_sites",
+        "distance_m": 21000,
+        "pitch_deg": 60,
+        "heading_deg": 35
+      }
+    }
+  }
+}

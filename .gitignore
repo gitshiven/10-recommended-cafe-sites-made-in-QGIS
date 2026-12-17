@@ -1,0 +1,16 @@
+# Large or re-downloadable inputs (run scripts/01_download_data.py to recreate)
+data/raw/*.zip
+data/raw/*.tif
+
+# Intermediate rasters and SQLite side files
+data/processed/population_ghsl_raw_100m.tif
+data/processed/ward_correction_factor_100m.tif
+*.aux.xml
+*.gpkg-shm
+*.gpkg-wal
+*.qgz~
+outputs/maps/*.pgw
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

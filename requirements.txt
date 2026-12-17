@@ -1,0 +1,12 @@
+# Regular Python 3.10+ (steps 1 and 4). Steps 2 and 3 run on the Python bundled with QGIS 3.40+.
+geopandas>=1.0
+pyogrio>=0.9
+shapely>=2.0
+pyproj>=3.6
+pandas>=2.0
+requests>=2.31
+h3>=4.0
+lxml>=5.0
+folium>=0.17
+matplotlib>=3.8
+pypdf>=4.0

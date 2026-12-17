@@ -1,0 +1,1255 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T11:14:27Z",
+    "timestamp_areas_base": "2026-12-17T05:04:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1387516391,
+  "lat": 12.9803877,
+  "lon": 77.6046163,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:street": "Infantry Road",
+    "name": "Gem Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 1824140227,
+  "lat": 12.9423120,
+  "lon": 77.6080200,
+  "tags": {
+    "addr:street": "Hosur Road",
+    "name": "Manokamana Cermanic",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 2910639885,
+  "lat": 12.9219037,
+  "lon": 77.6203113,
+  "tags": {
+    "check_date": "2024-08-29",
+    "name": "Market Square Value Mall",
+    "shop": "mall",
+    "source": "survey",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4487965892,
+  "lat": 12.8908667,
+  "lon": 77.5977130,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housenumber": "1402",
+    "addr:postcode": "560076",
+    "addr:street": "Bilekahalli Village",
+    "name": "South India Shopping Mall",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4564481189,
+  "lat": 12.9578822,
+  "lon": 77.7160787,
+  "tags": {
+    "name": "HyperCity",
+    "name:en": "Big Bazaar",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5915409398,
+  "lat": 12.9337996,
+  "lon": 77.6159147,
+  "tags": {
+    "name": "Tibet Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6095248119,
+  "lat": 12.9567706,
+  "lon": 77.7007709,
+  "tags": {
+    "air_conditioning": "yes",
+    "check_date": "2026-03-16",
+    "level": "0;1;2;3",
+    "name": "KLM Fashion Mall",
+    "operator": "Sai Silks (Kalamandir) Ltd",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+91 80 4374 6553",
+    "shop": "mall",
+    "source": "survey",
+    "website": "https://www.klmfashionmall.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6095248120,
+  "lat": 12.9565198,
+  "lon": 77.6976884,
+  "tags": {
+    "check_date": "2025-06-14",
+    "name": "Brand Factory",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 6698273388,
+  "lat": 12.9773998,
+  "lon": 77.5762252,
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "Gandhi Nagar 2nd Cross",
+    "name": "Grand Majestic Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 7164323510,
+  "lat": 12.9216966,
+  "lon": 77.6203180,
+  "tags": {
+    "check_date": "2024-08-29",
+    "name": "Davanam Sarovar Portico Suites",
+    "shop": "mall",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9952687935,
+  "lat": 12.9734315,
+  "lon": 77.6112855,
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:housenumber": "47/48",
+    "addr:postcode": "560025",
+    "addr:street": "Residency Road",
+    "name": "Star Bazaar",
+    "opening_hours": "Mo-Fr 11:30-21:30; Sa-Su 11:00-22:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11898007114,
+  "lat": 13.0047715,
+  "lon": 77.5693819,
+  "tags": {
+    "check_date": "2024-05-12",
+    "name": "Manyavar Mohey",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11898026449,
+  "lat": 13.0006043,
+  "lon": 77.5694526,
+  "tags": {
+    "check_date": "2024-05-12",
+    "name": "Kamakshi Silk",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 12644777546,
+  "lat": 12.9825963,
+  "lon": 77.6108753,
+  "tags": {
+    "name": "Westside",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 23542631,
+  "center": {
+    "lat": 12.9345856,
+    "lon": 77.6112435
+  },
+  "tags": {
+    "alt_name": "Forum Mall",
+    "landuse": "retail",
+    "name": "Nexus Koramangala",
+    "official_name": "Nexus Mall, Koramangala",
+    "old_name": "The Forum",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "shop": "mall",
+    "start_date": "2004",
+    "toilets": "yes",
+    "toilets:wheelchair": "yes",
+    "website": "https://www.nexusselecttrust.com/nexus-koramangala",
+    "wheelchair": "yes",
+    "wikidata": "Q7734919",
+    "wikipedia": "en:Nexus Mall (Koramangala)"
+  }
+},
+{
+  "type": "way",
+  "id": 38773290,
+  "center": {
+    "lat": 12.9723089,
+    "lon": 77.5959385
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housenumber": "24",
+    "addr:postcode": "560001",
+    "addr:street": "Vittal Mallya Road",
+    "landuse": "commercial",
+    "name": "UB City",
+    "shop": "mall",
+    "wheelchair": "limited",
+    "wikidata": "Q3595524",
+    "wikimedia_commons": "Category:UB City",
+    "wikipedia": "en:UB City"
+  }
+},
+{
+  "type": "way",
+  "id": 41748510,
+  "center": {
+    "lat": 12.9661345,
+    "lon": 77.7178871
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560037",
+    "addr:street": "Kundalahalli Main Road",
+    "building": "construction",
+    "construction": "office",
+    "email": "info.cosmos@pantaloon.com",
+    "name": "Brookfield Mall",
+    "shop": "mall",
+    "website": "https://www.brookefieldmall.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 42655444,
+  "center": {
+    "lat": 13.0942029,
+    "lon": 77.5951482
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "The Galleria Mall",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa,Su 10:00-22:00",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 99178891,
+  "center": {
+    "lat": 12.9596966,
+    "lon": 77.7479463
+  },
+  "tags": {
+    "addr:city": "Whitefield, Bangalore",
+    "addr:housenumber": "62",
+    "addr:postcode": "560066",
+    "addr:street": "Whitefield Main Road",
+    "check_date": "2025-06-14",
+    "email": "infodesk.fvm@crpmm.com",
+    "landuse": "retail",
+    "name": "Nexus Whitefield",
+    "old_name": "Forum Neighbourdhood Mall",
+    "phone": "+91-80-25043800;+91-80-25043700",
+    "shop": "mall",
+    "toilets": "yes",
+    "website": "http://www.forumvaluemall.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 111996869,
+  "center": {
+    "lat": 12.9375355,
+    "lon": 77.6281117
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "alt_name": "Salarpuria Oasis",
+    "building": "yes",
+    "name": "Oasis Centre",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 111997549,
+  "center": {
+    "lat": 12.9700438,
+    "lon": 77.6096803
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:hamlet": "Ashok Nagar",
+    "addr:postcode": "560025",
+    "addr:street": "Magrath Road",
+    "building": "retail",
+    "building:levels": "6",
+    "email": "customerservice@garudamall.net",
+    "name": "Garuda Mall",
+    "name:kn": "ಗರುಡ ಮಾಲ್",
+    "opening_hours": "10:00-22:00",
+    "shop": "mall",
+    "toilets": "yes",
+    "website": "https://garudamall.in/garuda-mall/",
+    "wikidata": "Q3811237",
+    "wikimedia_commons": "Category:Garuda Mall",
+    "wikipedia": "en:Garuda Mall"
+  }
+},
+{
+  "type": "way",
+  "id": 118923756,
+  "center": {
+    "lat": 12.9143393,
+    "lon": 77.5994538
+  },
+  "tags": {
+    "building": "retail",
+    "name": "Gopalan Innovation Mall",
+    "name:kn": "ಗೋಪಾಲನ್ ಮಾಲ್",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "shop": "mall",
+    "toilets": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 124394941,
+  "center": {
+    "lat": 12.9869853,
+    "lon": 77.7364154
+  },
+  "tags": {
+    "addr:city": "bangalore",
+    "addr:district": "Bengaluru Urban",
+    "addr:postcode": "560066",
+    "addr:street": "Whitefield Road",
+    "building": "retail",
+    "building:levels": "4",
+    "building:levels:underground": "3",
+    "building:material": "glass",
+    "building:underground:levels": "-1",
+    "check_date": "2025-10-04",
+    "internet_access": "no",
+    "name": "Park Square Mall",
+    "phone": "+91 080 41880000",
+    "roof:shape": "flat",
+    "shop": "mall",
+    "source": "survey",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 133355000,
+  "center": {
+    "lat": 12.9586350,
+    "lon": 77.6567676
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housenumber": "97",
+    "addr:postcode": "560017",
+    "addr:street": "Old Airport Road",
+    "alt_name": "Total Mall",
+    "building": "retail",
+    "building:levels": "5",
+    "name": "Kemp Fort Mall",
+    "old_name": "Kemp Fort",
+    "opening_hours": "10:00-22:00",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 134100146,
+  "center": {
+    "lat": 12.9355908,
+    "lon": 77.5177172
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:street": "Mysore Road",
+    "landuse": "commercial",
+    "name": "Gopalan Arcade Mall",
+    "operator": "Gopalan Enterprises",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 141502108,
+  "center": {
+    "lat": 12.9722407,
+    "lon": 77.6066085
+  },
+  "tags": {
+    "addr:street": "Brigade Road",
+    "building": "retail",
+    "building:levels": "4",
+    "building:material": "cement_block",
+    "check_date": "2023-12-30",
+    "name": "Mota Royal Arcade",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 147558632,
+  "center": {
+    "lat": 12.9734209,
+    "lon": 77.6203628
+  },
+  "tags": {
+    "alt_name": "Lido Mall",
+    "landuse": "retail",
+    "loc_name": "GESCO Lido Centre",
+    "name": "One M G Road",
+    "name:en": "1 MG Road",
+    "old_name": "Lido Talkies",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 148852231,
+  "center": {
+    "lat": 13.0490834,
+    "lon": 77.5933929
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Esteem Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 164568988,
+  "center": {
+    "lat": 12.9162855,
+    "lon": 77.5922311
+  },
+  "tags": {
+    "addr:housename": "Mantri Junction",
+    "building": "retail",
+    "check_date": "2023-11-29",
+    "name": "Mantri Junction",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 166584397,
+  "center": {
+    "lat": 12.9585186,
+    "lon": 77.5534751
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "Gopalan Mall",
+    "name:kn": "ಗೋಪಾಲನ್ ಮಾಲ್",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 166612470,
+  "center": {
+    "lat": 12.9829087,
+    "lon": 77.5594515
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "Golden Heights Mall",
+    "shop": "mall",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 166853467,
+  "center": {
+    "lat": 12.9123867,
+    "lon": 77.6006154
+  },
+  "tags": {
+    "alt_name": "Mantri Commerce",
+    "landuse": "retail",
+    "name": "Commerce @ Mantri",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 176675169,
+  "center": {
+    "lat": 12.9929432,
+    "lon": 77.6615107
+  },
+  "tags": {
+    "addr:street": "Old Madras Road",
+    "air_conditioning": "yes",
+    "building": "retail",
+    "building:levels": "5",
+    "check_date": "2026-06-09",
+    "name": "Gopalan Signature Mall",
+    "roof:levels": "0",
+    "shop": "mall",
+    "toilets": "yes",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 180837206,
+  "center": {
+    "lat": 13.0109648,
+    "lon": 77.5552202
+  },
+  "tags": {
+    "addr:housenumber": "26/1",
+    "addr:postcode": "560055",
+    "addr:street": "Dr. Rajkumar Road",
+    "internet_access": "wlan",
+    "landuse": "retail",
+    "name": "Orion Mall",
+    "name:hi": "ओरियन मॉल",
+    "phone": "+918067282222",
+    "shop": "mall",
+    "toilets": "yes",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 182175832,
+  "center": {
+    "lat": 12.9934419,
+    "lon": 77.6640393
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housename": "Nagavarapalya",
+    "addr:housenumber": "86",
+    "addr:postcode": "560016",
+    "addr:street": "Swamy Vivekananda Road (Old Madras Road)",
+    "building": "retail",
+    "name": "Gopalan Grand Mall",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 182486681,
+  "center": {
+    "lat": 12.9752286,
+    "lon": 77.6055684
+  },
+  "tags": {
+    "historic:name": "British Imperial Bank",
+    "landuse": "retail",
+    "name": "Shrungar Shopping Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 192047505,
+  "center": {
+    "lat": 13.0122259,
+    "lon": 77.5539301
+  },
+  "tags": {
+    "building": "mall",
+    "name": "@home",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 239585279,
+  "center": {
+    "lat": 12.9219021,
+    "lon": 77.6203840
+  },
+  "tags": {
+    "addr:street": "Madiwala Sarajpura Road",
+    "alt_name": "Madivala Commercial Plaza",
+    "landuse": "retail",
+    "name": "Market Square Mall",
+    "official_name": "BBMP Commercial Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 243929433,
+  "center": {
+    "lat": 12.9076733,
+    "lon": 77.6011903
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:housenumber": "172/1 Srinivas Industrial Estate",
+    "addr:postcode": "560076",
+    "addr:street": "Bannerghatta Road",
+    "alt_name": "Vega City Mall",
+    "building": "commercial",
+    "building:levels": "6",
+    "email": "info@vegacitymall.com",
+    "name": "Nexus Vega City",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "payment:cards": "yes",
+    "payment:coins": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:google_pay": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:visa": "yes",
+    "phone": "+91 80 67922333, +91 80 67922444",
+    "shop": "mall",
+    "toilets": "yes",
+    "website": "https://vegacitymall.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 323810985,
+  "center": {
+    "lat": 12.9735480,
+    "lon": 77.5516898
+  },
+  "tags": {
+    "addr:street": "Magadi Road",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "GT World Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 343621794,
+  "center": {
+    "lat": 12.9262622,
+    "lon": 77.6753341
+  },
+  "tags": {
+    "addr:city": "bengaluru",
+    "addr:postcode": "560103",
+    "addr:street": "Soul space spirit,bellandur,varthur hobli",
+    "air_conditioning": "yes",
+    "building": "mall",
+    "building:levels": "6",
+    "name": "Reliance Centro",
+    "shop": "mall",
+    "toilets": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 346503525,
+  "center": {
+    "lat": 13.0246632,
+    "lon": 77.5486919
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:country": "IN",
+    "addr:housenumber": "9/36",
+    "addr:place": "Yeshwanthpur",
+    "addr:postcode": "560022",
+    "addr:street": "Tumkur Road",
+    "building": "retail",
+    "email": "info@sapphirecentre.com",
+    "name": "Vaishnavi Sapphire Centre",
+    "opening_hours": "09:00-23:00",
+    "phone": "080-29724422",
+    "shop": "mall",
+    "toilets": "yes",
+    "website": "https://www.sapphirecentre.com"
+  }
+},
+{
+  "type": "way",
+  "id": 346504152,
+  "center": {
+    "lat": 12.9656763,
+    "lon": 77.5616212
+  },
+  "tags": {
+    "alt_name": "Binnypet Mall",
+    "building": "yes",
+    "name": "ETA Namma Mall",
+    "name:en": "ETA Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 346526279,
+  "center": {
+    "lat": 12.9942950,
+    "lon": 77.5842978
+  },
+  "tags": {
+    "building": "yes",
+    "name": "RainTree",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 346807771,
+  "center": {
+    "lat": 13.0284131,
+    "lon": 77.5723174
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:street": "80 Feet Road",
+    "building": "yes",
+    "name": "Max",
+    "operator": "Max",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 347060424,
+  "center": {
+    "lat": 12.9734475,
+    "lon": 77.6217468
+  },
+  "tags": {
+    "building": "retail",
+    "name": "Lido Mall",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 348202500,
+  "center": {
+    "lat": 12.9158099,
+    "lon": 77.6103436
+  },
+  "tags": {
+    "addr:housenumber": "114",
+    "addr:street": "16th Main Road",
+    "building": "yes",
+    "name": "ND Fusion Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 385070464,
+  "center": {
+    "lat": 13.0012762,
+    "lon": 77.6326046
+  },
+  "tags": {
+    "name": "Orion East Mall",
+    "operator": "Orion Malls",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 437438963,
+  "center": {
+    "lat": 12.9915771,
+    "lon": 77.5705772
+  },
+  "tags": {
+    "addr:street": "Sampige Road, Malleshwaram",
+    "landuse": "retail",
+    "name": "Mantri Square",
+    "note": "Mall was sealed on 16th March 2024, reopened on 17th March 2024: https://www.deccanherald.com/india/karnataka/bengaluru/mantri-mall-reopens-after-being-sealed-over-tax-dues-2940800",
+    "shop": "mall",
+    "wheelchair": "yes",
+    "wikidata": "Q6752215",
+    "wikimedia_commons": "Category:Mantri Square",
+    "wikipedia": "en:Mantri Square"
+  }
+},
+{
+  "type": "way",
+  "id": 450550411,
+  "center": {
+    "lat": 12.9262202,
+    "lon": 77.6753775
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560103",
+    "addr:street": "Bellandur Main Road",
+    "air_conditioning": "yes",
+    "check_date": "2026-11-07",
+    "landuse": "retail",
+    "name": "Reliance Centro",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "mall",
+    "source": "survey",
+    "toilets": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 577663645,
+  "center": {
+    "lat": 12.9123841,
+    "lon": 77.6005095
+  },
+  "tags": {
+    "building": "retail",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 616049864,
+  "center": {
+    "lat": 12.8856846,
+    "lon": 77.5526718
+  },
+  "tags": {
+    "building": "retail",
+    "description": "Mantri Mall Kanakpura Road",
+    "name": "Mantri Mall Kanakpura Road",
+    "operator": "Mantri Builders",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 635509936,
+  "center": {
+    "lat": 13.0708864,
+    "lon": 77.5904608
+  },
+  "tags": {
+    "contact:instagram": "phoenixmoa",
+    "landuse": "retail",
+    "name": "Phoenix Mall of Asia",
+    "opening_hours": "10:00-01:00",
+    "operator": "The Phoenix Mills",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 635700526,
+  "center": {
+    "lat": 12.9895302,
+    "lon": 77.7280737
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "5",
+    "name": "Nexus Shantinekatan",
+    "nohousenumber": "yes",
+    "shop": "mall",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 668612930,
+  "center": {
+    "lat": 12.8758758,
+    "lon": 77.5957621
+  },
+  "tags": {
+    "building": "retail",
+    "name": "Royal Meenakshi Mall",
+    "name:en": "Royal Meenakshi Mall",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 710629582,
+  "center": {
+    "lat": 12.9754474,
+    "lon": 77.5768829
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:housenumber": "27",
+    "addr:street": "Kempegowda Road",
+    "building": "mall",
+    "contact:phone": "+91 9902222336",
+    "name": "Aishwarya Mall",
+    "name:kn": "ಐಶ್ವರ್ಯ",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "shop": "mall",
+    "website": "https://aishwaryamall.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 734149443,
+  "center": {
+    "lat": 12.9403168,
+    "lon": 77.5250986
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "4",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 773577281,
+  "center": {
+    "lat": 13.0975628,
+    "lon": 77.5838593
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:hamlet": "Yelahanka 3rd Stage",
+    "addr:postcode": "560064",
+    "addr:street": "1st A Main Road",
+    "addr:suburb": "Yelahanka",
+    "alt_name": "Reliance Centro Mall",
+    "check_date": "2024-05-25",
+    "loc_name": "Garuda Mall, Yelahanka",
+    "name": "Centro Mall",
+    "old_name": "Yelahanka Central Garuda Mall",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1035562473,
+  "center": {
+    "lat": 12.9752362,
+    "lon": 77.6022080
+  },
+  "tags": {
+    "check_date": "2025-02-15",
+    "developer": "Sobha Group",
+    "landuse": "retail",
+    "name": "1 Sobha",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1064418710,
+  "center": {
+    "lat": 12.9731949,
+    "lon": 77.6069935
+  },
+  "tags": {
+    "alt_name": "Prestige 5th Avenue",
+    "building": "retail",
+    "building:levels": "4",
+    "name": "5th Avenue Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1093601602,
+  "center": {
+    "lat": 12.9727109,
+    "lon": 77.6065571
+  },
+  "tags": {
+    "alt_name": "Prestige Forum Rex Walk",
+    "architect": "Thomas Associates",
+    "check_date": "2024-11-24",
+    "developer": "Prestige Group",
+    "landuse": "retail",
+    "name": "Forum Rex Walk",
+    "shop": "mall",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1118946172,
+  "center": {
+    "lat": 12.8856985,
+    "lon": 77.5528042
+  },
+  "tags": {
+    "alt_name": "Mantri Mall Kanakpura Road",
+    "landuse": "retail",
+    "name": "Prestige",
+    "note": "Originally built by Mantri as a retail development named Mantri Arena. Sold to Prestige Group in 2026 as part of bankruptcy proceedings.",
+    "old_name": "Mantri Arena",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1119196152,
+  "center": {
+    "lat": 12.8880458,
+    "lon": 77.5628080
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:district": "Bengaluru",
+    "addr:postcode": "560062",
+    "addr:street": "Kanakapura Road",
+    "air_conditioning": "yes",
+    "alt_name": "Forum Kanakapura",
+    "building": "mall",
+    "building:levels": "4",
+    "landuse": "retail",
+    "layer": "-1",
+    "name": "Forum South Bengaluru",
+    "not:name": "Prestige Forum Falcon City Mall",
+    "operator": "Forum",
+    "shop": "mall",
+    "website": "https://www.forummalls.in",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1124233387,
+  "center": {
+    "lat": 12.9708539,
+    "lon": 77.6073681
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "Eva Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1148303801,
+  "center": {
+    "lat": 12.8951331,
+    "lon": 77.6571353
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "name": "PNR Felicity",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1242203419,
+  "center": {
+    "lat": 12.9289418,
+    "lon": 77.5913637
+  },
+  "tags": {
+    "name": "Garuda Swagath Mall",
+    "name:kn": "ಗರುಡ ಸ್ವಾಗತ್ ಮಾಲ್",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1252736692,
+  "center": {
+    "lat": 13.0834421,
+    "lon": 77.6436248
+  },
+  "tags": {
+    "alt_name": "Bhartiya City Mall",
+    "landuse": "retail",
+    "name": "Bhartiya Mall",
+    "official_name": "Bhartiya City Center",
+    "shop": "mall",
+    "website": "https://bhartiyacity.com/bhartiya-city-centre/"
+  }
+},
+{
+  "type": "way",
+  "id": 1274696768,
+  "center": {
+    "lat": 12.9333070,
+    "lon": 77.7452318
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "6",
+    "building:levels:underground": "3",
+    "name": "Arcadia",
+    "official_name": "Arcadia at Brigade Cornerstone Utopia",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1308108346,
+  "center": {
+    "lat": 12.9184562,
+    "lon": 77.7280179
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "CSK Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1313808116,
+  "center": {
+    "lat": 12.8916568,
+    "lon": 77.5977538
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "Centro Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1324924809,
+  "center": {
+    "lat": 13.0300681,
+    "lon": 77.6621769
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Reliance Smartpoint",
+    "shop": "mall",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1350416432,
+  "center": {
+    "lat": 12.9094652,
+    "lon": 77.5130242
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "YGR Signature Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "relation",
+  "id": 4652245,
+  "center": {
+    "lat": 12.9797720,
+    "lon": 77.6069575
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:district": "Bengaluru Urban",
+    "addr:housenumber": "84,85",
+    "addr:postcode": "560001",
+    "addr:street": "Infantry Road",
+    "building": "retail",
+    "building:levels": "2",
+    "name": "Safina Plaza",
+    "shop": "mall",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9636042,
+  "center": {
+    "lat": 12.9963440,
+    "lon": 77.6953449
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "4",
+    "building:levels:underground": "1",
+    "check_date": "2024-05-04",
+    "internet_access": "no",
+    "name": "VR Bengaluru",
+    "shop": "mall",
+    "type": "multipolygon",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 18606375,
+  "center": {
+    "lat": 12.9969747,
+    "lon": 77.6964687
+  },
+  "tags": {
+    "building": "retail",
+    "building:levels": "3",
+    "building:levels:underground": "2",
+    "check_date": "2023-04-05",
+    "height": "15.75",
+    "name": "Phoenix Market City",
+    "note": "Proposed expansion of 2 hotel floors, height after expansion: 28.40 meters",
+    "shop": "mall",
+    "toilets": "yes",
+    "type": "multipolygon",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,7421 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-17T11:12:26Z",
+    "timestamp_areas_base": "2026-12-17T05:04:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 266739260,
+  "lat": 12.8630037,
+  "lon": 77.6594242,
+  "tags": {
+    "amenity": "college",
+    "name": "International Business School"
+  }
+},
+{
+  "type": "node",
+  "id": 446045650,
+  "lat": 13.0151185,
+  "lon": 77.5681179,
+  "tags": {
+    "amenity": "college",
+    "name": "Centre for Product Design and Manufacturing (CPDM)",
+    "short_name": "CPDM"
+  }
+},
+{
+  "type": "node",
+  "id": 446045651,
+  "lat": 13.0132383,
+  "lon": 77.5686174,
+  "tags": {
+    "addr:housename": "SID Complex",
+    "addr:postcode": "560012",
+    "amenity": "college",
+    "name": "CiSTUP"
+  }
+},
+{
+  "type": "node",
+  "id": 446046410,
+  "lat": 13.0155209,
+  "lon": 77.5681206,
+  "tags": {
+    "amenity": "college",
+    "name": "Interdisciplinary Centre for Energy Research",
+    "short_name": "ICER"
+  }
+},
+{
+  "type": "node",
+  "id": 446049321,
+  "lat": 13.0158581,
+  "lon": 77.5683888,
+  "tags": {
+    "amenity": "college",
+    "name": "Interdisciplinary Centre for Water Research",
+    "short_name": "ICWR"
+  }
+},
+{
+  "type": "node",
+  "id": 446049323,
+  "lat": 13.0164088,
+  "lon": 77.5682496,
+  "tags": {
+    "amenity": "college",
+    "name": "Organic Chemistry",
+    "short_name": "OC",
+    "website": "https://orgchem.iisc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 446049326,
+  "lat": 13.0168560,
+  "lon": 77.5682738,
+  "tags": {
+    "amenity": "college",
+    "name": "Inorganic and Physical Chemistry",
+    "short_name": "IPC",
+    "website": "https://ipc.iisc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 446054726,
+  "lat": 13.0173833,
+  "lon": 77.5659752,
+  "tags": {
+    "amenity": "college",
+    "name": "Central Purchase and Stores"
+  }
+},
+{
+  "type": "node",
+  "id": 446055066,
+  "lat": 13.0171773,
+  "lon": 77.5648502,
+  "tags": {
+    "amenity": "college",
+    "name": "Insdoc"
+  }
+},
+{
+  "type": "node",
+  "id": 446059520,
+  "lat": 13.0186339,
+  "lon": 77.5709242,
+  "tags": {
+    "alt_name": "Department of Electronic Systems Engineering",
+    "amenity": "college",
+    "name": "Electronic Systems Engineering",
+    "short_name": "DESE",
+    "website": "https://www.dese.iisc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 446059521,
+  "lat": 13.0175447,
+  "lon": 77.5700198,
+  "tags": {
+    "amenity": "college",
+    "name": "Joint Advanced Technology Programme"
+  }
+},
+{
+  "type": "node",
+  "id": 446059863,
+  "lat": 13.0185648,
+  "lon": 77.5645301,
+  "tags": {
+    "amenity": "college",
+    "name": "Amenities Hall"
+  }
+},
+{
+  "type": "node",
+  "id": 446059864,
+  "lat": 13.0180470,
+  "lon": 77.5649882,
+  "tags": {
+    "amenity": "college",
+    "name": "Tata Memorial Club"
+  }
+},
+{
+  "type": "node",
+  "id": 454090309,
+  "lat": 13.0268228,
+  "lon": 77.6329007,
+  "tags": {
+    "amenity": "college",
+    "name": "Florida College of Management and Computer Science"
+  }
+},
+{
+  "type": "node",
+  "id": 454090311,
+  "lat": 13.0269256,
+  "lon": 77.6329391,
+  "tags": {
+    "amenity": "college",
+    "name": "Florida College of Education"
+  }
+},
+{
+  "type": "node",
+  "id": 454090312,
+  "lat": 13.0271338,
+  "lon": 77.6330115,
+  "tags": {
+    "amenity": "college",
+    "name": "Florence College of Physiotherapy"
+  }
+},
+{
+  "type": "node",
+  "id": 593146903,
+  "lat": 13.0263130,
+  "lon": 77.5845772,
+  "tags": {
+    "amenity": "college",
+    "name": "National Bureau of Agriculturally Important Insects"
+  }
+},
+{
+  "type": "node",
+  "id": 638379029,
+  "lat": 13.0184079,
+  "lon": 77.5707285,
+  "tags": {
+    "amenity": "college",
+    "name": "Computer Aided Design Laboratory",
+    "short_name": "CAD Lab"
+  }
+},
+{
+  "type": "node",
+  "id": 660061427,
+  "lat": 13.0245647,
+  "lon": 77.5783085,
+  "tags": {
+    "amenity": "college",
+    "name": "RRI Hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 674755220,
+  "lat": 13.0137034,
+  "lon": 77.5816225,
+  "tags": {
+    "amenity": "college",
+    "name": "Light and Matter Physics"
+  }
+},
+{
+  "type": "node",
+  "id": 734864105,
+  "lat": 13.0145591,
+  "lon": 77.5608745,
+  "tags": {
+    "amenity": "college",
+    "name": "Student Amenities Center",
+    "short_name": "SAC"
+  }
+},
+{
+  "type": "node",
+  "id": 734864130,
+  "lat": 13.0179477,
+  "lon": 77.5661498,
+  "tags": {
+    "amenity": "college",
+    "name": "Student Council Office",
+    "office": "association"
+  }
+},
+{
+  "type": "node",
+  "id": 735032265,
+  "lat": 13.0163759,
+  "lon": 77.5651518,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-08-01",
+    "name": "Hostel Office"
+  }
+},
+{
+  "type": "node",
+  "id": 735032281,
+  "lat": 13.0129211,
+  "lon": 77.5690015,
+  "tags": {
+    "alt_name": "Innovation Center, SID",
+    "amenity": "college",
+    "name": "Society for Innovation and Development",
+    "short_name": "SID",
+    "website": "https://sid.iisc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 1015924225,
+  "lat": 12.9279136,
+  "lon": 77.5866159,
+  "tags": {
+    "amenity": "college",
+    "name": "Vijaya Pre-University College",
+    "name:kn": "ವಿಜಯ ಪದವಿಪೂರ್ವ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "node",
+  "id": 1024500710,
+  "lat": 12.9494661,
+  "lon": 77.7026457,
+  "tags": {
+    "amenity": "college",
+    "name": "Dr. Shyamala Reddy Dental College"
+  }
+},
+{
+  "type": "node",
+  "id": 1101095235,
+  "lat": 13.1246098,
+  "lon": 77.6202857,
+  "tags": {
+    "amenity": "college",
+    "name": "Bridavan College of Engineering"
+  }
+},
+{
+  "type": "node",
+  "id": 1185581661,
+  "lat": 13.0155366,
+  "lon": 77.5687483,
+  "tags": {
+    "amenity": "college",
+    "ele": "947.017090",
+    "name": "Society of Biological Chemists",
+    "wpt_description": "31-JAN-11 12:46:01AM",
+    "wpt_symbol": "Flag, Blue"
+  }
+},
+{
+  "type": "node",
+  "id": 1311760453,
+  "lat": 12.9001507,
+  "lon": 77.6301340,
+  "tags": {
+    "addr:city": "Bommanahalli, Bangalore",
+    "addr:postcode": "560068",
+    "addr:street": "Hosur Road",
+    "amenity": "college",
+    "fax": "+91-80-30219629",
+    "name": "The Oxford Dental College & Hospital",
+    "phone": "+91-80-30219626"
+  }
+},
+{
+  "type": "node",
+  "id": 1323652934,
+  "lat": 12.9551259,
+  "lon": 77.5741985,
+  "tags": {
+    "addr:city": "V V Puram, Bangalore",
+    "addr:postcode": "560004",
+    "addr:street": "Krishna Rajendra Road",
+    "amenity": "college",
+    "email": "chairman_bit@yahoo.in",
+    "fax": "+91-80-26526796",
+    "name": "Bangalore Institute of Technology",
+    "name:kn": "ಬೆಂಗಳೂರು ತಂತ್ರಿಕ ಮಹಾವಿದ್ಯಾಲಯ",
+    "phone": "+91-80-26615865;+91-80-26613237",
+    "website": "http://www.bit-bangalore.org",
+    "wheelchair": "no",
+    "wikidata": "Q4855053",
+    "wikimedia_commons": "Category:Bangalore Institute of Technology",
+    "wikipedia": "en:Bangalore Institute of Technology"
+  }
+},
+{
+  "type": "node",
+  "id": 1323663813,
+  "lat": 12.9564316,
+  "lon": 77.5741194,
+  "tags": {
+    "addr:city": "V V Puram, Bangalore",
+    "addr:postcode": "560004",
+    "addr:street": "Krishna Rajendra Road",
+    "amenity": "college",
+    "name": "Kempegowda Institute of Medical Sciences",
+    "wikidata": "Q6387052",
+    "wikipedia": "en:Kempegowda Institute of Medical Sciences"
+  }
+},
+{
+  "type": "node",
+  "id": 1323663819,
+  "lat": 12.9541058,
+  "lon": 77.5741524,
+  "tags": {
+    "addr:city": "V V Puram, Bangalore",
+    "addr:postcode": "560004",
+    "addr:street": "Krishna Rajendra Road",
+    "amenity": "college",
+    "name": "VV Puram College of Arts and Commerce",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1339732021,
+  "lat": 12.9089389,
+  "lon": 77.5664343,
+  "tags": {
+    "amenity": "college",
+    "name": "Dayanand Sagar College of Engineering"
+  }
+},
+{
+  "type": "node",
+  "id": 1466482752,
+  "lat": 12.9659306,
+  "lon": 77.6616713,
+  "tags": {
+    "amenity": "college",
+    "name": "Sacred Heart College"
+  }
+},
+{
+  "type": "node",
+  "id": 1603318749,
+  "lat": 12.9441664,
+  "lon": 77.5969354,
+  "tags": {
+    "amenity": "college",
+    "name": "Bangalore Institute of Dental Sciences",
+    "website": "https://bidsinstitution.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 1617398477,
+  "lat": 12.9865401,
+  "lon": 77.5772559,
+  "tags": {
+    "amenity": "college",
+    "name": "Yadava College",
+    "name:kn": "ಯಾದವ ಕಾಲೇಜು",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1837440175,
+  "lat": 12.9169487,
+  "lon": 77.6194004,
+  "tags": {
+    "amenity": "college",
+    "name": "Alliance Business School Admin Office",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 2002703954,
+  "lat": 12.8849462,
+  "lon": 77.5818317,
+  "tags": {
+    "amenity": "college",
+    "name": "Capitol College of Nursing"
+  }
+},
+{
+  "type": "node",
+  "id": 2028113926,
+  "lat": 13.0138137,
+  "lon": 77.5694411,
+  "tags": {
+    "amenity": "college",
+    "name": "Satish Dhawan Auditorium"
+  }
+},
+{
+  "type": "node",
+  "id": 2405794811,
+  "lat": 12.9444702,
+  "lon": 77.5847747,
+  "tags": {
+    "amenity": "college",
+    "name": "Horticulture Training Center"
+  }
+},
+{
+  "type": "node",
+  "id": 2475354324,
+  "lat": 13.0155815,
+  "lon": 77.6426558,
+  "tags": {
+    "addr:city": "Kalyan Nagar, Bangalore",
+    "addr:street": "7 Main Road",
+    "amenity": "college",
+    "check_date": "2024-07-06",
+    "name": "East Point College"
+  }
+},
+{
+  "type": "node",
+  "id": 2480884740,
+  "lat": 12.9753608,
+  "lon": 77.5313481,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housename": "Next to Shobhs Hospital, Vijayanagar",
+    "addr:postcode": "560040",
+    "addr:street": "Nagarabhavi Road",
+    "amenity": "college",
+    "name": "ASC Study Center"
+  }
+},
+{
+  "type": "node",
+  "id": 2480884757,
+  "lat": 12.9761551,
+  "lon": 77.5305492,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housename": "Near Shobha Hospital, Vijayangar",
+    "addr:postcode": "560079",
+    "addr:street": "60 Feet Road, Pattegarara Palya Main Road",
+    "amenity": "college",
+    "name": "ASC Degree College"
+  }
+},
+{
+  "type": "node",
+  "id": 2497073985,
+  "lat": 12.9900378,
+  "lon": 77.5377460,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housename": "Near Havanur Circle, Basaveshwara Nagar",
+    "addr:housenumber": "313, 313/A",
+    "addr:street": "1st main Basaveshwaranagar",
+    "amenity": "college",
+    "name": "Zee Institute of Creative Arts",
+    "name:en": "ZICA",
+    "operator": "Zee",
+    "phone": "+91 80 66490571"
+  }
+},
+{
+  "type": "node",
+  "id": 2514705834,
+  "lat": 12.9608934,
+  "lon": 77.5272890,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housename": "Chandra Layout",
+    "addr:street": "4th Main Road",
+    "amenity": "college",
+    "name": "Chandra Gymkhana Institute"
+  }
+},
+{
+  "type": "node",
+  "id": 2537637890,
+  "lat": 12.9797671,
+  "lon": 77.5858092,
+  "tags": {
+    "amenity": "college",
+    "name": "CMS"
+  }
+},
+{
+  "type": "node",
+  "id": 3001237835,
+  "lat": 13.0192552,
+  "lon": 77.5707254,
+  "tags": {
+    "amenity": "college",
+    "name": "Divecha Centre for Climate Change"
+  }
+},
+{
+  "type": "node",
+  "id": 3212034803,
+  "lat": 12.8872703,
+  "lon": 77.5817854,
+  "tags": {
+    "amenity": "college",
+    "name": "Amaravathy PU College"
+  }
+},
+{
+  "type": "node",
+  "id": 3214264917,
+  "lat": 12.9020523,
+  "lon": 77.6312610,
+  "tags": {
+    "alt_name": "TOCE",
+    "amenity": "college",
+    "check_date": "2026-02-24",
+    "name": "The Oxford College of Engineering",
+    "wikidata": "Q7755787",
+    "wikipedia": "en:The Oxford College of Engineering"
+  }
+},
+{
+  "type": "node",
+  "id": 3214435257,
+  "lat": 12.8990538,
+  "lon": 77.4963065,
+  "tags": {
+    "amenity": "college",
+    "name": "SJB Institute of Technology",
+    "phone": "08028612445",
+    "website": "https://www.sjbit.edu.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 3214475140,
+  "lat": 12.9218830,
+  "lon": 77.5675933,
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:district": "Bengaluru Urban",
+    "addr:postcode": "560070",
+    "addr:suburb": "Banashankari",
+    "alt_name": "BNMIT",
+    "amenity": "college",
+    "name": "BNM Institute of Technology",
+    "name:kn": "ಬಿ ಎನ್ ಎಮ್ ತಾಂತ್ರಿಕ ವಿದ್ಯಾಲಯ",
+    "phone": "08026711781",
+    "website": "https://www.bnmit.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 3369957259,
+  "lat": 12.9792701,
+  "lon": 77.6393682,
+  "tags": {
+    "amenity": "college",
+    "name": "Kairalee Nikethan Education Trust"
+  }
+},
+{
+  "type": "node",
+  "id": 3374315087,
+  "lat": 12.9774440,
+  "lon": 77.6367467,
+  "tags": {
+    "amenity": "college",
+    "name": "K M J College Of Nursing."
+  }
+},
+{
+  "type": "node",
+  "id": 3389094364,
+  "lat": 12.9824741,
+  "lon": 77.6381006,
+  "tags": {
+    "amenity": "college",
+    "name": "Business Excellence Institute"
+  }
+},
+{
+  "type": "node",
+  "id": 3393457970,
+  "lat": 12.9096963,
+  "lon": 77.5808492,
+  "tags": {
+    "amenity": "college",
+    "name": "The Oxford College of Hotel Management"
+  }
+},
+{
+  "type": "node",
+  "id": 3393457971,
+  "lat": 12.9098009,
+  "lon": 77.5808465,
+  "tags": {
+    "amenity": "college",
+    "name": "The Oxford Pre-University College"
+  }
+},
+{
+  "type": "node",
+  "id": 3393458919,
+  "lat": 12.9095343,
+  "lon": 77.5808465,
+  "tags": {
+    "amenity": "college",
+    "level": "0",
+    "name": "The Oxford Evening Polytechnic"
+  }
+},
+{
+  "type": "node",
+  "id": 3393458920,
+  "lat": 12.9098532,
+  "lon": 77.5808465,
+  "tags": {
+    "amenity": "college",
+    "name": "The Oxford Polytechnic"
+  }
+},
+{
+  "type": "node",
+  "id": 3556214254,
+  "lat": 12.9801411,
+  "lon": 77.6374953,
+  "tags": {
+    "amenity": "university",
+    "name": "FFE IT - Foundation for excellence india trust",
+    "name:kn": "ಎಫ್ಎಫ್ಇಐಟಿ"
+  }
+},
+{
+  "type": "node",
+  "id": 3691475331,
+  "lat": 12.9313595,
+  "lon": 77.5135774,
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:street": "Kenchenahalli Main Road",
+    "amenity": "college",
+    "name": "Urban DIET",
+    "name:kn": "ನಗರ ಡೈಟ್",
+    "operator": "Government"
+  }
+},
+{
+  "type": "node",
+  "id": 3702280940,
+  "lat": 12.9175685,
+  "lon": 77.6143926,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2025-08-16",
+    "name": "Iqra International School, Bangalore"
+  }
+},
+{
+  "type": "node",
+  "id": 3702281012,
+  "lat": 12.9195986,
+  "lon": 77.6085630,
+  "tags": {
+    "amenity": "college",
+    "name": "Wisdom International School"
+  }
+},
+{
+  "type": "node",
+  "id": 4004502433,
+  "lat": 12.9937650,
+  "lon": 77.5393225,
+  "tags": {
+    "amenity": "college",
+    "name": "S Cadambi Pre University College"
+  }
+},
+{
+  "type": "node",
+  "id": 4104411468,
+  "lat": 13.0788225,
+  "lon": 77.5717807,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-07-21",
+    "name": "Agricultural Engineering"
+  }
+},
+{
+  "type": "node",
+  "id": 4219746730,
+  "lat": 13.0165683,
+  "lon": 77.5709518,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-08-02",
+    "name": "Department of Computational and Data Sciences",
+    "short_name": "CDS"
+  }
+},
+{
+  "type": "node",
+  "id": 4219746731,
+  "lat": 13.0165580,
+  "lon": 77.5707323,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-08-02",
+    "name": "Supercomputer Education and Research Centre",
+    "short_name": "SERC"
+  }
+},
+{
+  "type": "node",
+  "id": 4307640439,
+  "lat": 12.9655881,
+  "lon": 77.6036377,
+  "tags": {
+    "amenity": "college",
+    "name": "Presidency University",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 4368861091,
+  "lat": 12.9748630,
+  "lon": 77.6021343,
+  "tags": {
+    "amenity": "college",
+    "name": "Stracey Memorial Composite PU College",
+    "name:en": "Stracey Memorial Composite PU College"
+  }
+},
+{
+  "type": "node",
+  "id": 4450210197,
+  "lat": 12.9237659,
+  "lon": 77.5696566,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housenumber": "428",
+    "addr:postcode": "560070",
+    "addr:street": "24th Cross Road",
+    "amenity": "college",
+    "name": "MVJ PU College"
+  }
+},
+{
+  "type": "node",
+  "id": 4477057217,
+  "lat": 12.9853846,
+  "lon": 77.5444298,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housenumber": "80",
+    "addr:postcode": "560079",
+    "addr:street": "1st Main Basaveshwaranagar",
+    "amenity": "college",
+    "contact:phone": "7022627374",
+    "contact:phone_2": "7022627325",
+    "name": "Allen Career Institute",
+    "website": "https://www.allen.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 4679825893,
+  "lat": 13.0439246,
+  "lon": 77.5800820,
+  "tags": {
+    "addr:city": "Bhoopasandra",
+    "addr:country": "IN",
+    "addr:housenumber": "2",
+    "addr:postcode": "560094",
+    "addr:street": "Cross Road",
+    "addr:suburb": "Vinayaka Layout",
+    "amenity": "college",
+    "contact:email": "info@brindavancollege.com",
+    "contact:fax": "+91-80-2341 7832",
+    "contact:phone": "+91-80-4331 7777",
+    "contact:website": "brindavancollege.com",
+    "name": "Brindavan College",
+    "name:en": "Brindavan College",
+    "name:fr": "Brindavan College",
+    "name:hi": "वृंदावन कॉलेज",
+    "name:kn": "ಬೃಂದಾವನ ಕಾಲೇಜು",
+    "name:ml": "ബൃന്ദാവൻ കോളെജ്",
+    "name:ta": "பிருந்தாவன் கல்லூரி",
+    "old_name": "National First Grade College"
+  }
+},
+{
+  "type": "node",
+  "id": 4987609421,
+  "lat": 13.0326900,
+  "lon": 77.6305228,
+  "tags": {
+    "amenity": "college",
+    "name": "Vbr pu college",
+    "name:en": "Vbr pu college"
+  }
+},
+{
+  "type": "node",
+  "id": 5157373778,
+  "lat": 12.9933689,
+  "lon": 77.5528214,
+  "tags": {
+    "amenity": "college",
+    "name": "Government First Grade College"
+  }
+},
+{
+  "type": "node",
+  "id": 5623433276,
+  "lat": 12.9848766,
+  "lon": 77.5559878,
+  "tags": {
+    "amenity": "college",
+    "name": "Rajajinagar PU Degree College"
+  }
+},
+{
+  "type": "node",
+  "id": 5922659279,
+  "lat": 12.9913348,
+  "lon": 77.5507951,
+  "tags": {
+    "amenity": "college",
+    "name": "Hindi Shikshak Training College"
+  }
+},
+{
+  "type": "node",
+  "id": 6175816263,
+  "lat": 13.0282133,
+  "lon": 77.6306485,
+  "tags": {
+    "amenity": "college",
+    "name": "Teacher's Academy Degree College"
+  }
+},
+{
+  "type": "node",
+  "id": 6536955969,
+  "lat": 13.0267394,
+  "lon": 77.5633585,
+  "tags": {
+    "amenity": "college",
+    "name": "IISc-ISRO Space Technology Cell"
+  }
+},
+{
+  "type": "node",
+  "id": 6570549326,
+  "lat": 13.0254093,
+  "lon": 77.5633894,
+  "tags": {
+    "amenity": "college",
+    "name": "Centre for High Energy Physics",
+    "short_name": "CHEP",
+    "website": "http://chep.iisc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 6570549327,
+  "lat": 13.0249311,
+  "lon": 77.5629804,
+  "tags": {
+    "amenity": "college",
+    "name": "Astronomy and Astrophysics Programme",
+    "short_name": "AAP",
+    "website": "https://physics.iisc.ac.in/~jap/"
+  }
+},
+{
+  "type": "node",
+  "id": 6570549328,
+  "lat": 13.0235748,
+  "lon": 77.5634176,
+  "tags": {
+    "amenity": "college",
+    "name": "Molecular Reproduction, Development & Genetics",
+    "short_name": "MRDG",
+    "website": "http://www.mrdg.iisc.ernet.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 6570549329,
+  "lat": 13.0234782,
+  "lon": 77.5643228,
+  "tags": {
+    "amenity": "college",
+    "name": "Microbiology & Cell Biology",
+    "short_name": "MCB",
+    "website": "https://mcbl.iisc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 6570549334,
+  "lat": 13.0233135,
+  "lon": 77.5637421,
+  "tags": {
+    "amenity": "college",
+    "name": "Centre for Ecological Sciences",
+    "short_name": "CES",
+    "website": "http://ces.iisc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 6570549335,
+  "lat": 13.0241471,
+  "lon": 77.5640331,
+  "tags": {
+    "amenity": "college",
+    "name": "Biochemistry",
+    "short_name": "BC",
+    "website": "https://biochem.iisc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 6577109017,
+  "lat": 13.0168248,
+  "lon": 77.5653917,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-08-01",
+    "name": "Centre for Cryogenic Technology",
+    "short_name": "CCT"
+  }
+},
+{
+  "type": "node",
+  "id": 6584009942,
+  "lat": 12.9741814,
+  "lon": 77.6081923,
+  "tags": {
+    "amenity": "college",
+    "name": "JD Institute of Fashion Technology"
+  }
+},
+{
+  "type": "node",
+  "id": 6809765553,
+  "lat": 13.0682855,
+  "lon": 77.5044244,
+  "tags": {
+    "amenity": "college",
+    "name": "Academic Block Sapthagiri College"
+  }
+},
+{
+  "type": "node",
+  "id": 6899554650,
+  "lat": 12.9387380,
+  "lon": 77.5230114,
+  "tags": {
+    "amenity": "college",
+    "name": "Vidya Vikas Polytechnic"
+  }
+},
+{
+  "type": "node",
+  "id": 6991500025,
+  "lat": 13.0123129,
+  "lon": 77.6793137,
+  "tags": {
+    "addr:street": "Ramamurthy Nagar",
+    "amenity": "college",
+    "name": "St. Anne's Pre-University College For Girls",
+    "opening_hours": "Mo-Sa 08:30-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7173041691,
+  "lat": 12.9027770,
+  "lon": 77.5073782,
+  "tags": {
+    "alt_name": "Chitrakala Parishat College of Fine Arts",
+    "amenity": "college",
+    "name": "Chitrakala Parishattu",
+    "name:kn": "ಚಿತ್ರಕಲಾ ಪರಿಷತ್ತು"
+  }
+},
+{
+  "type": "node",
+  "id": 7178597786,
+  "lat": 12.9668354,
+  "lon": 77.6369007,
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:hamlet": "Domlur 2nd Stage",
+    "addr:housenumber": "263",
+    "addr:postcode": "560071",
+    "addr:street": "3rd Cross Road",
+    "amenity": "college",
+    "check_date": "2026-04-04",
+    "email": "info@lavonne.in",
+    "name": "Lavonne Academy of Baking Science and Pastry Arts",
+    "website": "https://lavonne.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 7695518285,
+  "lat": 12.9454491,
+  "lon": 77.5092150,
+  "tags": {
+    "addr:postcode": "560056",
+    "addr:street": "Gandhi Marg",
+    "amenity": "college",
+    "name": "Department of Geology",
+    "opening_hours": "Mo-Sa 09:00-18:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7972177569,
+  "lat": 12.9697880,
+  "lon": 77.5080440,
+  "tags": {
+    "amenity": "college",
+    "name": "NRI Institute",
+    "phone": "9448524579"
+  }
+},
+{
+  "type": "node",
+  "id": 8196808708,
+  "lat": 13.0066617,
+  "lon": 77.5449837,
+  "tags": {
+    "addr:full": "Ca site no 6(p), west of chord road, 2nd stage, Mahalakshmipuram, Bovipalya, Mahalakshmipuram, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "Anupama College of Management And Science"
+  }
+},
+{
+  "type": "node",
+  "id": 8196809284,
+  "lat": 12.9900587,
+  "lon": 77.5661228,
+  "tags": {
+    "addr:full": "7th Main Rd, S.R Puram, Labour Colony, Srirampura, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "Government Pre University College",
+    "name:kn": "ಸರ್ಕಾರಿ ಪದವಿ ಪೂರ್ವ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "node",
+  "id": 8196809332,
+  "lat": 12.9864281,
+  "lon": 77.7166625,
+  "tags": {
+    "addr:full": "Bengaluru, Seetharampalya, Hoodi, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "GPUC-Gopalan PU College",
+    "website": "https://www.gopalancolleges.com/gpuc/"
+  }
+},
+{
+  "type": "node",
+  "id": 8196809374,
+  "lat": 12.9794870,
+  "lon": 77.5103750,
+  "tags": {
+    "addr:full": "23, Nagarbhavi Second Stage, BDA Layout, Naagarabhaavi, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "Bsv Pu College Malagala"
+  }
+},
+{
+  "type": "node",
+  "id": 8196809395,
+  "lat": 12.9771300,
+  "lon": 77.4824667,
+  "tags": {
+    "addr:full": "BEL Layout, Phase 2, Bedarahalli, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "East West College of Nursing And Management"
+  }
+},
+{
+  "type": "node",
+  "id": 8196809404,
+  "lat": 12.9764149,
+  "lon": 77.4825255,
+  "tags": {
+    "addr:full": "63, I PHASE, BHARATH NAGAR, B E L LAYOUT, VISHWANEEDAM POST, OFF MAGADI ROAD, BEL Layout, Phase 2, Bedarahalli, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "East West College of Pharmacy"
+  }
+},
+{
+  "type": "node",
+  "id": 8196809485,
+  "lat": 12.9686611,
+  "lon": 77.5856195,
+  "tags": {
+    "addr:full": "8-cross cubbon pet, opposite st marthas hospital, corporation circle, Cubbonpete, Nagarathpete, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "Global Institute of Medical Science"
+  }
+},
+{
+  "type": "node",
+  "id": 8196809881,
+  "lat": 12.9059310,
+  "lon": 77.5427500,
+  "tags": {
+    "addr:full": "3/4, Shop no.3, channamma lingaiah complex, Dr.Vishnuvardhan road, uttarahalli, banglore, Simhadri layout, Uttarahalli Hobli, banglore, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "G.r. Correspondence College"
+  }
+},
+{
+  "type": "node",
+  "id": 8364347332,
+  "lat": 13.0197260,
+  "lon": 77.5552398,
+  "tags": {
+    "amenity": "college",
+    "name": "M.S.Polytechnic"
+  }
+},
+{
+  "type": "node",
+  "id": 10058077317,
+  "lat": 12.9215629,
+  "lon": 77.5911575,
+  "tags": {
+    "addr:housenumber": "909, 1st Floor",
+    "addr:postcode": "560041",
+    "addr:street": "38th Cross Road",
+    "amenity": "college",
+    "email": "admissions@rangdebharat.org",
+    "name": "Rang De Bharat Foundation",
+    "opening_hours": "Tu-Su 10:00-20:00",
+    "phone": "7676006006",
+    "website": "https://www.rangdebharat.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 10058078817,
+  "lat": 12.9215520,
+  "lon": 77.5911015,
+  "tags": {
+    "addr:housenumber": "909, 1st Floor, 38th Cross, 21st Main, Jayanagar",
+    "addr:postcode": "560041",
+    "addr:street": "38th Cross Road",
+    "amenity": "college",
+    "email": "admissions@sampratishta.org",
+    "name": "Sampratishta School of Fine Arts & Design",
+    "opening_hours": "Tu-Su 10:00-20:00",
+    "phone": "7676006006",
+    "website": "https://www.sampratishta.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 10276162816,
+  "lat": 12.9990996,
+  "lon": 77.5502801,
+  "tags": {
+    "amenity": "college",
+    "name": "Sri Aurobindo College"
+  }
+},
+{
+  "type": "node",
+  "id": 10293921742,
+  "lat": 13.0264468,
+  "lon": 77.5918691,
+  "tags": {
+    "amenity": "college",
+    "club": "music",
+    "name": "The Bangalore School of Music"
+  }
+},
+{
+  "type": "node",
+  "id": 10574607719,
+  "lat": 13.0293422,
+  "lon": 77.5837058,
+  "tags": {
+    "amenity": "college",
+    "name": "Dairy Science College"
+  }
+},
+{
+  "type": "node",
+  "id": 10574607724,
+  "lat": 13.0285112,
+  "lon": 77.5835663,
+  "tags": {
+    "amenity": "college",
+    "name": "National Bureau of Soil Survey and Landuse Planning"
+  }
+},
+{
+  "type": "node",
+  "id": 10608574574,
+  "lat": 13.1265925,
+  "lon": 77.5898427,
+  "tags": {
+    "amenity": "college",
+    "name": "Manipal Law School, Bengaluru"
+  }
+},
+{
+  "type": "node",
+  "id": 10608574575,
+  "lat": 13.1251819,
+  "lon": 77.5905025,
+  "tags": {
+    "amenity": "college",
+    "name": "Department of Public Policy, MAHE"
+  }
+},
+{
+  "type": "node",
+  "id": 10608574576,
+  "lat": 13.1254954,
+  "lon": 77.5904596,
+  "tags": {
+    "amenity": "college",
+    "name": "Department of Liberal Arts, Humanities and Social Sciences, MAHE",
+    "short_name": "DLHS, Bengaluru"
+  }
+},
+{
+  "type": "node",
+  "id": 10608574577,
+  "lat": 13.1264958,
+  "lon": 77.5904864,
+  "tags": {
+    "amenity": "college",
+    "name": "Manipal Institute of Technology, Bengaluru",
+    "short_name": "MIT, Bengaluru"
+  }
+},
+{
+  "type": "node",
+  "id": 10697710409,
+  "lat": 12.8582964,
+  "lon": 77.5896874,
+  "tags": {
+    "amenity": "college",
+    "name": "Dr. Ramanah Manohar College of Law"
+  }
+},
+{
+  "type": "node",
+  "id": 10848190371,
+  "lat": 13.0297739,
+  "lon": 77.5678793,
+  "tags": {
+    "amenity": "college",
+    "name": "M S Ramaiah Faculty of Pharmacy",
+    "name:etymology:wikidata": "Q6713104"
+  }
+},
+{
+  "type": "node",
+  "id": 10887396863,
+  "lat": 12.9793318,
+  "lon": 77.6151279,
+  "tags": {
+    "amenity": "college",
+    "name": "Hasnath College for Women"
+  }
+},
+{
+  "type": "node",
+  "id": 10941531361,
+  "lat": 13.0074059,
+  "lon": 77.5819464,
+  "tags": {
+    "amenity": "college",
+    "name": "IIHS, Bengaluru City Campus Annexe - I",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "operator": "Indian Institute for Human Settlements",
+    "short_name": "IIHS Annex",
+    "website": "https://www.iihs.co.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 11056993028,
+  "lat": 12.9692353,
+  "lon": 77.7006739,
+  "tags": {
+    "addr:housenumber": "92",
+    "addr:street": "Outer Ring Road",
+    "amenity": "college",
+    "check_date": "2025-09-11",
+    "email": "srushtidegreecollege@gmail.com",
+    "name": "Srushti Degree College",
+    "phone": "+91 99646 45111; +91 97409 56262",
+    "source": "survey",
+    "website": "https://srushtidegreecollege.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11178125303,
+  "lat": 12.9533506,
+  "lon": 77.5700275,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2023-09-09",
+    "name": "South India Banks Staff Training College"
+  }
+},
+{
+  "type": "node",
+  "id": 11212337062,
+  "lat": 13.0058168,
+  "lon": 77.6267398,
+  "tags": {
+    "amenity": "college",
+    "name": "Peniel Community College for Women"
+  }
+},
+{
+  "type": "node",
+  "id": 11255385154,
+  "lat": 13.0015536,
+  "lon": 77.5695007,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-05-12",
+    "mapillary": "1605478259938700",
+    "mobile": "+91-91000-28364",
+    "name": "Nagarathna Srikantaiah Paramedical College",
+    "phone": "+91-080-40810638"
+  }
+},
+{
+  "type": "node",
+  "id": 11513175535,
+  "lat": 13.0093598,
+  "lon": 77.5800587,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-01-13",
+    "name": "IIHS, Bengaluru City Campus - Annexe II"
+  }
+},
+{
+  "type": "node",
+  "id": 11658509111,
+  "lat": 12.9874213,
+  "lon": 77.5948654,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-02-24",
+    "name": "IDeA College"
+  }
+},
+{
+  "type": "node",
+  "id": 11676514111,
+  "lat": 12.9879659,
+  "lon": 77.5909142,
+  "tags": {
+    "amenity": "college",
+    "name": "St. Anne's PU College"
+  }
+},
+{
+  "type": "node",
+  "id": 11693091281,
+  "lat": 12.9736287,
+  "lon": 77.5861788,
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:full": "Nrupathunga Road Sampangi Rama Nagar, Ambedkar Veedhi, Bengaluru, Karnataka",
+    "addr:postcode": "560001",
+    "addr:state": "Karnataka",
+    "addr:street": "Nrupathunga Road",
+    "addr:suburb": "Sampangiram Nagar",
+    "amenity": "college",
+    "name": "Government Science College",
+    "operator:type": "public",
+    "start_date": "1921",
+    "website": "http://www.gscblr.kar.nic.in/",
+    "wikidata": "Q48726301",
+    "wikipedia": "en:Government Science College, Bangalore"
+  }
+},
+{
+  "type": "node",
+  "id": 11693091282,
+  "lat": 12.9738939,
+  "lon": 77.5850362,
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:full": "Nrupathunga Road Sampangi Rama Nagar, Ambedkar Veedhi, Bengaluru, Karnataka",
+    "addr:postcode": "560001",
+    "addr:state": "Karnataka",
+    "addr:street": "Nrupathunga Road",
+    "addr:suburb": "Sampangiram Nagar",
+    "amenity": "college",
+    "name": "Government Arts College",
+    "name:kn": "ಸರ್ಕಾರಿ ಕಲಾ ಕಾಲೇಜು",
+    "operator:type": "public",
+    "start_date": "1886",
+    "website": "https://gfgc.kar.nic.in/gac/",
+    "wikidata": "Q43371323",
+    "wikipedia": "en:Government Arts College, Ambedkar Veedhi"
+  }
+},
+{
+  "type": "node",
+  "id": 11696866839,
+  "lat": 12.9750950,
+  "lon": 77.5842717,
+  "tags": {
+    "amenity": "college",
+    "name": "Central College",
+    "name:kn": "ಕೇಂದ್ರೀಯ ಕಾಲೇಜು",
+    "old_name": "Central High School",
+    "start_date": "1858",
+    "wikidata": "Q5060603",
+    "wikipedia": "en:Central College, Bangalore"
+  }
+},
+{
+  "type": "node",
+  "id": 11696866861,
+  "lat": 12.9803250,
+  "lon": 77.5832927,
+  "tags": {
+    "amenity": "college",
+    "name": "Maharani's Arts, Commerce and Management College",
+    "start_date": "1975"
+  }
+},
+{
+  "type": "node",
+  "id": 11696866862,
+  "lat": 12.9775492,
+  "lon": 77.5834510,
+  "tags": {
+    "amenity": "college",
+    "name": "VHD Home Science College",
+    "official_name": "Smt V.H.D Central Institute of Home Science College",
+    "start_date": "1964"
+  }
+},
+{
+  "type": "node",
+  "id": 11696866863,
+  "lat": 12.9795827,
+  "lon": 77.5839847,
+  "tags": {
+    "amenity": "college",
+    "name": "Maharani's Science College for Women",
+    "start_date": "1938"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460517,
+  "lat": 13.1285502,
+  "lon": 77.5867957,
+  "tags": {
+    "amenity": "college",
+    "name": "Management Studies Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460518,
+  "lat": 13.1284405,
+  "lon": 77.5877371,
+  "tags": {
+    "amenity": "college",
+    "name": "EEE Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460519,
+  "lat": 13.1284784,
+  "lon": 77.5870505,
+  "tags": {
+    "amenity": "college",
+    "name": "ECE Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460520,
+  "lat": 13.1284562,
+  "lon": 77.5872771,
+  "tags": {
+    "amenity": "college",
+    "name": "CSE Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460521,
+  "lat": 13.1285737,
+  "lon": 77.5879464,
+  "tags": {
+    "amenity": "college",
+    "name": "Physics Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460522,
+  "lat": 13.1287331,
+  "lon": 77.5879531,
+  "tags": {
+    "amenity": "college",
+    "name": "Chemistry Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460608,
+  "lat": 13.1287057,
+  "lon": 77.5868145,
+  "tags": {
+    "amenity": "college",
+    "name": "MCA Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460609,
+  "lat": 13.1284549,
+  "lon": 77.5875024,
+  "tags": {
+    "amenity": "college",
+    "name": "ISE Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460691,
+  "lat": 13.1274479,
+  "lon": 77.5861976,
+  "tags": {
+    "amenity": "college",
+    "name": "NMIT Polytechnic"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460693,
+  "lat": 13.1277797,
+  "lon": 77.5863504,
+  "tags": {
+    "amenity": "college",
+    "name": "Nitte School of Architecture Planning & Design"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460733,
+  "lat": 13.1286482,
+  "lon": 77.5864591,
+  "tags": {
+    "amenity": "college",
+    "name": "Aeronautical Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460734,
+  "lat": 13.1288493,
+  "lon": 77.5864604,
+  "tags": {
+    "amenity": "college",
+    "name": "Mechanical Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460735,
+  "lat": 13.1290439,
+  "lon": 77.5864698,
+  "tags": {
+    "amenity": "college",
+    "name": "Civil Department"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460799,
+  "lat": 13.1303461,
+  "lon": 77.5868466,
+  "tags": {
+    "amenity": "college",
+    "name": "Nitte School of Fashion Technology and Interior Design"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460800,
+  "lat": 13.1309703,
+  "lon": 77.5886518,
+  "tags": {
+    "amenity": "college",
+    "name": "NITTE School of Management"
+  }
+},
+{
+  "type": "node",
+  "id": 11860460805,
+  "lat": 13.1307666,
+  "lon": 77.5869191,
+  "tags": {
+    "amenity": "college",
+    "name": "Nitte College of Pharmaceutical Sciences"
+  }
+},
+{
+  "type": "node",
+  "id": 11896623994,
+  "lat": 12.9994188,
+  "lon": 77.6769089,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2026-06-15",
+    "name": "Lowry Adventist College And Group Of Institutions",
+    "name:en": "Lowry Adventist College And Group Of Institutions"
+  }
+},
+{
+  "type": "node",
+  "id": 11945087365,
+  "lat": 12.9777914,
+  "lon": 77.6367793,
+  "tags": {
+    "addr:floor": "1",
+    "amenity": "college",
+    "check_date": "2024-05-30",
+    "level": "1",
+    "name": "Indian Institute of Fashion Technology"
+  }
+},
+{
+  "type": "node",
+  "id": 11949313691,
+  "lat": 13.0612215,
+  "lon": 77.5874562,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-06-01",
+    "name": "Cauvery First Grade college"
+  }
+},
+{
+  "type": "node",
+  "id": 11998178515,
+  "lat": 13.0378544,
+  "lon": 77.5215723,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-06-21",
+    "name": "GPS Institute of Agricultural Management"
+  }
+},
+{
+  "type": "node",
+  "id": 12017302524,
+  "lat": 13.0473955,
+  "lon": 77.5029100,
+  "tags": {
+    "amenity": "college",
+    "check_date": "2024-06-28",
+    "name": "Sacred Heart College of Nursing"
+  }
+},
+{
+  "type": "node",
+  "id": 12089426451,
+  "lat": 12.9154180,
+  "lon": 77.4809643,
+  "tags": {
+    "amenity": "college",
+    "name": "Seshadripuram Independent Pre-University College",
+    "phone": "+91 80 2295 5377",
+    "survey:date": "2024-08-03",
+    "website": "https://spuc.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 12089426452,
+  "lat": 12.9155804,
+  "lon": 77.4811537,
+  "tags": {
+    "amenity": "college",
+    "name": "Seshadripuram Academy of Business Studies",
+    "phone": "+91 80 2848 8676",
+    "survey:date": "2024-08-03",
+    "website": "https://sabs.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 12134082436,
+  "lat": 12.9790145,
+  "lon": 77.5852812,
+  "tags": {
+    "amenity": "college",
+    "name": "Government Institute of Printing Technology",
+    "website": "https://gpt.karnataka.gov.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 12872995423,
+  "lat": 12.9233711,
+  "lon": 77.4996940,
+  "tags": {
+    "amenity": "university",
+    "check_date": "2025-09-19",
+    "name": "RV University",
+    "operator": "RSST"
+  }
+},
+{
+  "type": "node",
+  "id": 12990000217,
+  "lat": 12.9637093,
+  "lon": 77.5064206,
+  "tags": {
+    "amenity": "college",
+    "name": "AIT Information Science"
+  }
+},
+{
+  "type": "node",
+  "id": 12990000219,
+  "lat": 12.9635420,
+  "lon": 77.5055650,
+  "tags": {
+    "amenity": "college",
+    "name": "AIT Medical Electronics"
+  }
+},
+{
+  "type": "node",
+  "id": 12990000220,
+  "lat": 12.9640334,
+  "lon": 77.5065815,
+  "tags": {
+    "amenity": "college",
+    "name": "AIT Mechanical Engineering"
+  }
+},
+{
+  "type": "node",
+  "id": 12990000221,
+  "lat": 12.9647601,
+  "lon": 77.5068685,
+  "tags": {
+    "amenity": "college",
+    "name": "AIT Civil Engineering"
+  }
+},
+{
+  "type": "node",
+  "id": 13111707601,
+  "lat": 13.0773870,
+  "lon": 77.5797390,
+  "tags": {
+    "addr:postcode": "560065",
+    "amenity": "college",
+    "name": "Institute of Agri-Business Management"
+  }
+},
+{
+  "type": "node",
+  "id": 13112740301,
+  "lat": 13.0773825,
+  "lon": 77.5797300,
+  "tags": {
+    "amenity": "college",
+    "name": "Institute of Agri-Business Management"
+  }
+},
+{
+  "type": "node",
+  "id": 13245247096,
+  "lat": 12.9754949,
+  "lon": 77.5570151,
+  "tags": {
+    "amenity": "college",
+    "name": "Seshadripuram Commerce College"
+  }
+},
+{
+  "type": "node",
+  "id": 13685065907,
+  "lat": 12.9865202,
+  "lon": 77.7166571,
+  "tags": {
+    "addr:full": "Bengaluru, Seetharampalya, Hoodi, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "GCC-Gopalan College of Commerce",
+    "website": "https://www.gopalancolleges.com/gcc/"
+  }
+},
+{
+  "type": "node",
+  "id": 13685065908,
+  "lat": 12.9864718,
+  "lon": 77.7171122,
+  "tags": {
+    "addr:full": "Bengaluru, Seetharampalya, Hoodi, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "GCEM-Gopalan College of Engineering and Management",
+    "website": "https://www.gopalancolleges.com/gcem/"
+  }
+},
+{
+  "type": "node",
+  "id": 13806998302,
+  "lat": 12.9496369,
+  "lon": 77.5769836,
+  "tags": {
+    "addr:postcode": "560004",
+    "addr:street": "Vasavi Temple Road",
+    "amenity": "college",
+    "check_date": "2026-05-08",
+    "check_date:opening_hours": "2026-05-08",
+    "education": "college",
+    "email": "info@jaincollege.ac.in",
+    "name": "Jain college (CGS)",
+    "opening_hours": "Mo-Sa 09:00-16:00",
+    "phone": "08046595200",
+    "website": "https://www.jaincollege.ac.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 13807615241,
+  "lat": 13.0849778,
+  "lon": 77.6402789,
+  "tags": {
+    "amenity": "college",
+    "name": "Yenepoya College"
+  }
+},
+{
+  "type": "node",
+  "id": 13866217118,
+  "lat": 12.8940033,
+  "lon": 77.5620847,
+  "tags": {
+    "amenity": "college",
+    "name": "R V College"
+  }
+},
+{
+  "type": "node",
+  "id": 14051836983,
+  "lat": 12.8872525,
+  "lon": 77.5971792,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:district": "Bangalore",
+    "addr:housenumber": "WE WORK",
+    "addr:postcode": "560076",
+    "addr:street": "Bannerghatta Road",
+    "amenity": "college",
+    "education": "college",
+    "name": "Mesa School of Business"
+  }
+},
+{
+  "type": "node",
+  "id": 14084388011,
+  "lat": 12.9531810,
+  "lon": 77.5021489,
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:postcode": "560056",
+    "addr:street": "Bangalore University Campus, Gnana Bharati",
+    "amenity": "university",
+    "education": "university",
+    "name": "University Law College & Department Of Studies In Law",
+    "operator": "Bangalore University",
+    "phone": "080-22961172"
+  }
+},
+{
+  "type": "node",
+  "id": 14382645438,
+  "lat": 12.9229156,
+  "lon": 77.5928136,
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "SSMRV PU College",
+    "operator": "Rashtreeya Shikshana Samithi Trust",
+    "operator:type": "private_non_profit",
+    "website": "https://ssmrvpu.edu.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 23001013,
+  "center": {
+    "lat": 12.8657691,
+    "lon": 77.6013598
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Maaruti Dental College Campus",
+    "name:kn": "ಮಾರುತಿ ದಂತ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 23003438,
+  "center": {
+    "lat": 12.8958685,
+    "lon": 77.6023239
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:street": "Bannerghatta Road",
+    "alt_name": "IIMB",
+    "amenity": "university",
+    "name": "Indian Institute of Management Bangalore",
+    "name:kn": "ಇಂಡಿಯನ್ ಇನ್‌ಸ್ಟಿಟುಟ್ ಆಫ್ ಮ್ಯಾನಜ್‌ಮೆಂಟ್ ಬೆಂಗಳೂರು",
+    "name:ml": "ഇന്ത്യൻ ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് മാനേജ്‌മെന്റ്, ബാംഗ്ലൂർ",
+    "note": "IIMB was inaugrated in 1973, but finally moved to the current campus on Bannerghatta Road in 1983",
+    "short_name": "IIMB",
+    "start_date": "1983",
+    "website": "https://www.iimb.ac.in/",
+    "wikidata": "Q46021",
+    "wikipedia": "en:Indian Institute of Management Bangalore"
+  }
+},
+{
+  "type": "way",
+  "id": 32260421,
+  "center": {
+    "lat": 12.9085681,
+    "lon": 77.5925762
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Vasavi Education Trust",
+    "name:kn": "ವಾಸವಿ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆ"
+  }
+},
+{
+  "type": "way",
+  "id": 32290801,
+  "center": {
+    "lat": 12.9328424,
+    "lon": 77.6165297
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Jyoti Nivas Women's College",
+    "name:kn": "ಜ್ಯೋತಿ ನಿವಾಸ ಕಾಲೇಜು",
+    "short_name": "JNC"
+  }
+},
+{
+  "type": "way",
+  "id": 32426424,
+  "center": {
+    "lat": 12.9210524,
+    "lon": 77.5963055
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "ME & WA College"
+  }
+},
+{
+  "type": "way",
+  "id": 35703028,
+  "center": {
+    "lat": 13.0389010,
+    "lon": 77.6402949
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sadupadesa College",
+    "name:kn": "ಸದುಪದೇಶ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 35703030,
+  "center": {
+    "lat": 13.0364055,
+    "lon": 77.6388752
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Asanath College",
+    "name:kn": "ಹಸನಾಥ್ ಕಾಲೆಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 35901714,
+  "center": {
+    "lat": 13.0342791,
+    "lon": 77.5326462
+  },
+  "tags": {
+    "alt_name": "Institute of Wood Science & Technology",
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Indian Plywood Industries Research and Training Institute",
+    "note": "Merged with Institute of Wood Science & Technology in 2022",
+    "short_name": "IPIRTI"
+  }
+},
+{
+  "type": "way",
+  "id": 35901716,
+  "center": {
+    "lat": 13.0347813,
+    "lon": 77.5350017
+  },
+  "tags": {
+    "alt_name": "NID Bangalore",
+    "amenity": "college",
+    "barrier": "wall",
+    "landuse": "education",
+    "name": "National Institute of Design - NID R&D Campus",
+    "wikidata": "Q6973633"
+  }
+},
+{
+  "type": "way",
+  "id": 35911235,
+  "center": {
+    "lat": 13.0639740,
+    "lon": 77.6693003
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Shri Vidya Niketan School and College"
+  }
+},
+{
+  "type": "way",
+  "id": 35912579,
+  "center": {
+    "lat": 13.0618103,
+    "lon": 77.6538567
+  },
+  "tags": {
+    "alt_name": "SAIACS",
+    "amenity": "college",
+    "email": "admissions@saiacs.org",
+    "name": "South Asia Institute of Advanced Christian Studies",
+    "phone": "+91 9606200303",
+    "website": "https://www.saiacs.org/",
+    "wikidata": "Q7566022",
+    "wikipedia": "en:South Asia Institute of Advanced Christian Studies"
+  }
+},
+{
+  "type": "way",
+  "id": 37107184,
+  "center": {
+    "lat": 13.0301869,
+    "lon": 77.5675088
+  },
+  "tags": {
+    "amenity": "university",
+    "full_name": "MS Ramaiah University of Applied Sciences",
+    "landuse": "education",
+    "name": "MS Ramaiah University",
+    "name:etymology:wikidata": "Q6713104",
+    "name:kn": "ಗೋಕುಲ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆ",
+    "official_name": "Gokula Education Foundation",
+    "wikidata": "Q24590299",
+    "wikipedia": "en:Ramaiah University of Applied Sciences"
+  }
+},
+{
+  "type": "way",
+  "id": 37592665,
+  "center": {
+    "lat": 13.0312504,
+    "lon": 77.6696022
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Saint John's Academy of Management Studies"
+  }
+},
+{
+  "type": "way",
+  "id": 37828595,
+  "center": {
+    "lat": 13.0284669,
+    "lon": 77.6397006
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Bangalore City College",
+    "name:kn": "ನಗರ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 37828662,
+  "center": {
+    "lat": 13.0266680,
+    "lon": 77.6401757
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "Indo Asian Academy of Management Studies"
+  }
+},
+{
+  "type": "way",
+  "id": 37867734,
+  "center": {
+    "lat": 13.0113749,
+    "lon": 77.5685918
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Maharani Lakhsmi Ammani",
+    "name:etymology:wikidata": "Q111734437",
+    "name:kn": "ಮಹಾರಾಣಿ ಲಕ್ಷ್ಮಿ ಅಮ್ಮಣ್ಣಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 37947771,
+  "center": {
+    "lat": 13.0170508,
+    "lon": 77.5657310
+  },
+  "tags": {
+    "amenity": "college",
+    "building:levels": "3",
+    "name": "Old Physics Building",
+    "old_name": "Physics Building"
+  }
+},
+{
+  "type": "way",
+  "id": 38542549,
+  "center": {
+    "lat": 12.9781351,
+    "lon": 77.5861460
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Sri Jayachamarajendra Government Polytechnic",
+    "name:etymology:wikidata": "Q1391321",
+    "start_date": "1943"
+  }
+},
+{
+  "type": "way",
+  "id": 38542914,
+  "center": {
+    "lat": 12.9730650,
+    "lon": 77.5851970
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:full": "Nrupathunga Road Sampangi Rama Nagar, Ambedkar Veedhi, Bengaluru, Karnataka",
+    "addr:postcode": "560001",
+    "addr:state": "Karnataka",
+    "addr:street": "Nrupathunga Road",
+    "addr:suburb": "Sampangiram Nagar",
+    "amenity": "university",
+    "landuse": "education",
+    "name": "Nrupathunga University",
+    "name:kn": "ನೃಪತುಂಗ ವಿಸ್ವವಿದ್ಯಲಾಯ",
+    "old_name": "Government Arts and Science College",
+    "start_date": "2020",
+    "website": "https://nublr.karnataka.gov.in"
+  }
+},
+{
+  "type": "way",
+  "id": 38751027,
+  "center": {
+    "lat": 12.9551191,
+    "lon": 77.5745838
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 38758706,
+  "center": {
+    "lat": 12.9641582,
+    "lon": 77.5873338
+  },
+  "tags": {
+    "alt_name": "United Mission High School",
+    "amenity": "college",
+    "name": "United Mission PUC and Degree College"
+  }
+},
+{
+  "type": "way",
+  "id": 38774082,
+  "center": {
+    "lat": 12.9337333,
+    "lon": 77.6051251
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Christ University",
+    "name:kn": "ಕ್ರಿಸ್ತ ವಿಶ್ವವಿದ್ಯಾಲಯ",
+    "name:ta": "கிறிஸ்ட் பல்கலைக்கழகம்",
+    "old_name": "Christ College",
+    "start_date": "1969",
+    "website": "https://christuniversity.in/",
+    "wikidata": "Q5108941",
+    "wikipedia": "en:Christ University"
+  }
+},
+{
+  "type": "way",
+  "id": 38858222,
+  "center": {
+    "lat": 13.0130745,
+    "lon": 77.5811095
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Raman Research Institute",
+    "name:etymology:wikidata": "Q60429",
+    "short_name": "RRI",
+    "start_date": "1948",
+    "website": "https://rri.res.in",
+    "wikidata": "Q1259644",
+    "wikipedia": "en:Raman Research Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 38870504,
+  "center": {
+    "lat": 13.0009049,
+    "lon": 77.5829668
+  },
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:street": "Bellary Road",
+    "amenity": "college",
+    "emergency": "no",
+    "heritage": "2",
+    "heritage:operator": "nmma",
+    "heritage:website": "https://nmma.nic.in/nmma/exploreBuiltState.do?state=29",
+    "historic:name": "Avalon",
+    "name": "National Tuberculosis Institute",
+    "ref:nmma": "KR20010698"
+  }
+},
+{
+  "type": "way",
+  "id": 38968934,
+  "center": {
+    "lat": 13.0336385,
+    "lon": 77.5373063
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Central Manufacturing Technology Institute",
+    "short_name": "CMTI"
+  }
+},
+{
+  "type": "way",
+  "id": 40629063,
+  "center": {
+    "lat": 12.9559164,
+    "lon": 77.5728761
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Theosophical Society",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 40629481,
+  "center": {
+    "lat": 12.9255074,
+    "lon": 77.5788375
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National College Jayanagar",
+    "name:kn": "ರಾಷ್ಟ್ರೀಯ ಕಾಲೇಜು ಜಯನಗರ"
+  }
+},
+{
+  "type": "way",
+  "id": 40629484,
+  "center": {
+    "lat": 12.9247333,
+    "lon": 77.5788669
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National College",
+    "name:kn": "ನ್ಯಾಶನಲ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 40631636,
+  "center": {
+    "lat": 12.9268468,
+    "lon": 77.5996686
+  },
+  "tags": {
+    "addr:street": "Bannerghatta Road",
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Carmel Convent PU College",
+    "name:en": "Carmel Convent PU College",
+    "name:kn": "ಕಾರ್ಮೆಲ್ ಕಾನ್ವೆಂಟ್"
+  }
+},
+{
+  "type": "way",
+  "id": 40633846,
+  "center": {
+    "lat": 12.9270063,
+    "lon": 77.5888743
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "BES Educational Institutions"
+  }
+},
+{
+  "type": "way",
+  "id": 40633850,
+  "center": {
+    "lat": 12.9225082,
+    "lon": 77.5927372
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "RV Institute of Management",
+    "name:kn": "ಶಿವಾನಂದ ಶರ್ಮ ಸ್ಮಾರಕ ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾಲಯ",
+    "old_name": "Sivananda Sharma Memorial RV",
+    "operator": "Rashtreeya Shikshana Samithi Trust",
+    "operator:type": "private_non_profit",
+    "short_name": "SSMRV"
+  }
+},
+{
+  "type": "way",
+  "id": 41725061,
+  "center": {
+    "lat": 12.9571500,
+    "lon": 77.6640427
+  },
+  "tags": {
+    "addr:street": "HAL Airport Road",
+    "amenity": "college",
+    "name": "Institute of Aerospace Medicine - IAM",
+    "operator": "Indian Air Force",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 41972358,
+  "center": {
+    "lat": 13.0438125,
+    "lon": 77.5448528
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Claret College"
+  }
+},
+{
+  "type": "way",
+  "id": 42014451,
+  "center": {
+    "lat": 13.0458868,
+    "lon": 77.5497795
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government College",
+    "name:kn": "ಸರ್ಕಾರಿ ಕಾಲೆಜು",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 42014453,
+  "center": {
+    "lat": 13.0428557,
+    "lon": 77.5383775
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National Academy of Customs Excise and Narcotics",
+    "short_name": "NACEN"
+  }
+},
+{
+  "type": "way",
+  "id": 42407829,
+  "center": {
+    "lat": 13.0502782,
+    "lon": 77.5552088
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "BEL PU Composite College and First Grade College",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 42407837,
+  "center": {
+    "lat": 13.0561297,
+    "lon": 77.5530991
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "industrial",
+    "name": "Central Research Laboratory",
+    "office": "research",
+    "short_name": "CRL"
+  }
+},
+{
+  "type": "way",
+  "id": 43102213,
+  "center": {
+    "lat": 13.0715402,
+    "lon": 77.6503968
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Southern Asia Bible College"
+  }
+},
+{
+  "type": "way",
+  "id": 45333229,
+  "center": {
+    "lat": 13.0031052,
+    "lon": 77.5678141
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government Ladies College",
+    "name:kn": "ಸರ್ಕಾರಿ ಮಹಿಳಾ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 45443657,
+  "center": {
+    "lat": 12.9891598,
+    "lon": 77.5807461
+  },
+  "tags": {
+    "alt_name": "Chitra Kala Parishat",
+    "amenity": "college",
+    "name": "Karnataka Chitrakala Parishath",
+    "name:kn": "ಚಿತ್ರಕಲಾ ಪರಿಷತ್",
+    "website": "http://karnatakachitrakalaparishath.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 45443682,
+  "center": {
+    "lat": 12.9889187,
+    "lon": 77.5762497
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:postcode": "560020",
+    "addr:street": "Seshadripuram",
+    "amenity": "college",
+    "email": "info@set.edu.in",
+    "fax": "+91-80-22955351",
+    "name": "Sheshadripuram College",
+    "name:kn": "ಶೇಶಾದ್ರಿಪುರಂ ಕಾಲೇಜು",
+    "phone": "+91-80-22955350",
+    "website": "https://www.set.edu.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 46251156,
+  "center": {
+    "lat": 13.0456314,
+    "lon": 77.5333949
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Ministry of Fisheries Training"
+  }
+},
+{
+  "type": "way",
+  "id": 46611578,
+  "center": {
+    "lat": 13.0372145,
+    "lon": 77.6438639
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National Institute of Creative Communication - NICC"
+  }
+},
+{
+  "type": "way",
+  "id": 46922187,
+  "center": {
+    "lat": 13.0237647,
+    "lon": 77.5312839
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Foremen Training Institute",
+    "short_name": "FTI"
+  }
+},
+{
+  "type": "way",
+  "id": 46950395,
+  "center": {
+    "lat": 13.0090184,
+    "lon": 77.5698089
+  },
+  "tags": {
+    "alt_name": "Government Pre-University College",
+    "amenity": "college",
+    "check_date": "2023-12-03",
+    "name": "Government First Grade College",
+    "name:kn": "ಸರ್ಕಾರಿ ಪದವಿ ಪೂರ್ವ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 52063723,
+  "center": {
+    "lat": 12.9746977,
+    "lon": 77.5861015
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "University Visvesvaraya College of Engineering",
+    "name:etymology:wikidata": "Q741700",
+    "name:kn": "ವಿಶ್ವೇಶ್ವರಯ್ಯ ಇಂಜಿನೀಯರಿಂಗ್ ಕಾಲೇಜು",
+    "old_name": "Government College of Engineering",
+    "short_name": "UVCE",
+    "website": "https://uvce.ac.in/",
+    "wikidata": "Q7894978",
+    "wikimedia_commons": "Category:University Visvesvaraya College of Engineering",
+    "wikipedia": "en:University Visvesvaraya College of Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 53859313,
+  "center": {
+    "lat": 12.9764109,
+    "lon": 77.5636468
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Bapuji College",
+    "name:kn": "ಬಾಪುಜಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 54147967,
+  "center": {
+    "lat": 12.9667564,
+    "lon": 77.5395051
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government Degree College",
+    "name:kn": "ಸರ್ಕಾರಿ ಪದವಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 54963214,
+  "center": {
+    "lat": 13.0380171,
+    "lon": 77.5903177
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Government First Grade College"
+  }
+},
+{
+  "type": "way",
+  "id": 55675143,
+  "center": {
+    "lat": 12.9280149,
+    "lon": 77.5870065
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Vijaya College",
+    "name:kn": "ವಿಜಯ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 55685638,
+  "center": {
+    "lat": 12.9232000,
+    "lon": 77.5006482
+  },
+  "tags": {
+    "alt_name": "Rashtreeya Vidyalaya College of Engineering",
+    "amenity": "college",
+    "full_name": "Rashtreeya Vidyalaya College of Engineering",
+    "local_ref": "RVCE",
+    "name": "R. V. College of Engineering",
+    "name:kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾಲಯ ತಾಂತ್ರಿಕ ಮಹಾವಿದ್ಯಾಲಯ",
+    "short_name": "RVCE",
+    "website": "https://rvce.edu.in",
+    "wikidata": "Q7273419",
+    "wikimedia_commons": "Category:R.V. College of Engineering",
+    "wikipedia": "en:R.V. College of Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 56312276,
+  "center": {
+    "lat": 13.0722766,
+    "lon": 77.6574607
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Visthar"
+  }
+},
+{
+  "type": "way",
+  "id": 56734546,
+  "center": {
+    "lat": 12.9636618,
+    "lon": 77.6379214
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "The Energy Resource Institute",
+    "short_name": "TERI",
+    "website": "https://www.teriin.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 59358860,
+  "center": {
+    "lat": 12.9765873,
+    "lon": 77.6342897
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sri Bhagavan Mahaveer Jain College",
+    "name:kn": "ಶ್ರೀ ಭಗವಾನ್ ಮಹಾವೀರ್ ಜೈನ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 82432616,
+  "center": {
+    "lat": 13.0994426,
+    "lon": 77.5853965
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Jyothi College",
+    "name:kn": "ಜ್ಯೋತಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 82432618,
+  "center": {
+    "lat": 13.0998144,
+    "lon": 77.5880440
+  },
+  "tags": {
+    "amenity": "college",
+    "check_date": "2026-04-23",
+    "name": "Seshadripuram First Grade College",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 82436961,
+  "center": {
+    "lat": 13.1025091,
+    "lon": 77.5846333
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National Insittute of Public Cooperation and Child Development"
+  }
+},
+{
+  "type": "way",
+  "id": 82508422,
+  "center": {
+    "lat": 13.0835630,
+    "lon": 77.5908585
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "farmland",
+    "name": "Central Institute of Medicinal and Aromatic Plants",
+    "name:kn": "ಕೇಂದ್ರಿಯ ಔಷಧೀಯ ಮತ್ತು ಸುವಾಸನೆ ಗಿಡಮೂಲಿಕೆಗಳ ಸಂಸ್ಥೆ"
+  }
+},
+{
+  "type": "way",
+  "id": 106873634,
+  "center": {
+    "lat": 12.9025617,
+    "lon": 77.5050775
+  },
+  "tags": {
+    "addr:city": "bangalore",
+    "addr:district": "bengaluru Urban",
+    "addr:postcode": "560060",
+    "addr:street": "Dr. Vishnuvardhan Road",
+    "amenity": "college",
+    "internet_access": "yes",
+    "internet_access:fee": "Students and Faculty only",
+    "name": "JSS Academy of Technical Education",
+    "website": "https://jssateb.ac.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 113384298,
+  "center": {
+    "lat": 12.9645962,
+    "lon": 77.5066686
+  },
+  "tags": {
+    "alt_name": "AIT",
+    "amenity": "college",
+    "barrier": "wall",
+    "landuse": "college",
+    "material": "concrete",
+    "name": "Dr. Ambedkar Institute of Technology",
+    "name:etymology:wikidata": "Q231690",
+    "name:kn": "ಡಾ. ಅಂಬೇಡ್ಕರ್ ಇನ್ಸ್ಟಿಟ್ಯೂಟ್ ಆಫ್ ಟೆಕ್ನಾಲಜಿ",
+    "wikidata": "Q5303957"
+  }
+},
+{
+  "type": "way",
+  "id": 113391316,
+  "center": {
+    "lat": 12.9617018,
+    "lon": 77.5054516
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Indian Institute of Plantation Management",
+    "short_name": "IIPM",
+    "website": "https://iimpb.edu.in"
+  }
+},
+{
+  "type": "way",
+  "id": 113775829,
+  "center": {
+    "lat": 13.0049784,
+    "lon": 77.5702290
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Malleshwaram Ladies Association",
+    "toilets:wheelchair": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 114786251,
+  "center": {
+    "lat": 13.0054003,
+    "lon": 77.5635104
+  },
+  "tags": {
+    "addr:street": "10th Main, 15th Cross",
+    "amenity": "college",
+    "name": "MES College of Arts and Science",
+    "name:kn": "ಎಮ್‌ಇಎಸ್ ಕಲೆ ಮತ್ತು ವಿಜ್ಞಾನ ಕಾಲೇಜು",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 117082603,
+  "center": {
+    "lat": 12.8794112,
+    "lon": 77.5446290
+  },
+  "tags": {
+    "amenity": "college",
+    "contact:phone": "08028435722",
+    "name": "KS Institute of Technology",
+    "operator": "KSIT",
+    "operator:type": "private_for_profit",
+    "short_name": "KSIT",
+    "website": "https://www.ksit.ac.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 118414979,
+  "center": {
+    "lat": 12.8887443,
+    "lon": 77.5506312
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "City Engineering College",
+    "name:kn": "ಸಿಟಿ ಇಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು",
+    "wikidata": "Q5123156",
+    "wikimedia_commons": "Category:City Engineering College",
+    "wikipedia": "en:City Engineering College"
+  }
+},
+{
+  "type": "way",
+  "id": 122691466,
+  "center": {
+    "lat": 12.9665634,
+    "lon": 77.7123637
+  },
+  "tags": {
+    "addr:full": "132 AECS Layout ITPL Main Road, Kundalahalli Bangalore 560037",
+    "amenity": "college",
+    "barrier": "wall",
+    "email": "info@cmrit.ac.in",
+    "name": "CMR Institute of Technology",
+    "phone": "+91 80 28524466",
+    "website": "https://www.cmrit.ac.in/",
+    "wikidata": "Q5012995",
+    "wikipedia": "en:CMR Institute of Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 122918713,
+  "center": {
+    "lat": 12.9578114,
+    "lon": 77.6583092
+  },
+  "tags": {
+    "amenity": "college",
+    "check_date": "2025-09-30",
+    "name": "Vishweshwaraiah College",
+    "name:etymology:wikidata": "Q741700",
+    "name:kn": "ವಿಶ್ವೇಶ್ವರಯ್ಯ ಕಾಲೇಜು",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 124538653,
+  "center": {
+    "lat": 12.9657747,
+    "lon": 77.6932731
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "HAL Management Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 128624631,
+  "center": {
+    "lat": 12.9324122,
+    "lon": 77.5041669
+  },
+  "tags": {
+    "addr:postcode": "560059",
+    "addr:street": "Mysore Road",
+    "addr:unit": "8th Mile",
+    "alt_name": "Indian Statistical Institute, Bangalore Centre",
+    "amenity": "university",
+    "barrier": "wall",
+    "email": "courses@isibang.ac.in",
+    "internet_access": "wlan",
+    "name": "Indian Statistical Institute, Bangalore Centre",
+    "operator:type": "public",
+    "phone": "+91-8026985459",
+    "short_name": "ISI Bangalore",
+    "website": "https://www.isibang.ac.in"
+  }
+},
+{
+  "type": "way",
+  "id": 130630869,
+  "center": {
+    "lat": 12.9143321,
+    "lon": 77.7238693
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Krupanidhi Institutions",
+    "name:kn": "ಕೃಪಾನಿಧಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 130645780,
+  "center": {
+    "lat": 13.0012666,
+    "lon": 77.7595963
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sri Sathya Sai Institute of Higher Learning"
+  }
+},
+{
+  "type": "way",
+  "id": 131441261,
+  "center": {
+    "lat": 12.9323472,
+    "lon": 77.5814061
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "NMKRV College",
+    "name:kn": "ಎನ್ಎಮ್ ಕೆ ಆರ್ ವಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 131443354,
+  "center": {
+    "lat": 12.9626905,
+    "lon": 77.5869848
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housenumber": "19",
+    "addr:postcode": "560027",
+    "addr:street": "3rd Cross Road",
+    "amenity": "college",
+    "name": "Bishop Cotton's Women's Christian College",
+    "phone": "+91 080 22121898"
+  }
+},
+{
+  "type": "way",
+  "id": 133000232,
+  "center": {
+    "lat": 13.0897175,
+    "lon": 77.5458768
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Sambhram Institute of Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 133125754,
+  "center": {
+    "lat": 13.0971325,
+    "lon": 77.5934644
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Government School",
+    "name:kn": "ಸರ್ಕಾರಿ ಶಾಲೆ"
+  }
+},
+{
+  "type": "way",
+  "id": 133125764,
+  "center": {
+    "lat": 13.0968330,
+    "lon": 77.5944513
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Government PU College",
+    "name:kn": "ಸರ್ಕಾರಿ ಕಾಲೆಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 133142991,
+  "center": {
+    "lat": 12.9125019,
+    "lon": 77.5574602
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sri Kumarans College",
+    "name:kn": "ಕುಮಾರನ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 133243133,
+  "center": {
+    "lat": 12.8694537,
+    "lon": 77.5924812
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Loyola Industrial Training Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 133352375,
+  "center": {
+    "lat": 13.0994512,
+    "lon": 77.5861481
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Chaitanya Nursing College"
+  }
+},
+{
+  "type": "way",
+  "id": 133524186,
+  "center": {
+    "lat": 12.9354899,
+    "lon": 77.6070076
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Ghousia Polytechnic",
+    "name:kn": "ಘೌಸಿಯ ಪಾಲಿಟೆಕ್ನಿಕ್"
+  }
+},
+{
+  "type": "way",
+  "id": 133810608,
+  "center": {
+    "lat": 13.0091201,
+    "lon": 77.5550382
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Vivekananda Degree College",
+    "name:kn": "ವಿವೇಕಾನಂದ ಡಿಗ್ರಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 133820242,
+  "center": {
+    "lat": 12.9167312,
+    "lon": 77.6344950
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Vidhya Bharathi College",
+    "name:kn": "ವಿದ್ಯ ಭಾರತಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 133822899,
+  "center": {
+    "lat": 12.9262511,
+    "lon": 77.6296512
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Francis College"
+  }
+},
+{
+  "type": "way",
+  "id": 133883975,
+  "center": {
+    "lat": 12.9238171,
+    "lon": 77.6293555
+  },
+  "tags": {
+    "addr:street": "Sarjapur road",
+    "amenity": "college",
+    "check_date": "2024-03-28",
+    "name": "Krupanidhi College",
+    "name:kn": "ಕೃಪಾನಿಧಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 133959857,
+  "center": {
+    "lat": 12.9261331,
+    "lon": 77.5784875
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "City College, Bangalore",
+    "name:kn": "ಸಿಟಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 133959897,
+  "center": {
+    "lat": 12.9269091,
+    "lon": 77.5777418
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Bangalore International Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 134223205,
+  "center": {
+    "lat": 12.9296226,
+    "lon": 77.6225779
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "Vemana Institute of Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 134223490,
+  "center": {
+    "lat": 12.9294621,
+    "lon": 77.6230045
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "RJS Institute of Management Studies"
+  }
+},
+{
+  "type": "way",
+  "id": 134987718,
+  "center": {
+    "lat": 12.9977389,
+    "lon": 77.6796542
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Lowry Memorial College"
+  }
+},
+{
+  "type": "way",
+  "id": 135266048,
+  "center": {
+    "lat": 12.9855497,
+    "lon": 77.6465364
+  },
+  "tags": {
+    "addr:postcode": "560038",
+    "amenity": "college",
+    "name": "Montfort College",
+    "name:kn": "ಮೊಂಟ್ ಫೊರ್ಟ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 138223660,
+  "center": {
+    "lat": 12.9720071,
+    "lon": 77.6379617
+  },
+  "tags": {
+    "amenity": "college",
+    "check_date": "2025-08-21",
+    "name": "Dr Ambedkar College",
+    "name:etymology:wikidata": "Q231690",
+    "name:kn": "ಡಾ|| ಅಂಬೇಡ್ಕರ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 138991405,
+  "center": {
+    "lat": 12.9612179,
+    "lon": 77.5904079
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560027",
+    "addr:street": "Mission Road (Kalinga Rao Road)",
+    "amenity": "college",
+    "name": "Government Pharmacy College",
+    "wikidata": "Q5589028",
+    "wikipedia": "en:Government Pharmacy College, Bangalore"
+  }
+},
+{
+  "type": "way",
+  "id": 140868992,
+  "center": {
+    "lat": 12.8891608,
+    "lon": 77.6628898
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sadhguru Sainath International School and College"
+  }
+},
+{
+  "type": "way",
+  "id": 141500478,
+  "center": {
+    "lat": 12.9703550,
+    "lon": 77.6028310
+  },
+  "tags": {
+    "addr:street": "F M Cariappa Road",
+    "amenity": "college",
+    "name": "St. Joseph's College of Business Administration",
+    "name:kn": "ಸೇಂಟ್ ಜೋಸೆಫ್ಸ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 141500479,
+  "center": {
+    "lat": 12.9711296,
+    "lon": 77.6041777
+  },
+  "tags": {
+    "amenity": "college",
+    "contact:website": "sjpuc.in",
+    "name": "St. Joseph's Pre-University College",
+    "name:kn": "ಸೇಂಟ್ ಜೋಸೆಫ್ಸ್ ಪಡವಿ ಪೂರ್ವ ಕಾಲೇಜು",
+    "wikidata": "Q19898477",
+    "wikipedia": "en:St. Joseph's Pre-University College"
+  }
+},
+{
+  "type": "way",
+  "id": 141813089,
+  "center": {
+    "lat": 12.9295270,
+    "lon": 77.5438362
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "NCERT"
+  }
+},
+{
+  "type": "way",
+  "id": 143731427,
+  "center": {
+    "lat": 12.9909868,
+    "lon": 77.5136840
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National Institute of Unani Medicine"
+  }
+},
+{
+  "type": "way",
+  "id": 147695305,
+  "center": {
+    "lat": 12.9959167,
+    "lon": 77.5535397
+  },
+  "tags": {
+    "alt_name": "K.L.E Society's Nijalingappa College",
+    "amenity": "college",
+    "name": "K L E Society's S. Nijalingappa College",
+    "name:etymology:wikidata": "Q554171",
+    "name:kn": "ನಿಜಲಿಂಗಪ್ಪ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 148661098,
+  "center": {
+    "lat": 12.9911800,
+    "lon": 77.5751370
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "check_date": "2024-01-02",
+    "name": "Seshadripuram Law College",
+    "name:en": "Seshadripuram Law College",
+    "name:kn": "ಶೇಷಾದ್ರಿಪುರಂ ಕಾನೂನು ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 150351526,
+  "center": {
+    "lat": 12.9543874,
+    "lon": 77.5748847
+  },
+  "tags": {
+    "alt_name": "V S Dental College",
+    "amenity": "college",
+    "building": "yes",
+    "name": "Vokkaligara Sangha Dental College"
+  }
+},
+{
+  "type": "way",
+  "id": 160470309,
+  "center": {
+    "lat": 13.0206562,
+    "lon": 77.7000103
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Anthony Composite P. U. College"
+  }
+},
+{
+  "type": "way",
+  "id": 163198436,
+  "center": {
+    "lat": 12.9961635,
+    "lon": 77.5988220
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:country": "IN",
+    "addr:housenumber": "63",
+    "addr:postcode": "560046",
+    "addr:street": "Millers Road",
+    "addr:suburb": "Benson Town",
+    "amenity": "college",
+    "name": "United Theological College",
+    "short_name": "UTC",
+    "start_date": "1910",
+    "website": "https://utc.edu.in/",
+    "wikidata": "Q7893600",
+    "wikimedia_commons": "Category:United Theological College, Bangalore",
+    "wikipedia": "en:United Theological College, Bangalore"
+  }
+},
+{
+  "type": "way",
+  "id": 164627253,
+  "center": {
+    "lat": 12.9351012,
+    "lon": 77.6276505
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Chinmaya Mission School",
+    "name:kn": "ಚಿನ್ಮಯ ಶಾಲೆ"
+  }
+},
+{
+  "type": "way",
+  "id": 166365464,
+  "center": {
+    "lat": 13.0309173,
+    "lon": 77.5652250
+  },
+  "tags": {
+    "alt_name": "RIT",
+    "amenity": "college",
+    "check_date": "2026-10-30",
+    "description": "Ms ramaiah Institute of technology, a engineering college of ms ramaiah branch",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "layer": "1",
+    "name": "M S Ramaiah Institute of Technology",
+    "name:etymology:wikidata": "Q6713104",
+    "opening_hours": "Mo-Sa 09:00-16:30; Su off",
+    "operator:type": "private",
+    "roof": "yes",
+    "website": "https://msrit.edu",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 166612453,
+  "center": {
+    "lat": 12.9837431,
+    "lon": 77.5566697
+  },
+  "tags": {
+    "alt_name": "Rajajinagar PU and Degree College",
+    "amenity": "college",
+    "name": "MEI Polytechnic College"
+  }
+},
+{
+  "type": "way",
+  "id": 168105379,
+  "center": {
+    "lat": 12.9258463,
+    "lon": 77.4993799
+  },
+  "tags": {
+    "addr:postcode": "560059",
+    "addr:street": "Mysore Road",
+    "amenity": "college",
+    "name": "Bangalore Institute of Management Studies"
+  }
+},
+{
+  "type": "way",
+  "id": 168171726,
+  "center": {
+    "lat": 13.0250286,
+    "lon": 77.5085290
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "NTTF Technical Training Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 169454717,
+  "center": {
+    "lat": 13.0291538,
+    "lon": 77.5698330
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "M S Ramaiah Institute of Management Sciences",
+    "name:etymology:wikidata": "Q6713104"
+  }
+},
+{
+  "type": "way",
+  "id": 169719304,
+  "center": {
+    "lat": 12.9830454,
+    "lon": 77.5376773
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government Homeopathy College & Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 169816627,
+  "center": {
+    "lat": 12.9651167,
+    "lon": 77.5434098
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Ayurvedic Medical College",
+    "name:kn": "ಆಯುರ್ವೇದ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 169984937,
+  "center": {
+    "lat": 12.9770958,
+    "lon": 77.4831157
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "East West Group of Institutions"
+  }
+},
+{
+  "type": "way",
+  "id": 172845845,
+  "center": {
+    "lat": 12.9415239,
+    "lon": 77.5659049
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "BMS College of Engineering",
+    "name:kn": "ಬಿಎಂಎಸ್ ತಾಂತ್ರಿಕ ಮಹಾವಿದ್ಯಾಲಯ",
+    "wikidata": "Q4833841",
+    "wikimedia_commons": "Category:B. M. Sreenivasaiah College of Engineering",
+    "wikipedia": "en:B.M.S. College of Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 172845880,
+  "center": {
+    "lat": 12.9378089,
+    "lon": 77.5583328
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 173039121,
+  "center": {
+    "lat": 13.0108506,
+    "lon": 77.6214948
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Siddhartha PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 175876882,
+  "center": {
+    "lat": 13.0241073,
+    "lon": 77.6148515
+  },
+  "tags": {
+    "addr:postcode": "560045",
+    "alt_name": "Ambedkar Medical College",
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Dr. Ambedkar Medical College",
+    "name:etymology:wikidata": "Q231690",
+    "name:kn": "ಅಂಬೇಡ್ಕರ್ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 181469517,
+  "center": {
+    "lat": 12.9849166,
+    "lon": 77.7627604
+  },
+  "tags": {
+    "addr:full": "Near ITPB, Whitefield Bangalore -560 067",
+    "alt_name": "MVJ College of Engineering",
+    "amenity": "college",
+    "email": "contactmvjce@gmail.com",
+    "name": "M V Jayaram College of Engineering",
+    "name:kn": "ಜಯಹಾಮ ಕಾಲೇಜು",
+    "phone": "+91 80 4299 1000",
+    "website": "https://mvjce.edu.in/",
+    "wikidata": "Q6719155",
+    "wikimedia_commons": "Category:MVJ College of Engineering",
+    "wikipedia": "en:MVJ College of Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 182826337,
+  "center": {
+    "lat": 12.9883730,
+    "lon": 77.5905885
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Anne's First Grade College for Women"
+  }
+},
+{
+  "type": "way",
+  "id": 183863407,
+  "center": {
+    "lat": 13.0270120,
+    "lon": 77.6362268
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "Chris Canadian Institutions"
+  }
+},
+{
+  "type": "way",
+  "id": 183863413,
+  "center": {
+    "lat": 13.0304973,
+    "lon": 77.6223395
+  },
+  "tags": {
+    "addr:street": "Nagawara Main Road",
+    "amenity": "college",
+    "name": "Darul Uloom Sabeelur Rashad Arabic College"
+  }
+},
+{
+  "type": "way",
+  "id": 184943581,
+  "center": {
+    "lat": 13.0362002,
+    "lon": 77.6197810
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "HKBK College of Engineering",
+    "name:kn": "ಎಚ್ ಕೆ ಬಿ ಕೆ ಇಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 188210781,
+  "center": {
+    "lat": 13.0815615,
+    "lon": 77.6455800
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Army Welfare Education Society Campus"
+  }
+},
+{
+  "type": "way",
+  "id": 197373906,
+  "center": {
+    "lat": 12.9363124,
+    "lon": 77.5782302
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "Surana College",
+    "name:kn": "ಸುರಾನ ಕಾಲೇಜು",
+    "website": "https://www.suranacollege.edu.in/",
+    "wikidata": "Q7645383",
+    "wikimedia_commons": "Category:Surana College",
+    "wikipedia": "en:Surana College"
+  }
+},
+{
+  "type": "way",
+  "id": 201253920,
+  "center": {
+    "lat": 13.0772767,
+    "lon": 77.5777437
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "school",
+    "name": "College of Agriculture",
+    "name:kn": "ಕೃಷಿ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 208745496,
+  "center": {
+    "lat": 12.9715432,
+    "lon": 77.6096095
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "KSRP Research and Training Center"
+  }
+},
+{
+  "type": "way",
+  "id": 208827393,
+  "center": {
+    "lat": 12.9835106,
+    "lon": 77.5868900
+  },
+  "tags": {
+    "addr:street": "Race Course Road",
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Govt R C College",
+    "official_name": "Government Ramnarayan Chellaram College of Commerce & Management"
+  }
+},
+{
+  "type": "way",
+  "id": 232044884,
+  "center": {
+    "lat": 12.9119735,
+    "lon": 77.6527313
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:postcode": "560102",
+    "addr:street": "27th Main",
+    "addr:suburb": "HSR Layout",
+    "amenity": "college",
+    "barrier": "wall",
+    "check_date": "2026-11-15",
+    "name": "National Institute of Fashion Technology",
+    "short_name": "NIFT, Bengaluru",
+    "website": "https://www.nift.ac.in/bengaluru/"
+  }
+},
+{
+  "type": "way",
+  "id": 239547642,
+  "center": {
+    "lat": 13.0061592,
+    "lon": 77.6507354
+  },
+  "tags": {
+    "addr:housenumber": "CA 2",
+    "addr:postcode": "560043",
+    "addr:street": "3rd Cross, 6th 'A' Ma, 4th Main Road, East of NGEF Layout, Bennigana Halli",
+    "amenity": "college",
+    "name": "CMR College",
+    "operator": "CMR University"
+  }
+},
+{
+  "type": "way",
+  "id": 239572655,
+  "center": {
+    "lat": 12.9984828,
+    "lon": 77.7531194
+  },
+  "tags": {
+    "addr:street": "Junior College Road, Kadugodi Industrial Area",
+    "amenity": "college",
+    "name": "Government High School & Junior College,Belatur Colony"
+  }
+},
+{
+  "type": "way",
+  "id": 239738394,
+  "center": {
+    "lat": 12.9357702,
+    "lon": 77.6001395
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government Technical Industrial Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 239738396,
+  "center": {
+    "lat": 12.9331327,
+    "lon": 77.5980802
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Fire Service Campus",
+    "name:kn": "ಅಗ್ನಿ ಸೇವಾ ಆವರಣ",
+    "official_name": "RA Mundkur Fire and Emergency Services Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 239758169,
+  "center": {
+    "lat": 13.0071759,
+    "lon": 77.6910936
+  },
+  "tags": {
+    "addr:city": "Duravani Nagar, K.R Puram",
+    "addr:street": "Old Madras Road",
+    "amenity": "college",
+    "name": "ITI Bhavan"
+  }
+},
+{
+  "type": "way",
+  "id": 239759555,
+  "center": {
+    "lat": 13.0249701,
+    "lon": 77.7151535
+  },
+  "tags": {
+    "addr:city": "K.R Puram",
+    "addr:street": "Old Madras Road",
+    "amenity": "college",
+    "name": "SJES College"
+  }
+},
+{
+  "type": "way",
+  "id": 240663075,
+  "center": {
+    "lat": 12.9159180,
+    "lon": 77.6428677
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Oxford Management College"
+  }
+},
+{
+  "type": "way",
+  "id": 240665267,
+  "center": {
+    "lat": 12.9165552,
+    "lon": 77.6425720
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Shakuntala Devi International Institute of Management Sciences and PreUniversity"
+  }
+},
+{
+  "type": "way",
+  "id": 244031567,
+  "center": {
+    "lat": 12.9209039,
+    "lon": 77.5591701
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Regional Institute of Co-operative Management"
+  }
+},
+{
+  "type": "way",
+  "id": 253432461,
+  "center": {
+    "lat": 12.8912228,
+    "lon": 77.4653706
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "ACS College of Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 255664771,
+  "center": {
+    "lat": 12.9915480,
+    "lon": 77.5535336
+  },
+  "tags": {
+    "alt_name": "ESICMC & PGIMSR",
+    "amenity": "college",
+    "int_name": "ESI Medical College",
+    "name": "Employees' State Insurance Corporation Medical College & Post Graduate Institute of Medical Science & Research",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 257203639,
+  "center": {
+    "lat": 12.9404150,
+    "lon": 77.5808636
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Vijaya College",
+    "name:kn": "ವಿಜಯ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 259157357,
+  "center": {
+    "lat": 12.8682011,
+    "lon": 77.6165729
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housename": "Akshaya Nagar, Yellahanahalli",
+    "addr:postcode": "560068",
+    "addr:street": "Begur Main Road",
+    "amenity": "college",
+    "email": "fullinfawscollege@yahoo.in",
+    "name": "Fullinfaws College",
+    "website": "http://fullinfawscollege.blogspot.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 259570534,
+  "center": {
+    "lat": 12.9815956,
+    "lon": 77.5529529
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "int_name": "Rajajinagar Parents' Association Education Trust",
+    "name": "RPA First Grade College",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 289694897,
+  "center": {
+    "lat": 12.9267695,
+    "lon": 77.5624631
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:street": "30th Main road, Banashankari 2nd Stage",
+    "amenity": "college",
+    "name": "KIMS - Kempegowda Institute of Medical Sciences",
+    "name:kn": "ಕೆಂಪೆಗೌಡ ವೈದ್ಯಕೀಯ ವಿಜ್ಞಾನಗಳ ಸಂಸ್ಥೆ"
+  }
+},
+{
+  "type": "way",
+  "id": 322896805,
+  "center": {
+    "lat": 12.9852698,
+    "lon": 77.7174349
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:full": "181/1, 182/1, Behind SAP Labs, Seetharam Palya, Basavanagar, Hoodi, Mutharayana Nagar, Gnana Bharathi, Bengaluru, Karnataka",
+    "addr:postcode": "560048",
+    "addr:state": "Karnataka",
+    "addr:street": "Seetharampalya Road",
+    "amenity": "college",
+    "name": "Gopalan International School",
+    "website": "https://www.gopalanschool.com/international/"
+  }
+},
+{
+  "type": "way",
+  "id": 327032476,
+  "center": {
+    "lat": 12.9623462,
+    "lon": 77.5753120
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government College of Nursing"
+  }
+},
+{
+  "type": "way",
+  "id": 327032478,
+  "center": {
+    "lat": 12.9637904,
+    "lon": 77.5758966
+  },
+  "tags": {
+    "addr:street": "Bala Gangadhara Swamy Flyover",
+    "alt_name": "GDCRI",
+    "amenity": "college",
+    "name": "Government Dental College and Research Institute",
+    "name:kn": "ದಂತ ವೈದ್ಯಕೀಯ ವಿದ್ಯಾಲಯ ಮತ್ತು ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ"
+  }
+},
+{
+  "type": "way",
+  "id": 331378208,
+  "center": {
+    "lat": 12.9702208,
+    "lon": 77.6116387
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Senior Police Officers Research and Training Institute",
+    "short_name": "SPORTI"
+  }
+},
+{
+  "type": "way",
+  "id": 331547213,
+  "center": {
+    "lat": 12.9012695,
+    "lon": 77.4972635
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Adichunchanagiri Shikshana Trust",
+    "name:kn": "ಆದಿಚುಂಚನಗಿರಿ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆ"
+  }
+},
+{
+  "type": "way",
+  "id": 335369723,
+  "center": {
+    "lat": 12.9529705,
+    "lon": 77.5881572
+  },
+  "tags": {
+    "addr:street": "MariGowda Road",
+    "amenity": "college",
+    "name": "Al Ameen Pre and Degree College",
+    "name:kn": "ಆಲ್‌-ಆಮೀನ್‌ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 338245372,
+  "center": {
+    "lat": 12.9432616,
+    "lon": 77.5807346
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "R V Teachers College"
+  }
+},
+{
+  "type": "way",
+  "id": 348459952,
+  "center": {
+    "lat": 12.9415238,
+    "lon": 77.5543245
+  },
+  "tags": {
+    "amenity": "college",
+    "name:en": "PES Pre-University College",
+    "phone": "+918026600648"
+  }
+},
+{
+  "type": "way",
+  "id": 348535898,
+  "center": {
+    "lat": 12.9933779,
+    "lon": 77.5533031
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "layer": "1",
+    "name": "Rural DIET, Rajajinagar",
+    "name:kn": "ಜಿಲ್ಲಾ ಶೈಕ್ಷಿಣಿಕ ಮತ್ತು ತರಬೇತಿ ಸಂಸ್ಥೆ, ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ"
+  }
+},
+{
+  "type": "way",
+  "id": 349648491,
+  "center": {
+    "lat": 12.9010100,
+    "lon": 77.6309346
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Oxford College"
+  }
+},
+{
+  "type": "way",
+  "id": 352191252,
+  "center": {
+    "lat": 12.9854416,
+    "lon": 77.5821636
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:postcode": "560001",
+    "addr:street": "Race Course Road (Devaraj Urs Road)",
+    "amenity": "college",
+    "name": "Karnataka Judicial Academy",
+    "name:kn": "ಕರ್ನಾಟಕ ನ್ಯಾಯಾಂಗ ಅಕಾಡೆಮಿ",
+    "phone": "+918022382894/96",
+    "smoking": "no",
+    "website": "https://kjablr.kar.nic.in/node/1/index.html",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 353766456,
+  "center": {
+    "lat": 13.1155417,
+    "lon": 77.6358788
+  },
+  "tags": {
+    "amenity": "university",
+    "landuse": "education",
+    "name": "REVA University",
+    "name:kn": "ರೇವಾ ವಿಶ್ವವಿದ್ಯಾಲಯ"
+  }
+},
+{
+  "type": "way",
+  "id": 359626598,
+  "center": {
+    "lat": 12.8616410,
+    "lon": 77.6654393
+  },
+  "tags": {
+    "alt_name": "PESU EC",
+    "amenity": "university",
+    "name": "PESU Electronic City Campus",
+    "short_name": "PESU",
+    "website": "https://www.pes.edu/"
+  }
+},
+{
+  "type": "way",
+  "id": 362418041,
+  "center": {
+    "lat": 12.9699963,
+    "lon": 77.6074034
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:country": "IN",
+    "addr:housenumber": "163",
+    "addr:postcode": "560025",
+    "addr:street": "Brigade Road",
+    "addr:suburb": "Ashok Nagar",
+    "amenity": "college",
+    "name": "St Josephs College of Commerce",
+    "short_name": "SJCC",
+    "start_date": "1882",
+    "website": "https://www.sjcc.edu.in/",
+    "wikidata": "Q7589147",
+    "wikipedia": "en:St. Joseph's College of Commerce"
+  }
+},
+{
+  "type": "way",
+  "id": 363126115,
+  "center": {
+    "lat": 13.0437363,
+    "lon": 77.5626393
+  },
+  "tags": {
+    "alt_name": "Nalanda",
+    "amenity": "college",
+    "name": "BEL Academy for Excellence",
+    "office": "educational_institution",
+    "official_name": "Abhyudaya"
+  }
+},
+{
+  "type": "way",
+  "id": 363454311,
+  "center": {
+    "lat": 12.9795326,
+    "lon": 77.5737218
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government Ayurvedic Medical College",
+    "name:kn": "ಆಯುರ್ವೇದ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು",
+    "office": "Sri Jayachamarajendra Government Ayurveda and Unani Hospital",
+    "website": "https://gamcb.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 365103916,
+  "center": {
+    "lat": 12.9311425,
+    "lon": 77.5136190
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 366981473,
+  "center": {
+    "lat": 13.0054864,
+    "lon": 77.6608858
+  },
+  "tags": {
+    "addr:city": "Kasturi Nagar, Bangalore",
+    "addr:postcode": "560043",
+    "addr:street": "3rd A Cross, 2nd A Main",
+    "amenity": "college",
+    "name": "New Horizon PU College",
+    "name:en": "New Horizon College"
+  }
+},
+{
+  "type": "way",
+  "id": 369295559,
+  "center": {
+    "lat": 12.9740209,
+    "lon": 77.6256637
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St Anne's Degree College"
+  }
+},
+{
+  "type": "way",
+  "id": 370404411,
+  "center": {
+    "lat": 12.9797744,
+    "lon": 77.6158045
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Hasnath Group of Institutions"
+  }
+},
+{
+  "type": "way",
+  "id": 370404412,
+  "center": {
+    "lat": 12.9815448,
+    "lon": 77.6150722
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "RBANMS College",
+    "name:etymology:wikidata": "Q4787468"
+  }
+},
+{
+  "type": "way",
+  "id": 373559560,
+  "center": {
+    "lat": 13.0709875,
+    "lon": 77.4945382
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:street": "Soundarya Nagara",
+    "amenity": "college",
+    "name": "Soundarya Institute of Management"
+  }
+},
+{
+  "type": "way",
+  "id": 374694446,
+  "center": {
+    "lat": 12.9644861,
+    "lon": 77.6446189
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "PU Cauvery College"
+  }
+},
+{
+  "type": "way",
+  "id": 383573338,
+  "center": {
+    "lat": 13.0735071,
+    "lon": 77.5108905
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "RR College of Pharmacy"
+  }
+},
+{
+  "type": "way",
+  "id": 389341672,
+  "center": {
+    "lat": 12.9308359,
+    "lon": 77.6135839
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Indian Institute of Psychology & Research",
+    "short_name": "IIPR",
+    "website": "https://iipr.in"
+  }
+},
+{
+  "type": "way",
+  "id": 393699932,
+  "center": {
+    "lat": 12.9533742,
+    "lon": 77.5975797
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Indira Gandhi National Open University",
+    "name:etymology:wikidata": "Q1149"
+  }
+},
+{
+  "type": "way",
+  "id": 401823008,
+  "center": {
+    "lat": 12.8939067,
+    "lon": 77.4626090
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Rajarajeshwari Medical College and Hospital",
+    "name:kn": "ರಾಜರಾಜೇಶ್ವರಿ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು ಮತ್ತು ಆಸ್ಪತ್ರೆ",
+    "wikidata": "Q19895661",
+    "wikipedia": "en:Rajarajeswari Medical College and Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 402011853,
+  "center": {
+    "lat": 13.0055560,
+    "lon": 77.5809082
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:hamlet": "Lower Palace Orchards",
+    "addr:housenumber": "197/36",
+    "addr:postcode": "560080",
+    "addr:street": "16th Cross Road",
+    "addr:suburb": "Sadashivanagar",
+    "alt_name": "Indian Institute for Human Settlements Bangalore City Campus",
+    "amenity": "college",
+    "full_name": "Indian Institute for Human Settlements Bengaluru City Campus, Sadashivanagar",
+    "landuse": "education",
+    "name": "IIHS, Bengaluru City Campus",
+    "official_name": "IIHS Bengaluru City Campus, Sadashivanagara",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "operator": "Indian Institute for Human Settlements",
+    "phone": "+91 80 6760 6666",
+    "short_name": "IIHS",
+    "website": "https://iihs.co.in"
+  }
+},
+{
+  "type": "way",
+  "id": 408159169,
+  "center": {
+    "lat": 12.9794530,
+    "lon": 77.6460946
+  },
+  "tags": {
+    "addr:housenumber": "873",
+    "addr:suburb": "Indiranagar",
+    "amenity": "college",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "International Instittute of Hotel Management"
+  }
+},
+{
+  "type": "way",
+  "id": 408159171,
+  "center": {
+    "lat": 12.9794703,
+    "lon": 77.6462387
+  },
+  "tags": {
+    "addr:housenumber": "873",
+    "amenity": "college",
+    "building": "yes",
+    "building:levels": "3",
+    "name": "International Instittute of Hotel Management"
+  }
+},
+{
+  "type": "way",
+  "id": 412909362,
+  "center": {
+    "lat": 13.1046531,
+    "lon": 77.5727797
+  },
+  "tags": {
+    "addr:city": "yelahanka new town",
+    "addr:housename": "N5,Srishti School of Art, Design and technology",
+    "addr:housenumber": "CA Site No. 21",
+    "addr:postcode": "560064",
+    "addr:street": "KHB Colony",
+    "alt_name": "SB College",
+    "amenity": "college",
+    "name": "SB Nursing College",
+    "old_name": "N5, Srishti Institute of Art, Design & Technology",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 417316848,
+  "center": {
+    "lat": 13.0506431,
+    "lon": 77.5980043
+  },
+  "tags": {
+    "amenity": "college",
+    "email": "contact@presidency.edu.in",
+    "landuse": "education",
+    "name": "Presidency College",
+    "name:kn": "ಪ್ರೆಸಿಡೆನ್ಸಿ ಕಾಲೇಜು",
+    "phone": "+91 80 42478700",
+    "smoking": "no",
+    "start_date": "2000",
+    "website": "https://presidencycollege.ac.in/",
+    "wikidata": "Q7241086",
+    "wikipedia": "en:Presidency College, Bangalore"
+  }
+},
+{
+  "type": "way",
+  "id": 421114582,
+  "center": {
+    "lat": 12.9662043,
+    "lon": 77.5857010
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Abbas Khan College",
+    "name:kn": "ಅಬ್ಬಾಸ್ ಖಾನ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 442048027,
+  "center": {
+    "lat": 12.9077922,
+    "lon": 77.5667401
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Dayanand Sagar Institutions",
+    "name:kn": "ದಯಾನಂದ ಸಾಗರ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 454038609,
+  "center": {
+    "lat": 12.9709976,
+    "lon": 77.6355707
+  },
+  "tags": {
+    "amenity": "college",
+    "check_date": "2026-06-01",
+    "name": "College of Nursing - ESIC"
+  }
+},
+{
+  "type": "way",
+  "id": 456608491,
+  "center": {
+    "lat": 13.0111621,
+    "lon": 77.7016114
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:postcode": "560036",
+    "amenity": "college",
+    "name": "Silicon City College",
+    "smoking": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 460237750,
+  "center": {
+    "lat": 12.9684192,
+    "lon": 77.4819509
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:housenumber": "3, CA-2 V Block, Sir M. Vishweshwaraiah Layout, West Circle, Ullal Post",
+    "addr:postcode": "560056",
+    "addr:street": "Ullalu Road",
+    "alt_name": "KLE Society's Law College",
+    "amenity": "college",
+    "building": "college",
+    "building:levels": "5",
+    "name": "KLE Law College",
+    "survey:date": "2024-08-03",
+    "website": "https://www.klelawcollege.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 487587789,
+  "center": {
+    "lat": 13.1293899,
+    "lon": 77.5879044
+  },
+  "tags": {
+    "amenity": "college",
+    "barrier": "wall",
+    "name": "Nitte Meenakshi Institute of Technology",
+    "name:kn": "ನಿಟ್ಟೆ ಮೀನಾಕ್ಷಿ ತಾಂತ್ರಿಕ ಮಹಾವಿದ್ಯಾಲಯ",
+    "short_name": "NMIT",
+    "website": "https://www.nmit.ac.in/",
+    "wikidata": "Q15719138",
+    "wikipedia": "en:Nitte Meenakshi Institute of Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 494678981,
+  "center": {
+    "lat": 12.9767231,
+    "lon": 77.7303720
+  },
+  "tags": {
+    "amenity": "college",
+    "check_date": "2025-06-11",
+    "email": "info@vims.ac.in",
+    "landuse": "education",
+    "name": "Vydehi Institute of Medical Science and Research Center",
+    "phone": "+91-80-49069000",
+    "school:gender": "mixed",
+    "website": "https://vims.ac.in/education/",
+    "wikidata": "Q7943917",
+    "wikipedia": "en:Vydehi Institute of Medical Sciences and Research Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 530606746,
+  "center": {
+    "lat": 13.0576618,
+    "lon": 77.6420218
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "college",
+    "capacity": "30",
+    "fee": "no",
+    "maxstay": "1 day",
+    "operator": "Kristu Jayanti University",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 530665374,
+  "center": {
+    "lat": 13.0582290,
+    "lon": 77.6424351
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560077",
+    "addr:street": "K. Narayanapura Main Road",
+    "amenity": "university",
+    "description": "Krsitu Jayanti is an autonomous college affilated to Bengaluru North University and founded in 1999",
+    "landuse": "education",
+    "name": "Kristu Jayanti University",
+    "old_name": "Kristu Jayanti College",
+    "operator": "CMI (Carmelites of Mary Immaculate)",
+    "operator:type": "religious",
+    "short_name": "KJU",
+    "website": "https://kristujayanti.edu.in/home/",
+    "wikidata": "Q19892953",
+    "wikipedia": "en:Kristu Jayanti University"
+  }
+},
+{
+  "type": "way",
+  "id": 530861581,
+  "center": {
+    "lat": 13.0279653,
+    "lon": 77.6338225
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:housenumber": "36/2",
+    "addr:postcode": "560043",
+    "addr:street": "Hennur Flyover",
+    "amenity": "college",
+    "contact:facebook": "https://www.facebook.com/rcmsbangalore",
+    "ele": "5",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Royal College of Management Studies",
+    "website": "https://www.rcms.co.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 553065523,
+  "center": {
+    "lat": 12.9645727,
+    "lon": 77.6614009
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sacred Heart Degree College"
+  }
+},
+{
+  "type": "way",
+  "id": 628739078,
+  "center": {
+    "lat": 13.1240154,
+    "lon": 77.6204825
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560063",
+    "addr:street": "Bagalur Road",
+    "amenity": "college",
+    "contact:email": "brindavancollege.edu.in",
+    "internet_access": "yes",
+    "name": "Brindavan Group of Institutions",
+    "phone": "080-28478766"
+  }
+},
+{
+  "type": "way",
+  "id": 631225531,
+  "center": {
+    "lat": 12.9174984,
+    "lon": 77.6714888
+  },
+  "tags": {
+    "addr:street": "Sarjapur Road",
+    "amenity": "college",
+    "building": "yes",
+    "name": "ALT training college"
+  }
+},
+{
+  "type": "way",
+  "id": 670210356,
+  "center": {
+    "lat": 12.9786163,
+    "lon": 77.5866665
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Institute of Hotel Management"
+  }
+},
+{
+  "type": "way",
+  "id": 672512845,
+  "center": {
+    "lat": 12.9343765,
+    "lon": 77.6921961
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "New Horizon College of Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 673677240,
+  "center": {
+    "lat": 12.9482151,
+    "lon": 77.5968238
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education"
+  }
+},
+{
+  "type": "way",
+  "id": 679185384,
+  "center": {
+    "lat": 13.0218135,
+    "lon": 77.7031995
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Kristu Jyoti College"
+  }
+},
+{
+  "type": "way",
+  "id": 687173287,
+  "center": {
+    "lat": 13.0297477,
+    "lon": 77.6415271
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "college",
+    "name": "St Vincent Pallotti College"
+  }
+},
+{
+  "type": "way",
+  "id": 687911440,
+  "center": {
+    "lat": 12.9348535,
+    "lon": 77.5321404
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "PES University",
+    "name:kn": "ಪಿಇಎಸ್ ವಿಶ್ವವಿದ್ಯಾಲಯ"
+  }
+},
+{
+  "type": "way",
+  "id": 688353425,
+  "center": {
+    "lat": 12.9810372,
+    "lon": 77.6246913
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Aavishkar Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 695545719,
+  "center": {
+    "lat": 12.9244346,
+    "lon": 77.4968578
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Bangalore Integrated Management Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 705023785,
+  "center": {
+    "lat": 13.0937930,
+    "lon": 77.5763393
+  },
+  "tags": {
+    "alt_name": "TIFR CAM",
+    "amenity": "college",
+    "name": "TIFR Centre for Applicable Mathematics",
+    "website": "https://math.tifrbng.res.in/",
+    "wikidata": "Q268975",
+    "wikipedia": "en:TIFR Centre for Applicable Mathematics"
+  }
+},
+{
+  "type": "way",
+  "id": 766650745,
+  "center": {
+    "lat": 12.9272671,
+    "lon": 77.5262224
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Global Academy of Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 771371516,
+  "center": {
+    "lat": 13.0053140,
+    "lon": 77.5533932
+  },
+  "tags": {
+    "amenity": "college",
+    "denomination": "catholic",
+    "landuse": "religious",
+    "name": "Indian Institute of Spirituality",
+    "religion": "christian",
+    "website": "https://www.iispirituality.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 772203194,
+  "center": {
+    "lat": 13.0302427,
+    "lon": 77.6355917
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:country": "IN",
+    "addr:postcode": "560043",
+    "addr:street": "Hennur Main Road",
+    "addr:suburb": "Kalyan Nagar",
+    "amenity": "college",
+    "email": "info@indianacademy.edu.in",
+    "name": "Indian Academy Group of Institutions",
+    "phone": "+91 8067 458900",
+    "website": "https://www.indianacademy.edu.in"
+  }
+},
+{
+  "type": "way",
+  "id": 777690250,
+  "center": {
+    "lat": 13.0130450,
+    "lon": 77.5734150
+  },
+  "tags": {
+    "amenity": "college",
+    "full_name": "Indian Institute for Human Settlements, Tharangavana",
+    "name": "IIHS, Tharangavana",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "way",
+  "id": 779282870,
+  "center": {
+    "lat": 12.9818346,
+    "lon": 77.5757991
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:hamlet": "Gandhi Nagar",
+    "addr:housenumber": "9",
+    "addr:postcode": "560009",
+    "addr:street": "Race Course Road",
+    "alt_name": "Sri Jagadguru Renukacharya College of Law",
+    "amenity": "college",
+    "name": "SJR College of Law",
+    "website": "https://www.sjrlawcollege.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 779344655,
+  "center": {
+    "lat": 12.9270487,
+    "lon": 77.6301463
+  },
+  "tags": {
+    "amenity": "college",
+    "fixme": "Boundaries of college campus",
+    "name": "St. Francis Composite PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 781538787,
+  "center": {
+    "lat": 13.0532657,
+    "lon": 77.4965581
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "industrial",
+    "name": "Karnataka State Labour Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 785341394,
+  "center": {
+    "lat": 13.0022168,
+    "lon": 77.5921105
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:postcode": "560006",
+    "addr:street": "Jayamahal Road",
+    "amenity": "college",
+    "email": "iiamr@yahoo.com",
+    "name": "Indian Institute of Ayurvedic Medicine & Research",
+    "phone": "080 - 2343 7895",
+    "website": "http://iiamr.co.in"
+  }
+},
+{
+  "type": "way",
+  "id": 844928306,
+  "center": {
+    "lat": 13.0883323,
+    "lon": 77.6371783
+  },
+  "tags": {
+    "addr:city": "Hegde Nagar, Bangalore",
+    "addr:postcode": "560064",
+    "amenity": "college",
+    "email": "info@knsit.com",
+    "fax": "+91-80-28567359",
+    "name": "KNS Institute of Technology",
+    "phone": "+91-80-28567955",
+    "website": "https://www.knsit.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 851788944,
+  "center": {
+    "lat": 12.9821541,
+    "lon": 77.5612902
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:street": "Link Road",
+    "amenity": "college",
+    "name": "SJR College for Women"
+  }
+},
+{
+  "type": "way",
+  "id": 851795158,
+  "center": {
+    "lat": 12.9871277,
+    "lon": 77.5426566
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "VVS Girls College"
+  }
+},
+{
+  "type": "way",
+  "id": 886184261,
+  "center": {
+    "lat": 12.9864242,
+    "lon": 77.7169334
+  },
+  "tags": {
+    "addr:full": "Seetharampalya, Hoodi, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "GSAP-Gopalan College Of Architecture"
+  }
+},
+{
+  "type": "way",
+  "id": 886184273,
+  "center": {
+    "lat": 12.9267250,
+    "lon": 77.4984500
+  },
+  "tags": {
+    "addr:full": "46/4, Valagerehalli, Kengeri, Kengeri, Dubasi Palya, Kengeri Satellite Town, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "St. Anthony's PU College",
+    "name:kn": "ದರ್ಶನ್ ಕಾಲೇಜ್"
+  }
+},
+{
+  "type": "way",
+  "id": 893319466,
+  "center": {
+    "lat": 13.0537899,
+    "lon": 77.5810306
+  },
+  "tags": {
+    "addr:full": "Kodigehalli,Sahakara Nagar South, AMCO Colony, Koti Hosahalli, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "fixme": "boundaries",
+    "name": "Impact College of Engineering and Applied Sciences"
+  }
+},
+{
+  "type": "way",
+  "id": 961651327,
+  "center": {
+    "lat": 13.0005642,
+    "lon": 77.6220220
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education"
+  }
+},
+{
+  "type": "way",
+  "id": 963352882,
+  "center": {
+    "lat": 13.0248754,
+    "lon": 77.5830666
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560024",
+    "addr:street": "Hebbal, Sanjaynagar, Karnataka",
+    "amenity": "college",
+    "fixme": "polygon boundaries",
+    "landuse": "education",
+    "name": "ICAR - Indian Veterinary Research Institute, Hebbal",
+    "name:kn": "ಕೃಷಿ ವಿಶ್ವವಿದ್ಯಾಲಯ",
+    "phone": "080 2341 0729",
+    "website": "ivri.nic.in"
+  }
+},
+{
+  "type": "way",
+  "id": 967216468,
+  "center": {
+    "lat": 12.9293924,
+    "lon": 77.6231114
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 996021805,
+  "center": {
+    "lat": 12.9615474,
+    "lon": 77.6063126
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Baldwin Methodist College"
+  }
+},
+{
+  "type": "way",
+  "id": 997924004,
+  "center": {
+    "lat": 12.9983560,
+    "lon": 77.5584602
+  },
+  "tags": {
+    "alt_name": "Sri Hombegowda PU College",
+    "amenity": "college",
+    "name": "Mariyappa First Grade College"
+  }
+},
+{
+  "type": "way",
+  "id": 997966835,
+  "center": {
+    "lat": 12.9725039,
+    "lon": 77.6130602
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Joseph's Institute of Management"
+  }
+},
+{
+  "type": "way",
+  "id": 1044521107,
+  "center": {
+    "lat": 12.9141420,
+    "lon": 77.5689321
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National Power Training Institute",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "way",
+  "id": 1047676476,
+  "center": {
+    "lat": 12.9836760,
+    "lon": 77.6014367
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "BBMP PU College",
+    "operator": "BBMP"
+  }
+},
+{
+  "type": "way",
+  "id": 1050019895,
+  "center": {
+    "lat": 12.9147432,
+    "lon": 77.6505752
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government First Grade College",
+    "name:kn": "ಸರಕಾರಿ ಪ್ರಥಮ ದರ್ಜೆ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 1050578227,
+  "center": {
+    "lat": 12.9834643,
+    "lon": 77.5099921
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Kempegowda Institute of Management Studies and Research",
+    "name:etymology:wikidata": "Q6387049"
+  }
+},
+{
+  "type": "way",
+  "id": 1050578229,
+  "center": {
+    "lat": 12.9566063,
+    "lon": 77.5057463
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National School of Drama, Bengaluru",
+    "short_name": "NSD Bengaluru"
+  }
+},
+{
+  "type": "way",
+  "id": 1052012954,
+  "center": {
+    "lat": 13.0846319,
+    "lon": 77.6377447
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Manipal Academy Of BFSI",
+    "website": "https://manipalbfsi.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1052012963,
+  "center": {
+    "lat": 13.0860699,
+    "lon": 77.6359056
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Karnataka College of Pharmacy"
+  }
+},
+{
+  "type": "way",
+  "id": 1052463665,
+  "center": {
+    "lat": 12.9821324,
+    "lon": 77.6151763
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "RBANMS First Grade Evening College"
+  }
+},
+{
+  "type": "way",
+  "id": 1054241399,
+  "center": {
+    "lat": 12.9533957,
+    "lon": 77.5138572
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Institute for Social and Economic Change",
+    "start_date": "1972",
+    "website": "https://www.isec.ac.in/",
+    "wikidata": "Q6039639",
+    "wikipedia": "en:Institute for Social and Economic Change"
+  }
+},
+{
+  "type": "way",
+  "id": 1054241433,
+  "center": {
+    "lat": 12.9528954,
+    "lon": 77.5159691
+  },
+  "tags": {
+    "alt_name": "National Law School",
+    "amenity": "university",
+    "barrier": "wall",
+    "email": "contactus@nls.ac.in",
+    "fixme": "Accurate boundary",
+    "name": "National Law School of India University",
+    "name:kn": "ರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ವಿಶ್ವವಿದ್ಯಾಲಯ",
+    "short_name": "NLSIU",
+    "start_date": "1986",
+    "website": "https://www.nls.ac.in/",
+    "wikidata": "Q3067635",
+    "wikipedia": "en:National Law School of India University"
+  }
+},
+{
+  "type": "way",
+  "id": 1054489008,
+  "center": {
+    "lat": 12.9494982,
+    "lon": 77.5171654
+  },
+  "tags": {
+    "amenity": "university",
+    "barrier": "wall",
+    "name": "Dr. B. R. Ambedkar School of Economics University, Bengaluru",
+    "name:etymology:wikidata": "Q231690",
+    "name:kn": "ಡಾ. ಬಿ ಆರ್ ಅಂಬೇಡ್ಕರ್ ಸ್ಕೂಲ್ ಆಫ್ ಎಕನಾಮಿಕ್ಸ್ ಯೂನಿವರ್ಸಿಟಿ",
+    "old_name": "Bengaluru Dr. B. R. Ambedkar School of Economics (BASE) University",
+    "short_name": "BASE University",
+    "start_date": "2017",
+    "website": "https://base.ac.in/",
+    "wikidata": "Q96373398",
+    "wikipedia": "en:Dr. B. R. Ambedkar School of Economics University"
+  }
+},
+{
+  "type": "way",
+  "id": 1054489022,
+  "center": {
+    "lat": 12.9525207,
+    "lon": 77.5188318
+  },
+  "tags": {
+    "addr:hamlet": "Jnana Bharthi Layout",
+    "addr:suburb": "Valgerahalli",
+    "amenity": "college",
+    "fixme": "Verify boundaries/location",
+    "name": "Maulana Azad National Urdu University",
+    "name:etymology:wikidata": "Q196617",
+    "name:kn": "ಮೌಲಾನಾ ಆಜಾದ್ ಉರ್ದು ವಿಶ್ವವಿದ್ಯಾಲಯ"
+  }
+},
+{
+  "type": "way",
+  "id": 1066960399,
+  "center": {
+    "lat": 12.9704168,
+    "lon": 77.6032839
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St Joseph's College of Law",
+    "name:kn": "ಸೆಂಟ್ ಜೋಸೆಫ್ ಕಾನೂನು ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 1069218271,
+  "center": {
+    "lat": 13.0029512,
+    "lon": 77.5725513
+  },
+  "tags": {
+    "addr:full": "Corporation boy's High School Building, 11th Cross, Temple Street, Kodandaramapuram, Malleshwaram, Bangalore - 560003",
+    "amenity": "college",
+    "email": "rgcl1994@gmail.com",
+    "name": "Rajiv Gandhi College Of Law",
+    "name:etymology:wikidata": "Q4593",
+    "phone": "+91 98440 51880",
+    "website": "http://www.rajivgandhicollegeoflaw.in/home.html",
+    "wikidata": "Q84968865"
+  }
+},
+{
+  "type": "way",
+  "id": 1069253452,
+  "center": {
+    "lat": 12.9882336,
+    "lon": 77.5449871
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Carmel PUC"
+  }
+},
+{
+  "type": "way",
+  "id": 1070554580,
+  "center": {
+    "lat": 13.0357273,
+    "lon": 77.5056937
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Chirst University Yeshwantpur Campus"
+  }
+},
+{
+  "type": "way",
+  "id": 1074088675,
+  "center": {
+    "lat": 12.8778683,
+    "lon": 77.5961130
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Christ University Bannerghatta Road",
+    "name:kn": "ಕ್ರಿಸ್ತ ವಿಶ್ವವಿದ್ಯಾಲಯ"
+  }
+},
+{
+  "type": "way",
+  "id": 1077744657,
+  "center": {
+    "lat": 13.0293756,
+    "lon": 77.5635513
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "National Institute of Advanced Studies - NIAS"
+  }
+},
+{
+  "type": "way",
+  "id": 1079068564,
+  "center": {
+    "lat": 13.0994183,
+    "lon": 77.5868339
+  },
+  "tags": {
+    "addr:housenumber": "23/C",
+    "addr:street": "3rd A Cross Road",
+    "amenity": "college",
+    "check_date": "2026-04-24",
+    "name": "Bishop Cotton Academy of Professional Management",
+    "name:kn": "ಬಿಷಪ್ ಕಾಟನ್ ಅಕಡೇಮಿ"
+  }
+},
+{
+  "type": "way",
+  "id": 1079068583,
+  "center": {
+    "lat": 13.0947750,
+    "lon": 77.5904173
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Agragami College of Aeronautical Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 1079068585,
+  "center": {
+    "lat": 13.0957382,
+    "lon": 77.5902250
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "East West College of Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 1079087278,
+  "center": {
+    "lat": 12.9542208,
+    "lon": 77.5867157
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Al-Ameen Arts and Science College",
+    "name:kn": "ಆಲ್-ಆಮೀನ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 1079506842,
+  "center": {
+    "lat": 13.1264517,
+    "lon": 77.5890581
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:hamlet": "Govindapura",
+    "addr:postcode": "560064",
+    "addr:suburb": "Yelahanka",
+    "amenity": "university",
+    "name": "Manipal Academy of Higher Education, Bengaluru",
+    "operator": "Manipal Academy of Higher Education",
+    "short_name": "MAHE Bengaluru",
+    "website": "https://manipal.edu/mu/campuses/mahe-bengaluru.html"
+  }
+},
+{
+  "type": "way",
+  "id": 1082360485,
+  "center": {
+    "lat": 12.8622781,
+    "lon": 77.5829112
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Jeevalaya Institute of Philosophy",
+    "website": "https://www.jeevalaya.in"
+  }
+},
+{
+  "type": "way",
+  "id": 1086044112,
+  "center": {
+    "lat": 12.9482501,
+    "lon": 77.6086002
+  },
+  "tags": {
+    "amenity": "college",
+    "fixme": "Boundaries of the campus",
+    "name": "National Institute of Animal Nutrition and Physiology",
+    "official_name": "ICAR - National Institute of Animal Nutrition and Physiology",
+    "short_name": "NIANP"
+  }
+},
+{
+  "type": "way",
+  "id": 1086438029,
+  "center": {
+    "lat": 13.0767034,
+    "lon": 77.6267551
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Police Training School"
+  }
+},
+{
+  "type": "way",
+  "id": 1087820280,
+  "center": {
+    "lat": 13.0346158,
+    "lon": 77.5056378
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Paul's College",
+    "name:kn": "ಸೆಂಟ್ ಪಾಲ್ಸ್ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 1088209012,
+  "center": {
+    "lat": 12.9129942,
+    "lon": 77.7085040
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Carmelaram Theology College"
+  }
+},
+{
+  "type": "way",
+  "id": 1088209016,
+  "center": {
+    "lat": 12.9104666,
+    "lon": 77.7069506
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Karunalayam Convent",
+    "name:kn": "ಕರುಣಾಲಯಂ ಕಾನ್ವೆಂಟ್"
+  }
+},
+{
+  "type": "way",
+  "id": 1101219240,
+  "center": {
+    "lat": 12.9969585,
+    "lon": 77.6065768
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "MQI College"
+  }
+},
+{
+  "type": "way",
+  "id": 1106402207,
+  "center": {
+    "lat": 13.0120786,
+    "lon": 77.5709861
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:place": "Malleswaram",
+    "addr:postcode": "560003",
+    "amenity": "college",
+    "email": "dir_iwst@icfre.org",
+    "name": "Institute of Wood Science and Technology",
+    "office": "research",
+    "operator": "ICFRE",
+    "website": "https://iwst.icfre.gov.in/",
+    "wikipedia": "en:Institute of Wood Science and Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 1106630229,
+  "center": {
+    "lat": 12.9944436,
+    "lon": 77.5579391
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1106630232,
+  "center": {
+    "lat": 12.9988218,
+    "lon": 77.5616587
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Vivekananda College of Law",
+    "name:etymology:wikidata": "Q47478",
+    "name:kn": "ವಿವೇಕನಂದ ಕಾನೂನು ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 1111108764,
+  "center": {
+    "lat": 12.9933910,
+    "lon": 77.5528384
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government First Grade College",
+    "name:kn": "ಸರಕಾರಿ ಪ್ರಥಮ ದರ್ಜೆ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 1112530385,
+  "center": {
+    "lat": 13.0731536,
+    "lon": 77.5964697
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Gyan Jyothi, State Bank of India"
+  }
+},
+{
+  "type": "way",
+  "id": 1120154291,
+  "center": {
+    "lat": 12.9029640,
+    "lon": 77.5074479
+  },
+  "tags": {
+    "alt_name": "Chitrakala Parishat College of Fine Arts",
+    "amenity": "college",
+    "name": "Chitrakala Parishattu",
+    "name:kn": "ಚಿತ್ರಕಲಾ ಪರಿಷತ್ತು"
+  }
+},
+{
+  "type": "way",
+  "id": 1120154292,
+  "center": {
+    "lat": 12.9007364,
+    "lon": 77.5173828
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:country": "IN",
+    "addr:housename": "RNSIT",
+    "addr:postcode": "560098",
+    "addr:street": "Uttarahalli Kengeri Main Road",
+    "alt_name": "RNSIT",
+    "amenity": "college",
+    "contact:fax": "+918028611882",
+    "contact:phone": "+918028611880",
+    "contact:website": "http://rnsit.ac.in/",
+    "name": "RNS Institute of Technology",
+    "source": "Local knowledge",
+    "wikidata": "Q7277277",
+    "wikipedia": "en:RNS Institute of Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 1123272061,
+  "center": {
+    "lat": 13.0034333,
+    "lon": 77.4842662
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Acharya Bangalore Business School",
+    "short_name": "ABBS"
+  }
+},
+{
+  "type": "way",
+  "id": 1127832209,
+  "center": {
+    "lat": 12.8594585,
+    "lon": 77.5438320
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:street": "Kumarans School Holiday Village Road",
+    "alt_name": "K S Group of Institutions",
+    "amenity": "college",
+    "landuse": "education",
+    "name": "KSSEM College",
+    "website": "https://ksgi.edu.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1128022675,
+  "center": {
+    "lat": 13.0005476,
+    "lon": 77.5477816
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1137187609,
+  "center": {
+    "lat": 12.9645944,
+    "lon": 77.6108833
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Philomena's College of Nursing",
+    "website": "https://philomenasnursingcollege.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1138000902,
+  "center": {
+    "lat": 13.1258755,
+    "lon": 77.5915553
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:hamlet": "Govindapura",
+    "addr:housename": "MAHE Bengaluru Campus",
+    "addr:postcode": "560064",
+    "addr:suburb": "Yelahanka",
+    "amenity": "college",
+    "mobile": "+91 9071784747",
+    "name": "Srishti Manipal Institute of Art, Design and Technology",
+    "operator": "Manipal Academy of Higher Education",
+    "phone": "+91 80 49000800",
+    "website": "https://srishtimanipalinstitute.in"
+  }
+},
+{
+  "type": "way",
+  "id": 1138940974,
+  "center": {
+    "lat": 13.0643210,
+    "lon": 77.6202890
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Ashoka Trust for Research in Ecology and Environment",
+    "office": "research",
+    "short_name": "ATREE",
+    "website": "https://atree.org"
+  }
+},
+{
+  "type": "way",
+  "id": 1144296232,
+  "center": {
+    "lat": 12.9852447,
+    "lon": 77.7331674
+  },
+  "tags": {
+    "amenity": "university",
+    "landuse": "education",
+    "name": "Jain University School of Allied Healthcare & Sciences",
+    "website": "https://www.jgi.ac.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1153855767,
+  "center": {
+    "lat": 13.0651208,
+    "lon": 77.6371661
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Bible College and Ministry Training Center"
+  }
+},
+{
+  "type": "way",
+  "id": 1156224677,
+  "center": {
+    "lat": 12.9276077,
+    "lon": 77.4981982
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Maulana Azad National Urdu University",
+    "name:etymology:wikidata": "Q196617",
+    "name:kn": "ಮೌಲಾನಾ ಆಜಾದ್ ಉರ್ದು ವಿಶ್ವವಿದ್ಯಾಲಯ"
+  }
+},
+{
+  "type": "way",
+  "id": 1156224678,
+  "center": {
+    "lat": 12.9263091,
+    "lon": 77.4976197
+  },
+  "tags": {
+    "addr:full": "46/4, Valagerehalli, Kengeri, Kengeri, Dubasi Palya, Kengeri Satellite Town, Bengaluru, Karnataka",
+    "addr:state": "Karnataka",
+    "amenity": "college",
+    "name": "Darshan College",
+    "name:kn": "ದರ್ಶನ್ ಕಾಲೇಜ್"
+  }
+},
+{
+  "type": "way",
+  "id": 1157218015,
+  "center": {
+    "lat": 12.9838498,
+    "lon": 77.5988818
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Bowring and Lady Curzon Medical College",
+    "name:etymology:wikidata": "Q6536181; Q788163",
+    "name:kn": "ಬೌರಿಂಗ್ ಆಸ್ಪತ್ರೆ",
+    "official_name": "Shri Atal Bihari Vajpayee Medical College"
+  }
+},
+{
+  "type": "way",
+  "id": 1178402472,
+  "center": {
+    "lat": 12.8507133,
+    "lon": 77.5945708
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "T John College"
+  }
+},
+{
+  "type": "way",
+  "id": 1182387683,
+  "center": {
+    "lat": 12.9974090,
+    "lon": 77.5546015
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sri Sai College for Women"
+  }
+},
+{
+  "type": "way",
+  "id": 1186431410,
+  "center": {
+    "lat": 12.9603662,
+    "lon": 77.5871967
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Jain Centre for Management Studies"
+  }
+},
+{
+  "type": "way",
+  "id": 1186431423,
+  "center": {
+    "lat": 12.9609027,
+    "lon": 77.5853359
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Jain University",
+    "name:kn": "ಜೈನ ವಿಶ್ವವಿದ್ಯಾಲಯ"
+  }
+},
+{
+  "type": "way",
+  "id": 1186494035,
+  "center": {
+    "lat": 13.0874224,
+    "lon": 77.5895866
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Manipal Institute of Regenerative Medicine"
+  }
+},
+{
+  "type": "way",
+  "id": 1196104384,
+  "center": {
+    "lat": 13.0205206,
+    "lon": 77.7041678
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Visvadeep: Institute of Youth Ministry and Faith Education"
+  }
+},
+{
+  "type": "way",
+  "id": 1196104394,
+  "center": {
+    "lat": 13.0229356,
+    "lon": 77.7024819
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Don Bosco College",
+    "name:kn": "ಡಾನ್ ಬಾಸ್ಕೋ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 1196500576,
+  "center": {
+    "lat": 13.0184908,
+    "lon": 77.5079984
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "M.S. Ramaiah University of Applied Sciences, Peenya Campus",
+    "name:kn": "ರಾಮಯ್ಯ ಯುನಿವರ್ಸಿಟಿ",
+    "phone": "+918049065555",
+    "website": "https://www.msruas.ac.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1199401120,
+  "center": {
+    "lat": 12.8736599,
+    "lon": 77.5989796
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1199401153,
+  "center": {
+    "lat": 12.8745052,
+    "lon": 77.5966313
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Islamia Institute of Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 1220092531,
+  "center": {
+    "lat": 12.8883329,
+    "lon": 77.6113151
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Bosch Learning Campus"
+  }
+},
+{
+  "type": "way",
+  "id": 1240800465,
+  "center": {
+    "lat": 13.0859941,
+    "lon": 77.6318433
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Kotak Manipal Academy of Banking"
+  }
+},
+{
+  "type": "way",
+  "id": 1241560542,
+  "center": {
+    "lat": 12.9628808,
+    "lon": 77.4767205
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Karnataka Institute of Leather & Fashion Techology"
+  }
+},
+{
+  "type": "way",
+  "id": 1241682281,
+  "center": {
+    "lat": 12.9649692,
+    "lon": 77.6004187
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Baldwin Women's Methodist College"
+  }
+},
+{
+  "type": "way",
+  "id": 1242193155,
+  "center": {
+    "lat": 12.9356454,
+    "lon": 77.6026939
+  },
+  "tags": {
+    "alt_name": "Dharmaram College",
+    "amenity": "university",
+    "name": "Dharmaram Vidya Kshetra",
+    "name:kn": "ಧರ್ಮಾರಂ ವಿದ್ಯಾಕ್ಷೇತ್ರ",
+    "wheelchair": "no",
+    "wikidata": "Q5269317",
+    "wikipedia": "en:Dharmaram College"
+  }
+},
+{
+  "type": "way",
+  "id": 1253120672,
+  "center": {
+    "lat": 13.0727709,
+    "lon": 77.5009673
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sapthagiri Institute of Allied Health Sciences"
+  }
+},
+{
+  "type": "way",
+  "id": 1253158174,
+  "center": {
+    "lat": 13.0619238,
+    "lon": 77.6566243
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Gateway Community College"
+  }
+},
+{
+  "type": "way",
+  "id": 1258159460,
+  "center": {
+    "lat": 12.9769337,
+    "lon": 77.5870753
+  },
+  "tags": {
+    "amenity": "college",
+    "heritage": "2",
+    "heritage:operator": "nmma",
+    "heritage:website": "https://nmma.nic.in/nmma/exploreBuiltState.do?state=29",
+    "landuse": "education",
+    "name": "Government SKSJ Technology Institute",
+    "official_name": "Government Sri Krsihna Rajendra Silver Jubilee Technological Institute",
+    "ref:nmma": "KR20010768",
+    "start_date": "1938",
+    "website": "https://gec.karnataka.gov.in/sksjti/public/en"
+  }
+},
+{
+  "type": "way",
+  "id": 1258159468,
+  "center": {
+    "lat": 12.9764406,
+    "lon": 77.5829357
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Bangalore Medical College Gents Hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 1262097994,
+  "center": {
+    "lat": 12.9183890,
+    "lon": 77.4773910
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "SBS PU and Degree College"
+  }
+},
+{
+  "type": "way",
+  "id": 1264388231,
+  "center": {
+    "lat": 12.8972748,
+    "lon": 77.4650489
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "IBS Business School"
+  }
+},
+{
+  "type": "way",
+  "id": 1272767226,
+  "center": {
+    "lat": 13.1143915,
+    "lon": 77.6088659
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "MVM Institute of Nursing Sciences"
+  }
+},
+{
+  "type": "way",
+  "id": 1274548656,
+  "center": {
+    "lat": 12.9271233,
+    "lon": 77.6018707
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1279250156,
+  "center": {
+    "lat": 13.0584836,
+    "lon": 77.6495540
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1279826113,
+  "center": {
+    "lat": 13.1028982,
+    "lon": 77.6236634
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Presidency PU College, Kogilu"
+  }
+},
+{
+  "type": "way",
+  "id": 1283712422,
+  "center": {
+    "lat": 13.0893182,
+    "lon": 77.5569728
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Adhyayana PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1294790775,
+  "center": {
+    "lat": 13.0328569,
+    "lon": 77.5298236
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government PU College, Peenya",
+    "name:kn": "ಸರ್ಕಾರಿ ಪದವಿ ಪೂರ್ವ ಕಾಲೇಜು"
+  }
+},
+{
+  "type": "way",
+  "id": 1294790776,
+  "center": {
+    "lat": 13.0332090,
+    "lon": 77.5311007
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "GFGC Peenya"
+  }
+},
+{
+  "type": "way",
+  "id": 1297584673,
+  "center": {
+    "lat": 13.0649412,
+    "lon": 77.5326224
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Ashoka College",
+    "name:kn": "ಅಶೋಕ ಕಾಲೇಜು",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 1302638873,
+  "center": {
+    "lat": 12.8781579,
+    "lon": 77.5130235
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "RV College of Architecture",
+    "website": "https://rvca.edu.in/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1315659143,
+  "center": {
+    "lat": 12.9111596,
+    "lon": 77.5096932
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Panchasheela Polytechnic School"
+  }
+},
+{
+  "type": "way",
+  "id": 1328835878,
+  "center": {
+    "lat": 12.8727754,
+    "lon": 77.5758246
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "RV Institute of Technology and Management"
+  }
+},
+{
+  "type": "way",
+  "id": 1343694376,
+  "center": {
+    "lat": 12.9749836,
+    "lon": 77.5327686
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "KTSV PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1343761938,
+  "center": {
+    "lat": 12.9702948,
+    "lon": 77.5380120
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1344574759,
+  "center": {
+    "lat": 13.0031927,
+    "lon": 77.5481465
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1346910006,
+  "center": {
+    "lat": 13.0269962,
+    "lon": 77.6569341
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sri Chaitanya PU College, Horamavu"
+  }
+},
+{
+  "type": "way",
+  "id": 1347917795,
+  "center": {
+    "lat": 12.8866517,
+    "lon": 77.5462158
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1348168138,
+  "center": {
+    "lat": 13.0028438,
+    "lon": 77.6004200
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1349974789,
+  "center": {
+    "lat": 12.8836678,
+    "lon": 77.5461093
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Hillside College of Nursing"
+  }
+},
+{
+  "type": "way",
+  "id": 1351244019,
+  "center": {
+    "lat": 13.0707812,
+    "lon": 77.6355525
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Traffic Training and Road Safety Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 1353425185,
+  "center": {
+    "lat": 12.8986489,
+    "lon": 77.4667132
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Fiscal Policy Institute",
+    "operator": "Government of Karnataka"
+  }
+},
+{
+  "type": "way",
+  "id": 1353883393,
+  "center": {
+    "lat": 12.8669346,
+    "lon": 77.5912825
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560076",
+    "addr:street": "Bannerghatta Road, Kalena Agrahara, Kothnur",
+    "amenity": "college",
+    "name": "Nirmala Jyothi Technical Institute Salesian Sisters"
+  }
+},
+{
+  "type": "way",
+  "id": 1356597058,
+  "center": {
+    "lat": 12.8568683,
+    "lon": 77.5895168
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1359580742,
+  "center": {
+    "lat": 13.1056977,
+    "lon": 77.5676809
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Indira Priyadarshini College of Law",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1359581573,
+  "center": {
+    "lat": 13.0457712,
+    "lon": 77.5191873
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Govt. First Grade College"
+  }
+},
+{
+  "type": "way",
+  "id": 1363623616,
+  "center": {
+    "lat": 13.0170434,
+    "lon": 77.6349303
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Paul PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1363777220,
+  "center": {
+    "lat": 13.0269906,
+    "lon": 77.6328477
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education"
+  }
+},
+{
+  "type": "way",
+  "id": 1364046523,
+  "center": {
+    "lat": 12.9950655,
+    "lon": 77.6098557
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goodwill College for Women"
+  }
+},
+{
+  "type": "way",
+  "id": 1364433561,
+  "center": {
+    "lat": 12.9049222,
+    "lon": 77.4948419
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Mary's Global Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 1366533577,
+  "center": {
+    "lat": 13.0097817,
+    "lon": 77.6524884
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "New Shores International College"
+  }
+},
+{
+  "type": "way",
+  "id": 1373341073,
+  "center": {
+    "lat": 13.0322731,
+    "lon": 77.6347837
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Indian Academy PUC"
+  }
+},
+{
+  "type": "way",
+  "id": 1378923058,
+  "center": {
+    "lat": 13.0388245,
+    "lon": 77.5754737
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "SYA PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1378923061,
+  "center": {
+    "lat": 13.0385760,
+    "lon": 77.5760886
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "SM PU and Degree College"
+  }
+},
+{
+  "type": "way",
+  "id": 1386060476,
+  "center": {
+    "lat": 13.0333663,
+    "lon": 77.5979688
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Rajiv Gandhi Institute of Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 1386060477,
+  "center": {
+    "lat": 13.0338347,
+    "lon": 77.5974269
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:postcode": "560032",
+    "addr:street": "Cholanagar",
+    "amenity": "college",
+    "description": "Dental College and Hospital",
+    "landuse": "education",
+    "name": "Sri Rajiv Gandhi College of Dental Sciences & Hospital",
+    "opening_hours": "Mo-Sa 08:30-15:30",
+    "phone": "+918023339377",
+    "website": "https://srgcds.ac.in"
+  }
+},
+{
+  "type": "way",
+  "id": 1386060674,
+  "center": {
+    "lat": 13.0294084,
+    "lon": 77.5892348
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Vidya Vahini School and PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1386912276,
+  "center": {
+    "lat": 13.0220826,
+    "lon": 77.6021684
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Lal Bahabur Shastri Degree College"
+  }
+},
+{
+  "type": "way",
+  "id": 1390079364,
+  "center": {
+    "lat": 12.9864958,
+    "lon": 77.5092195
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "RVS College of Nursing Sciences"
+  }
+},
+{
+  "type": "way",
+  "id": 1390079380,
+  "center": {
+    "lat": 12.9837378,
+    "lon": 77.5092114
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Vokkaligara Sangha Industrial Training Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 1391367685,
+  "center": {
+    "lat": 12.8804042,
+    "lon": 77.5894824
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Universal College of Nursing",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1393102042,
+  "center": {
+    "lat": 12.9892009,
+    "lon": 77.4979770
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1393102043,
+  "center": {
+    "lat": 12.9918313,
+    "lon": 77.4989305
+  },
+  "tags": {
+    "addr:postcode": "560091",
+    "addr:street": "BWSSB Pipeline Track",
+    "amenity": "college",
+    "name": "Arunodaya english high school and Arunodaya  college"
+  }
+},
+{
+  "type": "way",
+  "id": 1393102061,
+  "center": {
+    "lat": 12.9899715,
+    "lon": 77.5067244
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "GT College"
+  }
+},
+{
+  "type": "way",
+  "id": 1395462316,
+  "center": {
+    "lat": 12.9268959,
+    "lon": 77.5832353
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "RV Dental College"
+  }
+},
+{
+  "type": "way",
+  "id": 1409539450,
+  "center": {
+    "lat": 13.0271825,
+    "lon": 77.6360909
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1410389588,
+  "center": {
+    "lat": 13.0130342,
+    "lon": 77.7049303
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Garden City College"
+  }
+},
+{
+  "type": "way",
+  "id": 1410389591,
+  "center": {
+    "lat": 13.0125259,
+    "lon": 77.7046560
+  },
+  "tags": {
+    "addr:city": "K R Puram, Bangalore",
+    "addr:postcode": "560036",
+    "amenity": "college",
+    "email": "principal@cambridgeinstitutions.ac.in",
+    "fax": "+91 80 25618789",
+    "name": "Cambridge Institute of Technolgy",
+    "phone": "+91 80 25618799;+91 80 25618789;+91 80 25618789",
+    "website": "http://www.citech.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1410389597,
+  "center": {
+    "lat": 13.0142221,
+    "lon": 77.6986981
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government First Grade College, KR Puram"
+  }
+},
+{
+  "type": "way",
+  "id": 1418860511,
+  "center": {
+    "lat": 12.9621435,
+    "lon": 77.5901163
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560027",
+    "addr:street": "Mission Road (Kalinga Rao Road)",
+    "amenity": "college",
+    "name": "Government Pharmacy College",
+    "wikidata": "Q5589028",
+    "wikipedia": "en:Government Pharmacy College, Bangalore"
+  }
+},
+{
+  "type": "way",
+  "id": 1420117184,
+  "center": {
+    "lat": 12.8957568,
+    "lon": 77.6740463
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Karnataka Reddyjana Sangha Medical College"
+  }
+},
+{
+  "type": "way",
+  "id": 1423880505,
+  "center": {
+    "lat": 13.0160783,
+    "lon": 77.6638777
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "Havnur College of Law"
+  }
+},
+{
+  "type": "way",
+  "id": 1424372722,
+  "center": {
+    "lat": 12.9036840,
+    "lon": 77.6303209
+  },
+  "tags": {
+    "addr:city": "Bommanahalli",
+    "addr:district": "Bengaluru",
+    "addr:housenumber": "424",
+    "addr:postcode": "560068",
+    "addr:street": "Hosur Road",
+    "amenity": "college",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "ICAT Design & Media College",
+    "website": "https://www.icat.ac.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1429161313,
+  "center": {
+    "lat": 13.0096303,
+    "lon": 77.7151689
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "SEA College"
+  }
+},
+{
+  "type": "way",
+  "id": 1449723942,
+  "center": {
+    "lat": 12.9403342,
+    "lon": 77.5787453
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1453040576,
+  "center": {
+    "lat": 13.1040841,
+    "lon": 77.6337162
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Westline College"
+  }
+},
+{
+  "type": "way",
+  "id": 1454053846,
+  "center": {
+    "lat": 12.9805772,
+    "lon": 77.7585201
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government Polytechnic College"
+  }
+},
+{
+  "type": "way",
+  "id": 1459208146,
+  "center": {
+    "lat": 12.9959368,
+    "lon": 77.5476351
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goutham College",
+    "name:kn": "ಗೌತಾಮ ಕಾಲೇಜು",
+    "website": "https://gouthamcollege.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 1499407601,
+  "center": {
+    "lat": 13.0541358,
+    "lon": 77.6533225
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Narayana PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1510601077,
+  "center": {
+    "lat": 13.0294338,
+    "lon": 77.6438562
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "SASI PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1523892152,
+  "center": {
+    "lat": 13.0253620,
+    "lon": 77.7068620
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Garden City University"
+  }
+},
+{
+  "type": "way",
+  "id": 1532305986,
+  "center": {
+    "lat": 13.0124246,
+    "lon": 77.6960166
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Sree Venkateshwara P U College"
+  }
+},
+{
+  "type": "way",
+  "id": 1538996688,
+  "center": {
+    "lat": 12.9602319,
+    "lon": 77.5035162
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Rajiv Gandhi Memorial Polytechnic"
+  }
+},
+{
+  "type": "way",
+  "id": 1538996689,
+  "center": {
+    "lat": 12.9597621,
+    "lon": 77.5033435
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "J S Pre-University College"
+  }
+},
+{
+  "type": "way",
+  "id": 1545024763,
+  "center": {
+    "lat": 12.9363190,
+    "lon": 77.5782332
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1547388986,
+  "center": {
+    "lat": 12.9516487,
+    "lon": 77.4921123
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1547463635,
+  "center": {
+    "lat": 12.9473380,
+    "lon": 77.4924502
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Jnanaprakash Academy for Competitive Examinations"
+  }
+},
+{
+  "type": "way",
+  "id": 1547666156,
+  "center": {
+    "lat": 12.9432784,
+    "lon": 77.4954229
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Narayana PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1548526829,
+  "center": {
+    "lat": 12.9807680,
+    "lon": 77.4818905
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1548526871,
+  "center": {
+    "lat": 12.9724884,
+    "lon": 77.4795905
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Kautilya PU College"
+  }
+},
+{
+  "type": "way",
+  "id": 1558732604,
+  "center": {
+    "lat": 12.9330507,
+    "lon": 77.5753854
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "education",
+    "name": "RV Learning Hub"
+  }
+},
+{
+  "type": "way",
+  "id": 1560963288,
+  "center": {
+    "lat": 12.9181662,
+    "lon": 77.5918812
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Jain University",
+    "name:kn": "ಜೈನ ವಿಶ್ವವಿದ್ಯಾಲಯ",
+    "wikidata": "Q6124019",
+    "wikimedia_commons": "Category:Jain University",
+    "wikipedia": "en:Jain University"
+  }
+},
+{
+  "type": "way",
+  "id": 1569181356,
+  "center": {
+    "lat": 12.9190700,
+    "lon": 77.5036633
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "S-VYASA"
+  }
+},
+{
+  "type": "relation",
+  "id": 1804672,
+  "center": {
+    "lat": 12.9290774,
+    "lon": 77.6238607
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "RJS Polytechnic",
+    "name:kn": "ರೆಡ್ಡಿ ಜನ ಸಂಘ ಪಾಲಿಟೆಕ್ನಿಕ್",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 1969878,
+  "center": {
+    "lat": 12.9753372,
+    "lon": 77.7307526
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "building:colour": "#eecfaf",
+    "building:levels": "4",
+    "name": "Vydehi Medical College Building",
+    "roof:levels": "0",
+    "roof:shape": "flat",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2013829,
+  "center": {
+    "lat": 13.0294039,
+    "lon": 77.5849681
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "name": "Government Veterinary College",
+    "name:kn": "ಸರ್ಕಾರಿ ಪಶುವೈದ್ಯ ಕಾಲೇಜು",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2025910,
+  "center": {
+    "lat": 12.9636901,
+    "lon": 77.5759855
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "yes",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 3331464,
+  "center": {
+    "lat": 13.0839707,
+    "lon": 77.5755568
+  },
+  "tags": {
+    "alt_name": "University of Agricultural Sciences",
+    "amenity": "university",
+    "name": "GKVK Campus",
+    "name:etymology:wikidata": "Q1001",
+    "name:kn": "ಗಾಂಧಿ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರ",
+    "official_name": "Gandhi Krishi Vignan Kendra",
+    "short_name": "GKVK",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 7384943,
+  "center": {
+    "lat": 12.9404664,
+    "lon": 77.5810125
+  },
+  "tags": {
+    "amenity": "college",
+    "building": "school",
+    "name": "Vijaya PU College, RV Road (Vijaya Main)",
+    "name:kn": "ವಿಜಯ ಪದವಿ ಪೂರ್ವ ಕಾಲೇಜು",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9365463,
+  "center": {
+    "lat": 12.9376156,
+    "lon": 77.5971954
+  },
+  "tags": {
+    "amenity": "university",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "historic:name": "Lunatic Asylum",
+    "name": "National Institute of Mental Health and NeuroSciences",
+    "name:kn": "ನಿಮಾನ್ಸ್ ಆಸ್ಪತ್ರೆ",
+    "old_name": "Mental Hospital",
+    "short_name": "NIMHANS",
+    "start_date": "1847",
+    "type": "multipolygon",
+    "website": "https://nimhans.ac.in",
+    "wikipedia": "en:National Institute of Mental Health and Neurosciences"
+  }
+},
+{
+  "type": "relation",
+  "id": 9553197,
+  "center": {
+    "lat": 12.9341811,
+    "lon": 77.5347038
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560085",
+    "addr:street": "100 Feet Ring Road",
+    "amenity": "university",
+    "full_name": "People's Educational Society University",
+    "int_name": "PES University",
+    "landuse": "education",
+    "name": "PES University",
+    "old_name": "PESIT",
+    "short_name": "PESU",
+    "type": "multipolygon",
+    "wikidata": "Q17082766"
+  }
+},
+{
+  "type": "relation",
+  "id": 9676004,
+  "center": {
+    "lat": 13.0208701,
+    "lon": 77.5656546
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:postcode": "560012",
+    "addr:street": "CV Raman Road",
+    "amenity": "university",
+    "internet_access": "yes",
+    "internet_access:ssid": "EDURoam",
+    "name": "Indian Institute of Science",
+    "name:ar": "المعهد الهندي للعلوم",
+    "name:as": "ভাৰতীয় বিজ্ঞান প্ৰতিষ্ঠান",
+    "name:ast": "Institutu Indiu de Ciencia",
+    "name:ba": "Һиндостан фәнни институты",
+    "name:bn": "ভারতীয় বিজ্ঞান সংস্থা",
+    "name:de": "Indian Institute of Science",
+    "name:en": "Indian Institute of Science",
+    "name:es": "Instituto Indio de Ciencia",
+    "name:fa": "مؤسسه دانش هند",
+    "name:fi": "Intian tiedeinstituutti",
+    "name:fr": "Institut Indien des Sciences",
+    "name:gu": "ભારતીય વિજ્ઞાન સંસ્થા",
+    "name:hi": "भारतीय विज्ञान संस्थान",
+    "name:it": "Indian Institute of Science",
+    "name:ja": "インド理科大学院",
+    "name:kn": "ಭಾರತೀಯ ವಿಜ್ಞಾನ ಸಂಸ್ಥೆ",
+    "name:ko": "인도 과학원",
+    "name:ml": "ഇന്ത്യൻ ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് സയൻസ്",
+    "name:mr": "भारतीय विज्ञान संस्था",
+    "name:pa": "ਭਾਰਤੀ ਵਿਗਿਆਨ ਅਦਾਰਾ",
+    "name:pl": "Indian Institute of Science",
+    "name:ru": "Индийский научный институт",
+    "name:sa": "भारतीयविज्ञानसंस्था",
+    "name:ta": "இந்திய அறிவியல் கழகம்",
+    "name:te": "భారతీయ విజ్ఞాన సంస్థానం, బెంగళూరు",
+    "name:tl": "Indian Institute of Science",
+    "name:uk": "Індійський науковий інститут",
+    "name:war": "Instituto hin Syensya han India",
+    "name:zh": "印度科學理工學院",
+    "old_name": "Tata Institute",
+    "operator": "Government of India",
+    "operator:type": "government",
+    "phone": "+91 80 22932004",
+    "short_name": "IISc",
+    "type": "multipolygon",
+    "website": "https://www.iisc.ac.in/",
+    "wikidata": "Q948720",
+    "wikipedia": "en:Indian Institute of Science"
+  }
+},
+{
+  "type": "relation",
+  "id": 12939283,
+  "center": {
+    "lat": 13.0334950,
+    "lon": 77.5848788
+  },
+  "tags": {
+    "amenity": "university",
+    "faculty": "agriculture",
+    "landuse": "education",
+    "name": "University of Agricultural Sciences, Hebbal",
+    "name:kn": "ಕೃಷಿ ವಿಶ್ವವಿದ್ಯಾಲಯ",
+    "short_name": "UAS",
+    "start_date": "1964",
+    "type": "multipolygon",
+    "website": "https://uasbangalore.edu.in",
+    "wheelchair": "limited",
+    "wikidata": "Q7895018",
+    "wikipedia": "en:University of Agricultural Sciences, Bangalore"
+  }
+},
+{
+  "type": "relation",
+  "id": 14073160,
+  "center": {
+    "lat": 12.9441802,
+    "lon": 77.5084887
+  },
+  "tags": {
+    "alt_name": "Jnana Bharathi",
+    "amenity": "university",
+    "education": "university",
+    "name": "Bangalore University",
+    "name:kn": "ಜ್ಞಾನ ಭಾರತಿ",
+    "start_date": "1964",
+    "type": "multipolygon",
+    "website": "https://bangaloreuniversity.ac.in/",
+    "wikidata": "Q3519221",
+    "wikipedia": "en:Bangalore University"
+  }
+},
+{
+  "type": "relation",
+  "id": 14455869,
+  "center": {
+    "lat": 12.9459903,
+    "lon": 77.6110678
+  },
+  "tags": {
+    "alt_name": "NDRI Adugodi",
+    "amenity": "college",
+    "fixme": "Boundaries",
+    "name": "National Dairy Research Institute Adugodi",
+    "name:kn": "ರಾಷ್ಟ್ರೀಯ ಡೈರಿ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ",
+    "official_name": "ICAR - National Dairy Research Institute Southern Regional Station",
+    "old_name": "Imperial Institute for Animal Husbandry & Dairying",
+    "short_name": "NDRI",
+    "start_date": "1923",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 15050332,
+  "center": {
+    "lat": 13.0115048,
+    "lon": 77.5604675
+  },
+  "tags": {
+    "amenity": "college",
+    "fixme": "Boundaries of the area",
+    "name": "St. Peter's Pontifical Seminary",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 15699927,
+  "center": {
+    "lat": 12.9296794,
+    "lon": 77.6171269
+  },
+  "tags": {
+    "addr:city": "Bangalore",
+    "addr:postcode": "560034",
+    "addr:street": "Sarjapur Road",
+    "amenity": "college",
+    "landuse": "education",
+    "name": "St. John's Medical College",
+    "name:kn": "ಸೆಂಟ್ ಜಾನ್ಸ್ ವೈದ್ಯಕೀಯ ಕಾಲೇಜು",
+    "short_name": "SJMC",
+    "type": "multipolygon",
+    "wikidata": "Q7588789"
+  }
+},
+{
+  "type": "relation",
+  "id": 16119079,
+  "center": {
+    "lat": 13.0693580,
+    "lon": 77.6110025
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:country": "IN",
+    "addr:postcode": "560064",
+    "amenity": "university",
+    "name": "Jawaharlal Nehru Centre for Advanced Scientific Research",
+    "name:as": "জৱাহৰলাল নেহৰু উন্নত বৈজ্ঞানিক গৱেষণা কেন্দ্ৰ",
+    "name:bn": "জওহরলাল নেহরু উন্নত বৈজ্ঞানিক গবেষণা কেন্দ্র",
+    "name:etymology:wikidata": "Q1047",
+    "phone": "+91 80 2208 2750",
+    "short_name": "JNCASR",
+    "start_date": "1989",
+    "type": "multipolygon",
+    "website": "https://www.jncasr.ac.in/",
+    "wikidata": "Q6165974",
+    "wikipedia": "en:Jawaharlal Nehru Centre for Advanced Scientific Research"
+  }
+},
+{
+  "type": "relation",
+  "id": 17279306,
+  "center": {
+    "lat": 12.9932615,
+    "lon": 77.5879317
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Mount Carmel College",
+    "name:kn": "ಮೌಂಟ್ ಕಾರ್ಮೆಲ್ ಕಾಲೇಜು",
+    "type": "multipolygon",
+    "wikidata": "Q6920020",
+    "wikipedia": "en:Mount Carmel College, Bangalore"
+  }
+},
+{
+  "type": "relation",
+  "id": 17297176,
+  "center": {
+    "lat": 12.8948249,
+    "lon": 77.6761678
+  },
+  "tags": {
+    "addr:city": "Bengaluru",
+    "addr:district": "Bengaluru Urban",
+    "addr:postcode": "560035",
+    "addr:street": "Kasavanahalli",
+    "amenity": "university",
+    "education": "university",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "landuse": "education",
+    "name": "Amrita Vishwa Vidyapeetham",
+    "name:kn": "ಅಮೃತ ವಿಶ್ವ ವಿದ್ಯಾಪಿಠಂ",
+    "type": "multipolygon",
+    "website": "https://amrita.edu/campus/bengaluru",
+    "wikidata": "Q4748684",
+    "wikipedia": "en:Amrita Vishwa Vidyapeetham"
+  }
+},
+{
+  "type": "relation",
+  "id": 17312922,
+  "center": {
+    "lat": 12.9786618,
+    "lon": 77.5835962
+  },
+  "tags": {
+    "alt_name": "Maharani College",
+    "amenity": "university",
+    "name": "Maharani Cluster University",
+    "official_name": "Maharani Mahila Cluster University",
+    "old_name": "Maharani Womens College",
+    "old_name:kn": "ಮಹಾರಾಣಿ ಮಹಿಳಾ ಕಾಲೇಜು",
+    "start_date": "2020",
+    "type": "multipolygon",
+    "website": "https://mcu.karnataka.gov.in"
+  }
+},
+{
+  "type": "relation",
+  "id": 17924744,
+  "center": {
+    "lat": 12.9625903,
+    "lon": 77.5966361
+  },
+  "tags": {
+    "alt_name": "St. Joseph's College",
+    "amenity": "university",
+    "education": "university",
+    "name": "St. Joseph's University",
+    "old_name": "St. Joseph's Arts and Science College",
+    "start_date": "1882",
+    "type": "multipolygon",
+    "website": "https://www.sjc.ac.in/",
+    "wikidata": "Q7589124",
+    "wikipedia": "en:St. Joseph's College, Bangalore"
+  }
+},
+{
+  "type": "relation",
+  "id": 17976108,
+  "center": {
+    "lat": 12.9749698,
+    "lon": 77.5829123
+  },
+  "tags": {
+    "alt_name": "Bengaluru Central University",
+    "amenity": "university",
+    "landuse": "education",
+    "name": "Bengaluru City University",
+    "name:kn": "ಬೆಂಗಳೂರು ನಗರ ವಿಶ್ವವಿದ್ಯಾಲಯ",
+    "old_name": "Central College",
+    "short_name": "BCU",
+    "start_date": "2017",
+    "type": "multipolygon",
+    "website": "https://bcu.ac.in",
+    "wikidata": "Q65090067",
+    "wikipedia": "en:Bengaluru City University"
+  }
+}
+
+  ]
+}

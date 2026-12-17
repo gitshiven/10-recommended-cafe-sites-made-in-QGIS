@@ -1,0 +1,21 @@
+{
+  "eligible_hexagons": 729,
+  "population_on_grid": 13349095,
+  "cafes": 1142,
+  "robust_sites_all_scenarios_top10pct": [
+    "1. Prakash Nagar, Malleswaram",
+    "3. Hongasandra, HSR Layout",
+    "4. Ilyas Nagar, JP Nagar",
+    "5. Rukmini Nagara, Nagasandra",
+    "7. Maruthi Layout, BTM Layout",
+    "10. Ranasingpete, Chikkapete"
+  ],
+  "base_picks_kept_per_scenario": {
+    "Balanced (base)": 10,
+    "Residential demand": 7,
+    "Avoid competition": 5,
+    "Office & campus crowd": 1,
+    "Transit-led": 5,
+    "Equal weights": 6
+  }
+}
