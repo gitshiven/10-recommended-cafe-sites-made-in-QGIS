@@ -10,6 +10,33 @@
 **Interactive map:** open [`outputs/web/index.html`](outputs/web/index.html) in a browser (hover hexagons, click sites).
 **Map book (PDF):** [`outputs/maps/bengaluru_cafe_site_selection_mapbook.pdf`](outputs/maps/bengaluru_cafe_site_selection_mapbook.pdf)
 
+## Try it yourself
+
+**1. Just look (nothing to install)**
+- Scroll down for the maps, 3D views, charts and findings, or open the [PDF map book](outputs/maps/bengaluru_cafe_site_selection_mapbook.pdf).
+- For the interactive web map, download [`outputs/web/index.html`](outputs/web/index.html) (*Download raw file* button) and open it in your browser. Click a site for its numbers and a Street View link.
+
+**2. Explore it in QGIS (no coding)**
+1. Install the free [QGIS LTR](https://qgis.org/download/).
+2. Click **Code ▸ Download ZIP** at the top of this page and unzip it (or `git clone` the repo).
+3. Double-click `qgis/bengaluru_site_selection.qgz`. All the data is included; only the grey background map needs internet.
+
+Then try:
+- **The five map views:** click the eye icon (*Manage Map Themes*) in the Layers panel.
+- **3D:** *View ▸ 3D Map Views ▸ 3D: suitability*, then drag to rotate and `Shift`+drag to tilt.
+- **Print layouts:** *Project ▸ Layouts*.
+- **Street View:** click a red site with *Identify Features*, then pick the **Street View** action.
+- **Street View plugin (optional), to look anywhere:** *Plugins ▸ Manage and Install Plugins*, search **Street View**, *Install*. On Windows you can instead close QGIS and run `powershell -ExecutionPolicy Bypass -File .\tools\install_streetview_plugin.ps1` in the unzipped folder.
+
+**3. Rerun the whole analysis (about 1½ minutes, plus a one-off ~50 MB population download)**
+
+```powershell
+pip install -r requirements.txt
+.\run_all.ps1
+```
+
+This downloads fresh OpenStreetMap and population data and rebuilds every map, the 3D views, the web map and the map book. During the 3D step a QGIS window opens and closes by itself. To test your own business case, edit [`config.json`](config.json) and run it again: change the weights, the 1 km radius or the number of sites, or study another business type by changing `osm_layers.cafes` from `nwr["amenity"="cafe"]` to, say, `nwr["amenity"="pharmacy"]`. Details are in [How to run](#how-to-run). `run_all.ps1` is tested on Windows; on macOS or Linux, run the scripts in `scripts/` one by one in numbered order (steps 2, 3 and 3b with QGIS's own Python, step 3b inside QGIS Desktop).
+
 ---
 
 ## Key findings

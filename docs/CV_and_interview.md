@@ -61,4 +61,4 @@ Reproducibility. Changing a weight or the radius in `config.json` regenerates ev
 - **GitHub:** push this folder as a public repo. The README renders the maps, charts and the Mermaid diagram automatically.
 - **Live web map:** enable GitHub Pages on the repo and link `outputs/web/index.html` from your CV. Recruiters can click around without installing anything.
 - **LinkedIn:** post map 4 plus the before/after population chart. "I found that a global dataset had misplaced 5 million people" is a strong hook.
-- **Adapt it:** to target a different employer, change `osm_layers.cafes` in `config.json` to e.g. `shop=supermarket`, `amenity=pharmacy` or `leisure=fitness_centre`. Rename the title and rerun; the whole analysis follows.
+- **Adapt it:** to target a different employer, change `osm_layers.cafes` in `config.json` from `nwr["amenity"="cafe"]` to e.g. `nwr["shop"="supermarket"]`, `nwr["amenity"="pharmacy"]` or `nwr["leisure"="fitness_centre"]`. Rename the title and rerun; the whole analysis follows.
